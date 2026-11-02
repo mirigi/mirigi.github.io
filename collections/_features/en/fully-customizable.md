@@ -8,7 +8,7 @@ keywords: customization, branding, mobile app, app store, user experience, flexi
 description: "A fully branded mobile app tailored to your property: your name on the icon, your identity in every screen, on the App Store and Google Play."
 ---
 
-Mirigi is **not a one-size-fits-all app**; it is a platform that **wears your building's identity**. Every deployment is **themed at the property level**, from color palette and typography to icons, textures and logos, applied consistently across resident and staff interfaces on **desktop, tablet, phone and in-unit touchscreens**. Bespoke skins already exist for properties such as *Jade Signature, Jade Beach, Avenue 89, Gryphon House, Fifteen Fifteen, Loma Verde and Montalbán*, and **new skins can be commissioned** to match any developer's design language. When a presence on the **Apple App Store and Google Play** is desired, Mirigi can publish a **building-branded mobile app** carrying your name and graphic identity: a recognizable icon on residents' phones and a **marketing asset** that signals cutting-edge convenience to prospective tenants and buyers.
+Mirigi is **not a one-size-fits-all app**; it is a platform that **wears your building's identity**. Every deployment is **themed at the property level**, from color palette and typography to icons, textures and logos, applied consistently across resident and staff interfaces on **desktop, tablet, phone and in-unit touchscreens**. Bespoke skins already exist for properties such as *Asia, Jade Beach, Joy, Loma Verde, Signature at the Sea and Torre One*, and **new skins can be commissioned** to match any developer's design language. When a presence on the **Apple App Store and Google Play** is desired, Mirigi can publish a **building-branded mobile app** carrying your name and graphic identity: a recognizable icon on residents' phones and a **marketing asset** that signals cutting-edge convenience to prospective tenants and buyers.
 
 Under the surface, each building runs on its own **dedicated configuration**: a unique hostname such as *yourbuilding.mirigi.com*, display name, time zone, contact details and supported languages. A **per-building settings store** drives dozens of operational parameters (date and time formats, email sender domain, image-upload limits, valet ramp timers, notification sounds and reminder intervals), so every property behaves exactly the way its team and residents expect. The **homepage itself is assembled** from a configurable set of modules (**Messages, Deliveries, Reservable Amenities, Valet, Concierge, Maintenance, Weather**, custom information pages and custom request forms), each **enabled, ordered and titled per building**, with dedicated layouts for every screen size. **Reservable amenities** are defined property by property with their own schedules, lead times and booking rules.
 
@@ -16,11 +16,11 @@ Under the surface, each building runs on its own **dedicated configuration**: a 
 
 <div class="feature-app-badges">
   <span class="feature-app-badges__label">Already on residents' phones</span>
-  <a href="https://apps.apple.com/gm/app/mirigi/id1076011022" target="_blank" rel="noopener" class="feature-app-badge">
+  <a href="https://apps.apple.com/us/app/mirigi/id1076011022" target="_blank" rel="noopener" class="feature-app-badge">
     <i class="fab fa-app-store-ios"></i>
     <span>App Store</span>
   </a>
-  <a href="https://play.google.com/store/apps/details?id=com.ikatu.mirigi&hl=es_419" target="_blank" rel="noopener" class="feature-app-badge">
+  <a href="https://play.google.com/store/apps/details?id=com.ikatu.mirigi&hl=en" target="_blank" rel="noopener" class="feature-app-badge">
     <i class="fab fa-android"></i>
     <span>Google Play</span>
   </a>

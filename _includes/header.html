@@ -94,6 +94,8 @@
                   {% assign _equiv = site.features | where: "lang", lang | where: "slug", page.slug | first %}
                 {% elsif page.collection == "customers" %}
                   {% assign _equiv = site.customers | where: "lang", lang | where: "slug", page.slug | first %}
+                {% elsif page.ref %}
+                  {% assign _equiv = site.pages | where: "lang", lang | where: "ref", page.ref | first %}
                 {% else %}
                   {% assign _equiv = nil %}
                 {% endif %}

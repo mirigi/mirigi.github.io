@@ -21,8 +21,12 @@
         "url": "{{ '/img/mirigi-logo.png' | absolute_url }}"
       },
       "image": "{{ '/img/mirigi-social-card.jpg' | absolute_url }}",
-      "description": "Mirigi is a digital concierge platform for luxury condominium buildings, first deployed in 2003 and recently AI-upgraded end-to-end. Its core is Miri, an AI concierge agent that acts on resident requests: placing orders, calling the valet, booking amenities and controlling the smart home in a single conversation.",
+      "description": "Mirigi is a digital concierge platform for luxury condominium buildings, conceived in 2003, on the market since 2006, owned and developed by Khimo since 2017, and recently upgraded end to end with AI. Its core is Miri, an AI concierge agent that acts on resident requests: placing orders, calling the valet, booking amenities and controlling the smart home in a single conversation.",
+      {%- comment -%} 2003 = product concept; 2006 = first market version; 2017 = Khimo (Silvermist S.A.) owns the product. {%- endcomment %}
       "foundingDate": "2003",
+      {%- if site.same_as and site.same_as.size > 0 %}
+      "sameAs": {{ site.same_as | jsonify }},
+      {%- endif %}
       "knowsAbout": [
         "AI concierge",
         "Luxury condominium management",
@@ -115,6 +119,7 @@
       "applicationSubCategory": "PropertyManagementSoftware",
       "operatingSystem": "Web, iOS, Android",
       "provider": { "@id": "{{ site.url }}/#organization" },
+      "creator": { "@id": "{{ site.url }}/#khimo" },
       "featureList": [
         "AI Concierge Agent (Miri)",
         "Amenity Reservations",
@@ -133,6 +138,14 @@
         "Visitor Authorization",
         "Operational Reports"
       ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "{{ site.url }}/#khimo",
+      "name": "Khimo",
+      "legalName": "Silvermist S.A.",
+      "url": "https://www.khimo.com",
+      "description": "Software company that has owned and developed Mirigi since 2017."
     }
   ]
 }

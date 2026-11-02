@@ -18,10 +18,20 @@ twitter:
 #    - https://twitter.com/mirigi
 #    - https://www.linkedin.com/company/mirigi
 
+# Official profiles of the Mirigi organization, emitted as "sameAs" in the
+# Organization JSON-LD (_includes/structured-data.html) so AI engines link them
+# to the same entity. Only add URLs verified to be Mirigi's own.
+# FIXME: add the LinkedIn company page and Crunchbase profile once confirmed.
+same_as:
+  - https://apps.apple.com/us/app/mirigi/id1076011022
+  - https://play.google.com/store/apps/details?id=com.ikatu.mirigi&hl=en
+
 # Locale settings
 locale: en_US
 timezone: America/New_York
-exclude: ["README.md", "README.dev.md", "Gemfile", "Gemfile.lock", "node_modules", "package.json", "package-lock.json", "gulpfile.js", "Makefile", "Dockerfile", "*.sh", "*.fml", "error.log", "tulp", "_site_viejo", "docs", "A4_PRINT_FIX_GUIDE.md", "PROPOSAL_IMPLEMENTATION_SUMMARY.md", "PROPOSAL_QUICKSTART.md", "PROPOSAL_QUICK_REFERENCE.md", "PROPOSAL_SYSTEM.md", "SECURITY_AUDIT_REPORT.md", "SECURITY_BYPASS_DEMOS.md", "SECURITY_CHECKLIST.md", "SECURITY_EXECUTIVE_SUMMARY.md", "markdownFilesystem.md", "task.md"]
+exclude: ["README.md", "README.dev.md", "Gemfile", "Gemfile.lock", "node_modules", "package.json", "package-lock.json", "gulpfile.js", "Makefile", "Dockerfile", "*.sh", "*.fml", "error.log", "tulp", "_site_viejo", "docs", "A4_PRINT_FIX_GUIDE.md", "PROPOSAL_IMPLEMENTATION_SUMMARY.md", "PROPOSAL_QUICKSTART.md", "PROPOSAL_QUICK_REFERENCE.md", "PROPOSAL_SYSTEM.md", "SECURITY_AUDIT_REPORT.md", "SECURITY_BYPASS_DEMOS.md", "SECURITY_CHECKLIST.md", "SECURITY_EXECUTIVE_SUMMARY.md", "markdownFilesystem.md", "task.md", "internal", ".claude"]
+# internal/ is the private mirigi-press repo (confidential, gitignored) and .claude/ holds
+# local worktrees: neither may ever be built into the site, not even locally.
 sass:
   sass_dir: scss/
 # Fallback definitions:
@@ -82,12 +92,21 @@ defaults:
     values:
       permalink: 'pt/recursos/:title'
       lang: "pt"
+  # Features and customers are web pages, not blog posts: jekyll-seo-tag would
+  # otherwise type any dated page as "BlogPosting".
+  - scope:
+      type: 'features'
+    values:
+      seo:
+        type: WebPage
   # customers collection:
   - scope:
       path: 'collections/_customers'
       type: 'customers'
     values:
       layout: customer
+      seo:
+        type: WebPage
   - scope:
       path: 'collections/_customers/en'
       type: 'customers'

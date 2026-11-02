@@ -51,14 +51,14 @@
       <!-- Right: App badges (top, aligned with Mirigi wordmark) + Language picker (below) -->
       <div class="col-12 col-md-4 d-flex flex-column align-items-start align-items-md-end">
         <div style="display:flex; gap:1rem; margin-bottom:1.6rem; align-items:center;">
-          <a href="https://apps.apple.com/gm/app/mirigi/id1076011022" target="_blank" rel="noopener noreferrer"
+          <a href="https://apps.apple.com/us/app/mirigi/id1076011022" target="_blank" rel="noopener noreferrer"
              aria-label="Download on the App Store"
              style="display:inline-flex; align-items:center; gap:.45rem; color:#f2efe9; text-decoration:none; opacity:.78; transition:opacity .2s, color .2s;"
              onmouseover="this.style.opacity='1'; this.style.color='#c9a961'" onmouseout="this.style.opacity='.78'; this.style.color='#f2efe9'">
             <i class="fab fa-app-store-ios" style="font-size:1.2rem;"></i>
             <span style="font-size:.72rem; letter-spacing:.16em; text-transform:uppercase;">iOS</span>
           </a>
-          <a href="https://play.google.com/store/apps/details?id=com.ikatu.mirigi&hl=es_419" target="_blank" rel="noopener noreferrer"
+          <a href="https://play.google.com/store/apps/details?id=com.ikatu.mirigi&hl=en" target="_blank" rel="noopener noreferrer"
              aria-label="Get it on Google Play"
              style="display:inline-flex; align-items:center; gap:.45rem; color:#f2efe9; text-decoration:none; opacity:.78; transition:opacity .2s, color .2s;"
              onmouseover="this.style.opacity='1'; this.style.color='#c9a961'" onmouseout="this.style.opacity='.78'; this.style.color='#f2efe9'">
@@ -93,6 +93,13 @@
            style="color:#6b6760; text-decoration:none;"
            onmouseover="this.style.color='#9e9890'" onmouseout="this.style.color='#6b6760'">Privacy policy</a>
         &nbsp;&middot;&nbsp;
+        {%- assign _why = site.pages | where: "ref", "why-mirigi" | where: "lang", page.lang | first %}
+        {%- if _why %}
+        <a href="{{ _why.url }}"
+           style="color:#6b6760; text-decoration:none;"
+           onmouseover="this.style.color='#9e9890'" onmouseout="this.style.color='#6b6760'">{{ _why.nav_title }}</a>
+        &nbsp;&middot;&nbsp;
+        {%- endif %}
         &copy; {{ "now" | date: "%Y" }} Mirigi
         &nbsp;&middot;&nbsp;
         Made with care by <a href="https://www.khimo.com"

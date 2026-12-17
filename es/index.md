@@ -21,6 +21,6 @@ Los residentes reservan amenities, piden el auto al valet, autorizan visitas, si
 
 Todo funciona desde una **app con la marca del edificio**, en el celular, la tablet o el panel táctil del apartamento, y también por WhatsApp, sin instalar nada. Desde la misma app se maneja la domótica del apartamento y del edificio: luces, climatización, el portón o la temperatura de la piscina.
 
-Para el personal y la administración, Mirigi es una consola de operaciones con una vista para cada rol, de la portería al mantenimiento. La inteligencia artificial también trabaja para el equipo: ordena y prioriza las órdenes de trabajo y las asigna a quien corresponde. La administración tiene en la misma plataforma reportes, encuestas y la comunicación con los copropietarios.
+Para el personal y la administración, Mirigi es una consola de operaciones con una vista para cada rol, de la portería al mantenimiento, y con **agentes de IA** que trabajan junto al equipo: ordenan y priorizan las órdenes de trabajo y las asignan a quien corresponde. La administración tiene en la misma plataforma reportes, encuestas y la comunicación con los copropietarios.
 
 ¿Querés verlo funcionando en tu edificio? <a href='#contacts' data-demo-open>Agendá una demo</a>, o mirá primero <a href='#customers' class='js-scroll-trigger'>los edificios que ya lo usan</a> y <a href='#faq' class='js-scroll-trigger'>las preguntas frecuentes</a>.

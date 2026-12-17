@@ -13,6 +13,11 @@ on:
   push:
     branches: [ master ]
   workflow_dispatch:
+    inputs:
+      indexnow_all:
+        description: "IndexNow: submit every sitemap URL, not only the recently changed ones"
+        type: boolean
+        default: false
 
 # Allow the deploy job to publish to Pages.
 permissions:
@@ -107,3 +112,41 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      # Tell IndexNow (Bing, and the engines that share its index) which pages
+      # changed. The key is public by design: it is the file /<key>.txt at the
+      # site root. Pages are picked from the live sitemap by <lastmod> (dated by
+      # each page's last commit) within the last 2 days, or all of them when the
+      # workflow is run by hand with indexnow_all. Never fails the deploy.
+      - name: Notify IndexNow
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: 37e6386a17091b6a66720a67dde4f95d
+          INDEXNOW_ALL: ${{ inputs.indexnow_all && 'true' || 'false' }}
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os, re, urllib.request
+          host = "mirigi.com"
+          key = os.environ["INDEXNOW_KEY"]
+          submit_all = os.environ["INDEXNOW_ALL"] == "true"
+          now = datetime.datetime.now(datetime.timezone.utc)
+          with urllib.request.urlopen(f"https://{host}/sitemap.xml?run={os.environ['GITHUB_RUN_ID']}", timeout=60) as r:
+              xml = r.read().decode()
+          urls = []
+          for block in re.findall(r"<url>(.*?)</url>", xml, re.S):
+              loc = re.search(r"<loc>(.*?)</loc>", block).group(1).strip()
+              m = re.search(r"<lastmod>(.*?)</lastmod>", block)
+              recent = m and now - datetime.datetime.fromisoformat(m.group(1).strip()) <= datetime.timedelta(days=2)
+              if submit_all or recent:
+                  urls.append(loc)
+          print(f"{len(urls)} URL(s) to submit (all={submit_all})")
+          if not urls:
+              raise SystemExit(0)
+          body = json.dumps({"host": host, "key": key,
+                             "keyLocation": f"https://{host}/{key}.txt",
+                             "urlList": urls[:10000]}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, method="POST",
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          with urllib.request.urlopen(req, timeout=60) as r:
+              print("IndexNow response:", r.status)
+          PY

@@ -146,18 +146,28 @@ layout: default
    margin of 5rem made the column very tall). */
 .about-section .home-about-body p { margin-bottom: 1.5rem; }
 .about-section .home-about-body p:last-child { margin-bottom: 0; }
-/* Side by side (xl): the photo fills the full height of the text column,
-   cropped to fit, instead of floating as a small box beside tall text. */
+/* Side by side (xl), like the feature pages: the photo takes the full height
+   of the text column, bleeds out to the left edge of the window and fades into
+   the background on the text side. The xl container is 1140px wide with 15px
+   padding, so the bleed is half the leftover window width plus that padding. */
 @media (min-width: 1200px) {
   .about-section .image-container {
     align-self: stretch;
     height: auto;
+    overflow: visible;
   }
   .about-section .home-about-image {
-    width: 100%;
+    position: absolute;
+    top: 0;
+    right: 0;
     height: 100%;
+    width: calc(100% + (100vw - 1140px) / 2 + 15px);
+    max-width: none;
     object-fit: cover;
+    -webkit-mask-image: linear-gradient(to right, black 60%, transparent 100%);
+    mask-image: linear-gradient(to right, black 60%, transparent 100%);
   }
+  .about-section .featured-text-right { border-left: none; }
 }
 .home-about-body p em     { color: #3c3c3c; font-style: italic; }
 

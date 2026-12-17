@@ -440,7 +440,7 @@
     // Format date based on language
     function formatDate(lang) {
       const options = { year: 'numeric', month: 'long', day: 'numeric' };
-      const locale = lang === 'es' ? 'es-ES' : lang === 'fr' ? 'fr-FR' : 'en-US';
+      const locale = lang === 'es' ? 'es-ES' : lang === 'fr' ? 'fr-FR' : lang === 'pt' ? 'pt-BR' : lang === 'it' ? 'it-IT' : 'en-US';
       return new Date().toLocaleDateString(locale, options);
     }
 
@@ -542,12 +542,12 @@
               <h4 style="font-family: 'Montserrat', sans-serif; font-weight: 600; color: var(--luxury-charcoal); margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--luxury-gold);">${escapeHtml(T.base_platform)}</h4>
               <div style="display: flex; justify-content: space-between; padding: 0.5rem 0;">
                 <span>${escapeHtml(T.digital_portal_system)}</span>
-                <span style="font-weight: 600;">$${priceNum.toFixed(2)}/unit/${T.lang === 'en' ? 'month' : T.lang === 'es' ? 'mes' : 'mois'}</span>
+                <span style="font-weight: 600;">$${priceNum.toFixed(2)}/unit/${({es: 'mes', fr: 'mois', pt: 'mês', it: 'mese'})[T.lang] || 'month'}</span>
               </div>
               ${unitsNum > 0 ? `
                 <div style="display: flex; justify-content: space-between; padding: 0.5rem 0; margin-top: 0.5rem; border-top: 1px solid #eee;">
                   <span>${unitsNum} units × $${priceNum.toFixed(2)}</span>
-                  <span style="font-weight: 600;">$${monthlyTotal.toFixed(2)}/${T.lang === 'en' ? 'month' : T.lang === 'es' ? 'mes' : 'mois'}</span>
+                  <span style="font-weight: 600;">$${monthlyTotal.toFixed(2)}/${({es: 'mes', fr: 'mois', pt: 'mês', it: 'mese'})[T.lang] || 'month'}</span>
                 </div>
                 <div style="display: flex; justify-content: space-between; padding: 1rem 0; margin-top: 0.5rem; border-top: 2px solid var(--luxury-gold); font-size: 1.2rem; font-weight: 600;">
                   <span>${escapeHtml(T.annual_investment)}</span>

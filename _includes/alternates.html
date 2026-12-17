@@ -1,0 +1,46 @@
+{%- comment -%}
+  hreflang alternates, so search engines and AI answer engines know that the
+  /en/ /es/ /fr/ /pt/ /it/ versions are one page in five languages.
+
+  - Equivalents are found the same way as the language switcher in header.html:
+    features and customers by slug, standalone pages by `ref`, homes by layout.
+  - The English home is served twice (/ and /en/: index.md is a symlink to
+    en/index.md). The root is the canonical English home: alternates and
+    x-default point to it, and _config.yml sets canonical_url on en/index.md.
+    / must keep working: printed brochure QR codes encode https://mirigi.com/?demo=1.
+  - The canonical tag itself comes from jekyll-seo-tag ({% seo %}), once.
+  - Alternates are emitted only when the page exists in another language.
+{%- endcomment -%}
+{%- assign _home_en = '/' | absolute_url -%}
+{%- assign _alts = '' | split: '' -%}
+{%- for lang in site.languages -%}
+  {%- assign _url = nil -%}
+  {%- if page.layout == 'index' -%}
+    {%- if lang == 'en' -%}{%- assign _url = _home_en -%}{%- else -%}{%- assign _url = '/' | append: lang | append: '/' | absolute_url -%}{%- endif -%}
+  {%- elsif page.collection == 'features' -%}
+    {%- assign _eq = site.features | where: 'lang', lang | where: 'slug', page.slug | first -%}
+    {%- if _eq -%}{%- assign _url = _eq.url | absolute_url -%}{%- endif -%}
+  {%- elsif page.collection == 'customers' -%}
+    {%- assign _eq = site.customers | where: 'lang', lang | where: 'slug', page.slug | first -%}
+    {%- if _eq -%}{%- assign _url = _eq.url | absolute_url -%}{%- endif -%}
+  {%- elsif page.ref -%}
+    {%- assign _eq = site.pages | where: 'lang', lang | where: 'ref', page.ref | first -%}
+    {%- if _eq -%}{%- assign _url = _eq.url | absolute_url -%}{%- endif -%}
+  {%- endif -%}
+  {%- if _url -%}
+    {%- assign _code = lang -%}
+    {%- if lang == 'pt' -%}{%- assign _code = 'pt-BR' -%}{%- endif -%}
+    {%- assign _pair = _code | append: '|' | append: _url -%}
+    {%- assign _alts = _alts | push: _pair -%}
+    {%- if lang == 'en' -%}{%- assign _default = _url -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if _alts.size > 1 -%}
+  {%- for _a in _alts -%}
+    {%- assign _p = _a | split: '|' %}
+  <link rel="alternate" hreflang="{{ _p[0] }}" href="{{ _p[1] }}">
+  {%- endfor -%}
+  {%- if _default %}
+  <link rel="alternate" hreflang="x-default" href="{{ _default }}">
+  {%- endif -%}
+{%- endif %}

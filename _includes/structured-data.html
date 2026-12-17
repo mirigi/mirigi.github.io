@@ -155,18 +155,20 @@
   BreadcrumbList: improves AI navigation for feature & customer pages.
 {%- endcomment -%}
 {% if page.collection == 'features' or page.collection == 'customers' %}
+{%- comment -%} English home is / (canonical), the others /xx/ {%- endcomment -%}
+{%- if page.lang == 'en' -%}{%- assign home_path = '/' -%}{%- else -%}{%- assign home_path = '/' | append: page.lang | append: '/' -%}{%- endif -%}
 {%- assign section_label = 'Features' -%}
-{%- assign section_path = '/' | append: page.lang | append: '/#features' -%}
+{%- assign section_path = home_path | append: '#features' -%}
 {% if page.collection == 'customers' %}
   {%- assign section_label = 'Buildings' -%}
-  {%- assign section_path = '/' | append: page.lang | append: '/#customers' -%}
+  {%- assign section_path = home_path | append: '#customers' -%}
 {% endif %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Mirigi", "item": "{{ site.url }}/{{ page.lang }}/" },
+    { "@type": "ListItem", "position": 1, "name": "Mirigi", "item": "{{ site.url }}{{ home_path }}" },
     { "@type": "ListItem", "position": 2, "name": "{{ section_label }}", "item": "{{ site.url }}{{ section_path }}" },
     { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": "{{ page.url | absolute_url }}" }
   ]

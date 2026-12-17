@@ -27,7 +27,7 @@
   <meta name="description" content="{{ page.description | default: site.description }}">
   <meta name="keywords" content="{{ page.keywords | default: 'condo management software, building concierge software, digital concierge software, resident experience platform, amenity booking software, HOA management software, condo software, luxury condominium management, valet management, delivery and package tracking, smart building technology, MDU, mirigi' }}">
   <meta name="robots" content="{{ page.robots | default: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' }}">
-  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% include alternates.html %}
   <meta name="author" content="{{ site.author | default: 'mirigi.com' }}">
   <!-- ChatGPT business profile ownership verification -->
   <meta name="business-profile-verification" content="VctIO_DORWJITR821CXuE6fvZMQh4C3Cemot4TIUYtE">
@@ -40,7 +40,6 @@
   <meta property="og:title" content="{{ page.title | default: site.title }}">
   <meta property="og:description" content="{{ page.description | default: site.description }}">
   <meta property="og:image" content="{{ page.image | default: '/img/mirigi-social-card.jpg' | absolute_url }}">
-  <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:type" content="{{ page.type | default: 'website' }}">
   <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:locale" content="{{ page.lang | default: 'en_US' }}">
@@ -90,7 +89,7 @@
           <li class="nav-item">
             <div class="nav-link nav-langs">
               <small>
-            {% assign langselector = '/' | append: page.lang  | append: '/' %}
+            {% if page.lang == 'en' %}{% assign langselector = '/' %}{% else %}{% assign langselector = '/' | append: page.lang | append: '/' %}{% endif %}
               {% for lang in site.languages %}
                 {% if page.collection == "features" %}
                   {% assign _equiv = site.features | where: "lang", lang | where: "slug", page.slug | first %}
@@ -104,7 +103,7 @@
                 {% if _equiv %}
                   {% assign _lang_url = _equiv.url %}
                 {% else %}
-                  {% assign _lang_url = '/' | append: lang | append: '/' %}
+                  {% if lang == 'en' %}{% assign _lang_url = '/' %}{% else %}{% assign _lang_url = '/' | append: lang | append: '/' %}{% endif %}
                 {% endif %}
               <a href="{{ _lang_url }}" class="nav-lang{% if lang == page.lang %} is-current{% endif %}" title="{{site.data[lang].label }}">{{ lang | upcase }}&nbsp;{{ site.data[lang].icon }}</a>&nbsp;
               {% endfor %}

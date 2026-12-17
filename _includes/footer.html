@@ -75,7 +75,7 @@
             {% if l == page.lang %}
               <span style="color:#c9a961;">{{ l }}</span>
             {% else %}
-              <a href="/{{ l }}/"
+              <a href="{% if l == 'en' %}/{% else %}/{{ l }}/{% endif %}"
                  style="color:#9e9890; text-decoration:none;"
                  onmouseover="this.style.color='#c9a961'" onmouseout="this.style.color='#9e9890'">{{ l }}</a>
             {% endif %}

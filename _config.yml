@@ -165,6 +165,13 @@ defaults:
       path: "it/"
     values:
       lang: "it"
+  # The English home is served at / and /en/ (index.md is a symlink to
+  # en/index.md): / is the canonical one. Scoped by path, so only /en/ gets it.
+  - scope:
+      path: "en/index.md"
+    values:
+      canonical_url: "https://mirigi.com/"
+      sitemap: false
   # Exclude proposal pages from sitemap (internal sales tools)
   - scope:
       path: "proposal*.html"

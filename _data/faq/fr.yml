@@ -1,0 +1,232 @@
+# FAQ catalog, fr. Same ids, groups and tags in every language file
+# (_data/faq/<lang>.yml); check with: python3 scripts/check-faq.py
+# - tags: "home" shows the item on the homepage FAQ; a feature slug shows it at
+#   the bottom of that feature page (pages can add tags with `faq_tags:`).
+# - Rules: CLAUDE.md, "Sell the story" (FAQ exception): say WHAT Mirigi can do,
+#   verified in the code, never HOW to configure it.
+# - Avoid putting one question on every page (duplicate content).
+groups:
+- id: about
+  title: À propos de Mirigi
+- id: residents
+  title: Pour les résidents
+- id: management
+  title: Pour la gestion de l'immeuble
+- id: getting-started
+  title: Premiers pas
+items:
+- id: what-is-mirigi
+  group: about
+  tags:
+  - home
+  q: Qu'est-ce que Mirigi ?
+  a: 'Mirigi est la plateforme de conciergerie numérique complète d''un immeuble résidentiel de luxe : un seul système qui permet aux résidents d''accéder à chaque service et au personnel d''opérer chaque fonction, le tout aux couleurs de l''immeuble. Elle couvre réservations, voiturier, livraisons, accès visiteurs, maintenance, domotique, charges, rapports, sondages et communications résidents, à travers l''application résident, l''écran tactile du logement et la console du personnel. En son centre se trouve Miri, un agent de conciergerie IA qui ne se contente pas de répondre. Elle agit pour le résident, de bout en bout, dans sa langue. Miri accompagne aussi directement le personnel pour gérer les opérations quotidiennes en langage naturel, notamment le tri, la priorisation et l’attribution des ordres de travail à l’équipe.'
+- id: miri-vs-chatbot
+  group: about
+  tags:
+  - home
+  - 0-ai-concierge
+  q: En quoi Miri est-elle différente d'un chatbot ?
+  a: Miri est un agent IA qui agit, pas seulement qui répond. Le résident formule sa demande en langage naturel et Miri passe la commande, coordonne le voiturier ou réserve l'installation de bout en bout, en utilisant les mêmes flux que le personnel de l'immeuble utilise déjà au quotidien. Miri accompagne aussi directement le personnel pour gérer les opérations quotidiennes en langage naturel, notamment le tri, la priorisation et l’attribution des ordres de travail à l’équipe.
+- id: experience
+  group: about
+  tags:
+  - home
+  q: Sur quelle expérience Mirigi est-elle construite ?
+  a: 'Mirigi est né comme concept de produit en 2003 et sa première version a été commercialisée en 2006 : il repose donc sur vingt ans d''apprentissage opérationnel dans des immeubles résidentiels de luxe à travers les Amériques. Khimo en est propriétaire et le développe depuis 2017. Mirigi est la plateforme moderne qui consolide ces années de flux affinés, avec la couche IA de conciergerie ajoutée dans la dernière génération. Les résidents bénéficient d''une interface contemporaine ; l''immeuble fonctionne sur des fondations affinées pendant deux décennies.'
+- id: where
+  group: about
+  tags:
+  - home
+  q: Où Mirigi est-elle basée ?
+  a: Mirigi est un service global avec des bureaux à Miami (Floride), Montevideo (Uruguay) et Punta del Este (Uruguay). L'équipe déploie de la conciergerie de luxe dans des propriétés résidentielles partout dans le monde, avec une expérience concentrée à travers les Amériques et la maturité opérationnelle pour intégrer des immeubles sur n'importe quel marché.
+- id: languages
+  group: about
+  tags:
+  - home
+  q: Quelles langues Mirigi prend-elle en charge ?
+  a: Chaque immeuble peut utiliser la langue dont il a besoin. Les propriétés choisissent une langue par défaut, et chaque résident peut ensuite choisir la sienne ; Mirigi traduit automatiquement les communications dans la langue du résident. Idéal pour les résidences multilingues comme celles de Miami, où l'anglais, l'espagnol, le portugais et d'autres langues cohabitent sous un même toit.
+- id: privacy
+  group: about
+  tags:
+  - home
+  q: Comment Mirigi protège-t-elle la vie privée des résidents ?
+  a: Les données des résidents sont cloisonnées par rôle et par logement, de sorte que chaque utilisateur (résident, concierge, voiturier, gestionnaire) ne voit que ce dont il a besoin. Mirigi ne vend ni ne partage les informations des résidents, et la plateforme est exploitée directement par l'équipe Mirigi.
+- id: install-app
+  group: residents
+  tags:
+  - home
+  - whatsapp-miri
+  q: Les résidents doivent-ils installer une application ?
+  a: 'Mirigi est livrée avec une application mobile aux couleurs de l''immeuble que la plupart des résidents utilisent et que nous recommandons : c''est l''un des moyens principaux d''accéder au système. La plateforme est aussi accessible depuis l''écran tactile installé dans le logement et via un lien web, donc l''installation sur téléphone n''est pas strictement obligatoire. Beaucoup d''interactions se font simplement en parlant à Miri.'
+- id: amenities-how
+  group: residents
+  tags:
+  - home
+  - amenities-reservations
+  q: Comment fonctionnent les réservations d'installations ?
+  a: Les résidents voient un calendrier en direct de ce qui est disponible (le barbecue, le spa, la salle de réception, la salle de sport) et réservent l'horaire souhaité en quelques secondes. Les réservations sont confirmées immédiatement, des rappels partent automatiquement et tout frais d'utilisation est imputé au logement. Miri peut aussi réserver à la demande.
+- id: valet-how
+  group: residents
+  tags:
+  - home
+  - valet-parking
+  q: Comment fonctionne la fonctionnalité voiturier ?
+  a: Les résidents demandent leur voiture depuis l'application, l'écran tactile ou en parlant à Miri avant de quitter le logement, puis suivent l'état en temps réel. Mirigi les prévient dès que la voiture est à l'entrée, et les invités peuvent demander leur propre voiture plus tard via un lien ou un QR envoyé par l'équipe voiturier.
+- id: package-arrives
+  group: residents
+  tags:
+  - home
+  - delivery-tracking
+  q: Que se passe-t-il à l'arrivée d'un colis ?
+  a: Le personnel d'accueil enregistre la livraison avec le coursier et le logement destinataire. Le résident reçoit une notification instantanée sur le canal qu'il préfère (push, boîte de l'application ou e-mail) avec les détails, et le colis attend dans la salle de stockage jusqu'au retrait. Plusieurs colis par logement sont suivis individuellement.
+- id: restaurant-orders
+  group: residents
+  tags:
+  - home
+  - restaurants
+  q: Peut-on commander dans les restaurants depuis Mirigi ?
+  a: Oui. Les résidents parcourent le menu complet du restaurant de l'immeuble ou des restaurants partenaires, choisissent les variantes de plat, passent commande et suivent l'état en temps réel de la cuisine à la livraison, tout depuis la même application. Miri prend également la commande en conversation.
+- id: smart-home
+  group: residents
+  tags:
+  - home
+  - intelligent-home
+  q: Mirigi peut-elle piloter ma maison intelligente ?
+  a: Lorsque l'immeuble dispose d'un contrôleur domotique compatible, Mirigi se connecte à celui-ci pour que les résidents pilotent éclairage, climatisation, stores et scènes depuis la même application. Miri peut déclencher des commandes nommées et des macros, en plus de tout le reste qu'elle fait déjà.
+- id: housekeeping
+  group: management
+  tags:
+  - home
+  - housekeeping
+  q: Comment Mirigi organise-t-elle le ménage ?
+  a: Le ménage propose des contrôles de type hôtel Ne pas déranger / demander le ménage ou une planification de nettoyages ponctuels et récurrents. Dans les deux modes, la console aide à planifier les affectations et le personnel rend compte depuis son téléphone, par texte ou notes dictées à la voix. Les résidents peuvent demander à Miri « Réserve le ménage tous les vendredis » pour organiser un service récurrent.
+- id: inventory
+  group: management
+  tags:
+  - home
+  - inventory
+  q: L’inventaire peut-il être utilisé par les autres services de l’immeuble ?
+  a: Oui. L’inventaire se connecte aux autres modules pour enregistrer les fournitures consommées pendant le travail. Un technicien peut prendre une ampoule en stock et l’enregistrer sur la demande de maintenance, en mettant à jour l’inventaire et en conservant la trace du matériau utilisé.
+- id: miri-for-staff
+  group: management
+  tags:
+  - home
+  - staff-console
+  - 0-ai-concierge
+  q: Miri accompagne-t-elle aussi le personnel de l’immeuble ?
+  a: Oui. Miri est aussi un agent IA pour les opérations de la réception, de la maintenance et de la direction. Le personnel peut gérer les opérations quotidiennes en langage naturel, lui demander d’effectuer des tâches et de coordonner le travail de l’équipe.
+- id: work-order-triage
+  group: management
+  tags:
+  - home
+  - staff-console
+  - service-requests
+  q: Miri peut-elle exécuter des processus en plusieurs étapes, comme le tri des ordres de travail ?
+  a: Oui. Miri peut trier les ordres de travail ouverts, définir les priorités et les attribuer au personnel concerné. Elle exécute les étapes du processus et aide l’équipe à transformer les demandes entrantes en travail organisé et prêt à être pris en charge.
+- id: multi-building
+  group: management
+  tags:
+  - home
+  - staff-console
+  q: Une société de gestion peut-elle accéder à plusieurs immeubles depuis la console du personnel ?
+  a: Oui. Selon les besoins, le personnel autorisé peut accéder à plusieurs immeubles et passer de l’un à l’autre depuis la même console. Les sociétés qui gèrent plusieurs propriétés peuvent ainsi travailler avec un accès défini par les rôles et permissions de chaque membre de l’équipe dans chaque immeuble.
+- id: busy-front-desk
+  group: management
+  tags:
+  - home
+  - staff-console
+  q: La console du personnel de Mirigi est-elle assez solide pour piloter une réception très active ?
+  a: Oui, le front-of-house est là où Mirigi a commencé. La console du personnel est un cockpit d'opérations en temps réel affiné par vingt ans d'opération d'immeubles, avec des vues dédiées pour les équipes de réception, conciergerie, direction, sécurité, voiturier, maintenance et restauration. Livraisons en attente, la file du voiturier en direct avec code couleur sur le temps d'attente, invités préautorisés, demandes ouvertes et activité récente atterrissent sur un seul écran, rafraîchi à l'instant où quelque chose change. Pensée d'abord pour ceux qui ouvrent la porte, pas un produit de back-office avec un onglet de réception ajouté.
+- id: roles
+  group: management
+  tags:
+  - home
+  - staff-console
+  q: Les différents membres du personnel peuvent-ils voir des choses différentes ?
+  a: 'Oui. Mirigi définit l''accès de chaque membre de l''équipe par rôle : réception, conciergerie, directeur, directeur adjoint, sécurité, voiturier, chef voiturier, maintenance, personnel de restauration. Chaque rôle voit exactement le travail qui lui revient, avec une piste d''audit complète de qui a fait quoi et quand. Rôles et permissions se configurent par immeuble, de sorte que la propriété décide de la structure de son opération.'
+- id: tablet-phone
+  group: management
+  tags:
+  - home
+  - staff-console
+  q: L'équipe peut-elle piloter l'immeuble depuis une tablette ou un téléphone ?
+  a: Oui. La console du personnel fonctionne sur navigateur de bureau à la réception, sur tablette derrière le bar et sur téléphone dans la main du technicien de maintenance. Les actions sensibles sont protégées par une authentification à deux facteurs, et l'interface est multilingue pour que l'équipe de chaque ville travaille dans sa langue.
+- id: visitors
+  group: management
+  tags:
+  - home
+  - visitors
+  q: Comment fonctionne l'autorisation des visiteurs ?
+  a: Les résidents préautorisent les invités en quelques secondes (nom, date, horaire récurrent si besoin) et la réception les accueille par leur nom sans appel téléphonique. Les autorisations peuvent être ponctuelles ou récurrentes, et l'historique complet des arrivées est consultable par le personnel.
+- id: service-requests
+  group: management
+  tags:
+  - home
+  - service-requests
+  q: Comment Mirigi gère-t-elle la maintenance et les demandes de service ?
+  a: 'Les résidents soumettent une demande de maintenance ou de service depuis la même application : décrivent le sujet, choisissent un créneau, joignent une photo si utile. Les demandes sont routées par catégorie, attribuées au personnel avec des niveaux de priorité, escaladées si elles ne sont pas traitées et clôturées avec un historique que le résident peut consulter. Miri accompagne aussi directement le personnel pour gérer les opérations quotidiennes en langage naturel, notamment le tri, la priorisation et l’attribution des ordres de travail à l’équipe.'
+- id: reports
+  group: management
+  tags:
+  - home
+  - reports
+  q: Peut-on produire des rapports sur l'activité de l'immeuble ?
+  a: 'Oui. Les rapports de Mirigi sont entièrement personnalisables par immeuble : toute question à laquelle vos données peuvent répondre, présentée comme un graphique clair à l''écran ou téléchargeable en tableur. Les groupes typiques sont notifications, réservations, livraisons, véhicules et demandes, et les rapports s''exécutent à la demande avec les paramètres qui comptent.'
+- id: cameras
+  group: management
+  tags:
+  - home
+  - cameras
+  q: Les résidents peuvent-ils voir les caméras de l'immeuble ?
+  a: Lorsque l'immeuble dispose de caméras IP installées, Mirigi intègre les flux sélectionnés (terrasse de la piscine, hall, front de mer, entrée du parking) dans la même application que les résidents utilisent déjà. Chaque caméra est configurée par immeuble avec son propre nom et ses règles de visibilité.
+- id: announcements-polls
+  group: management
+  tags:
+  - home
+  - polls
+  - paperless
+  q: Mirigi gère-t-elle les annonces et les sondages auprès des résidents ?
+  a: Oui. Le module de communication sans papier envoie des annonces et des avis aux résidents par les canaux qu'ils privilégient, avec accusés de lecture et ciblage par logement. Le module de sondages organise des votes structurés avec résultats agrégés, utile pour les décisions sur les installations, les votes du conseil et les sondages rapides.
+- id: accounting
+  group: management
+  tags:
+  - home
+  - expenses-integration
+  q: Mirigi s'intègre-t-elle au système comptable de l'immeuble ?
+  a: Mirigi se connecte à la plateforme comptable de l'administrateur pour que les résidents consultent leur solde, parcourent l'historique de mouvements et payent en ligne. Les charges générées dans Mirigi (frais d'utilisation des installations, services) sont renvoyées automatiquement vers le système comptable, supprimant la double saisie.
+- id: branding
+  group: getting-started
+  tags:
+  - home
+  - fully-customizable
+  q: L'application peut-elle porter l'identité de notre immeuble ?
+  a: Oui. L'application résident, l'écran tactile du logement et les notifications portent le nom, le logo et l'identité visuelle de l'immeuble, et la propriété peut être publiée comme sa propre application de marque sur l'App Store et Google Play. Chaque immeuble a son propre thème, pas d'expérience générique Mirigi.
+- id: panic
+  group: getting-started
+  tags:
+  - home
+  - panic
+  q: Que se passe-t-il en cas de panique ou d'urgence ?
+  a: 'Les résidents déclenchent une alerte de panique depuis la même application : incendie, sécurité ou médicale, avec double confirmation pour éviter les déclenchements accidentels. L''alerte atteint immédiatement les rôles du personnel configurés pour cet immeuble, en portant le logement, le nom du résident et le contact d''urgence, afin que la réponse soit coordonnée dès la première seconde.'
+- id: automation
+  group: getting-started
+  tags:
+  - home
+  - building-automation
+  q: Comment fonctionne la domotique de l'immeuble ?
+  a: Une passerelle domotique intègre les capteurs et commandes existants de l'immeuble dans Mirigi (température de la piscine, lumières du hall, portail d'entrée, pompes des fontaines) pour que résidents et personnel agissent depuis la même application. Tout ce qui est câblé dans l'immeuble peut apparaître comme une lecture à consulter ou un bouton à actionner, aux côtés des messages et réservations.
+- id: customization
+  group: getting-started
+  tags:
+  - home
+  - other-features-and-customization-abilities
+  - fully-customizable
+  q: Mirigi peut-elle être adaptée à nos besoins spécifiques ?
+  a: Oui. Au-delà des modules standard, Mirigi devise et développe des modules sur mesure par propriété, livrés dans la même application de marque que les résidents utilisent déjà. Pages d'information personnalisées, formulaires de demande sur mesure, flux spécifiques à l'immeuble et intégrations font partie de l'offre.
+- id: demo
+  group: getting-started
+  tags:
+  - home
+  q: Comment réserver une démo ?
+  a: 'Utilisez le bouton Réserver une démo n''importe où sur le site, ou écrivez à info@mirigi.com. Nous organiserons une démonstration privée de 30 minutes adaptée à votre propriété : fonctionnalités réelles en marche, sans diapositives, sans engagement.'

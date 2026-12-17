@@ -1,0 +1,135 @@
+{%- comment -%}
+  FAQ section rendered from the per-language catalog _data/faq/<lang>.yml.
+
+  Usage:
+    {% include faq.html want="home" grouped=true theme="dark" %}      (homepage)
+    {% include faq.html want=page.slug theme="light" %}                (feature page)
+
+  - want: comma-separated tags; an item is shown when any of its tags matches.
+    Feature pages also add the tags listed in their front matter `faq_tags`.
+  - grouped: show the catalog groups as headings (homepage).
+  - Each language file has the same ids and tags; check with scripts/check-faq.py.
+{%- endcomment -%}
+{%- assign _lang = page.lang | default: 'en' -%}
+{%- assign _faq = site.data.faq[_lang] -%}
+{%- assign _wantstr = include.want -%}
+{%- if page.faq_tags -%}{%- assign _extra = page.faq_tags | join: ',' -%}{%- assign _wantstr = _wantstr | append: ',' | append: _extra -%}{%- endif -%}
+{%- assign _want = _wantstr | split: ',' -%}
+{%- assign _sel = ',' -%}
+{%- for it in _faq.items -%}
+  {%- if it.q -%}
+    {%- assign _hit = false -%}
+    {%- for t in _want -%}{%- assign _t = t | strip -%}{%- if it.tags contains _t -%}{%- assign _hit = true -%}{%- endif -%}{%- endfor -%}
+    {%- if _hit -%}{%- assign _sel = _sel | append: it.id | append: ',' -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if _sel != ',' -%}
+<section class="faq-section faq-section--{{ include.theme | default: 'dark' }}" id="faq" itemscope itemtype="https://schema.org/FAQPage">
+  <div class="container">
+    <span class="faq-label">{{ site.data[_lang].faq_eyebrow | default: "Frequently asked questions" }}</span>
+    <div class="faq-list">
+      {%- assign _first = true -%}
+      {%- if include.grouped -%}
+        {%- for g in _faq.groups -%}
+          {%- assign _first = true -%}
+          {%- capture _items -%}
+            {%- for it in _faq.items -%}
+              {%- assign _key = ',' | append: it.id | append: ',' -%}
+              {%- if it.group == g.id and _sel contains _key -%}
+        <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"{% if _first %} open{% endif %}>
+          <summary itemprop="name">{{ it.q }}</summary>
+          <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <div itemprop="text">{{ it.a }}</div>
+          </div>
+        </details>
+                {%- assign _first = false -%}
+              {%- endif -%}
+            {%- endfor -%}
+          {%- endcapture -%}
+          {%- assign _trim = _items | strip -%}
+          {%- if _trim != '' %}
+      <div class="faq-group">
+        <h3 class="faq-group-title">{{ g.title }}</h3>
+        {{ _items }}
+      </div>
+          {%- endif -%}
+        {%- endfor -%}
+      {%- else -%}
+        {%- for it in _faq.items -%}
+          {%- assign _key = ',' | append: it.id | append: ',' -%}
+          {%- if _sel contains _key %}
+        <details class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question"{% if _first %} open{% endif %}>
+          <summary itemprop="name">{{ it.q }}</summary>
+          <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+            <div itemprop="text">{{ it.a }}</div>
+          </div>
+        </details>
+            {%- assign _first = false -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endif %}
+    </div>
+  </div>
+</section>
+<style>
+/* Shared FAQ look. Dark: homepage, between Features and Buildings.
+   Light: bottom of feature pages, on the page's pearl background. */
+.faq-section { padding: 5rem 0 4.5rem; }
+.faq-section--dark { background: #1c1a18; }
+.faq-section--light { background: #f2efe9; padding-top: 3.5rem; }
+.faq-section .faq-label {
+  display: block; text-align: center;
+  font-family: 'DM Sans','Open Sans',sans-serif;
+  font-size: .76rem; font-weight: 600;
+  letter-spacing: .22em; text-transform: uppercase;
+  color: #c9a961;
+  margin: 0 0 2.4rem;
+}
+.faq-list { max-width: 760px; margin: 0 auto; }
+.faq-group-title {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 400; font-size: 1.35rem; letter-spacing: -0.01em;
+  color: #e8e0d4;
+  margin: 2.6rem 0 .5rem;
+}
+.faq-group:first-of-type .faq-group-title { margin-top: 0; }
+.faq-item { border-bottom: 1px solid rgba(242,239,233,0.14); }
+.faq-item:first-of-type { border-top: 1px solid rgba(242,239,233,0.14); }
+.faq-item > summary {
+  list-style: none; cursor: pointer;
+  padding: 1.35rem 2.2rem 1.35rem 0;
+  position: relative;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1.22rem; font-weight: 400;
+  color: #f2efe9;
+  line-height: 1.35; letter-spacing: -0.005em;
+  transition: color .2s;
+}
+.faq-item > summary::-webkit-details-marker { display: none; }
+.faq-item > summary::after {
+  content: '+';
+  position: absolute; right: .2rem; top: 50%;
+  transform: translateY(-50%);
+  font-family: 'DM Sans','Open Sans',sans-serif;
+  font-size: 1.5rem; color: #c9a961;
+  transition: transform .25s ease; line-height: 1;
+}
+.faq-item[open] > summary::after { transform: translateY(-50%) rotate(45deg); }
+.faq-item > summary:hover { color: #d8bd7e; }
+.faq-answer {
+  padding: 0 2.2rem 1.5rem 0;
+  font-family: 'DM Sans','Open Sans',sans-serif;
+  font-size: 1rem; line-height: 1.65;
+  color: #c5bcaf;
+}
+.faq-section--light .faq-item { border-bottom-color: rgba(28,26,24,0.12); }
+.faq-section--light .faq-item:first-of-type { border-top-color: rgba(28,26,24,0.12); }
+.faq-section--light .faq-item > summary { color: #1c1a18; }
+.faq-section--light .faq-item > summary:hover { color: #a8873f; }
+.faq-section--light .faq-answer { color: #4a4540; }
+@media (max-width: 768px) {
+  .faq-section { padding: 3.5rem 0 3rem; }
+  .faq-item > summary { font-size: 1.05rem; padding: 1.1rem 1.8rem 1.1rem 0; }
+}
+</style>
+{%- endif -%}

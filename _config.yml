@@ -29,7 +29,7 @@ same_as:
 # Locale settings
 locale: en_US
 timezone: America/New_York
-exclude: ["README.md", "README.dev.md", "Gemfile", "Gemfile.lock", "node_modules", "package.json", "package-lock.json", "gulpfile.js", "Makefile", "Dockerfile", "*.sh", "*.fml", "error.log", "tulp", "_site_viejo", "docs", "A4_PRINT_FIX_GUIDE.md", "PROPOSAL_IMPLEMENTATION_SUMMARY.md", "PROPOSAL_QUICKSTART.md", "PROPOSAL_QUICK_REFERENCE.md", "PROPOSAL_SYSTEM.md", "SECURITY_AUDIT_REPORT.md", "SECURITY_BYPASS_DEMOS.md", "SECURITY_CHECKLIST.md", "SECURITY_EXECUTIVE_SUMMARY.md", "markdownFilesystem.md", "task.md", "internal", ".claude"]
+exclude: ["README.md", "README.dev.md", "Gemfile", "Gemfile.lock", "node_modules", "package.json", "package-lock.json", "gulpfile.js", "Makefile", "Dockerfile", "*.sh", "*.fml", "error.log", "tulp", "_site_viejo", "docs", "A4_PRINT_FIX_GUIDE.md", "PROPOSAL_IMPLEMENTATION_SUMMARY.md", "PROPOSAL_QUICKSTART.md", "PROPOSAL_QUICK_REFERENCE.md", "PROPOSAL_SYSTEM.md", "SECURITY_AUDIT_REPORT.md", "SECURITY_BYPASS_DEMOS.md", "SECURITY_CHECKLIST.md", "SECURITY_EXECUTIVE_SUMMARY.md", "markdownFilesystem.md", "task.md", "CLAUDE.md", "AGENTS.md", "**/CLAUDE.md", "**/AGENTS.md", "internal", ".claude", "scripts"]
 # internal/ is the private mirigi-press repo (confidential, gitignored) and .claude/ holds
 # local worktrees: neither may ever be built into the site, not even locally.
 sass:

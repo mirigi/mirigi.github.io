@@ -12,9 +12,9 @@ When fact-checking or extending any feature/FAQ/copy, ground claims against the 
 
 | Repo | Path (local sibling) | Tech | Use it to verify... |
 |---|---|---|---|
-| **Backend** | `/home/fede/repos/mirigi/mirigi/mirigi-backend/` | Python (`app/`) | Source of truth. Endpoints, business logic, state machines, AI tools (`mirigi_*` in `app/resident/ws/v2/ai_chat.py`), event constants, schema, all real capabilities. Search `app/staff/`, `app/resident/`, `app/model/` for grounding. |
-| **Resident frontend** | `/home/fede/repos/mirigi/mirigi-frontend/` | React | What residents see/do. Use to verify the resident-side UI for any feature claim. |
-| **Staff portal** | `/home/fede/repos/mirigi/mirigi-staff/` | React 19 + Vite + TypeScript + Tailwind v4, runs on `:3001`, see `src/pages/` and `src/api/` | What staff and management see/do. Use to verify staff-console claims (operations dashboards, reports, valet queue, package log, role-based access). |
+| **Backend** | `/home/fede/repos/mirigi/src/mirigi-backend/` | Python (`app/`) | Source of truth. Endpoints, business logic, state machines, AI tools (FIXME: `app/resident/ws/v2/ai_chat.py` and the `mirigi_*` tools are not in the Nov 2026 checkout; locate them before grounding Miri claims), event constants, schema, all real capabilities. Search `app/staff/`, `app/resident/`, `app/model/` for grounding. |
+| **Resident frontend** | `/home/fede/repos/mirigi/src/mirigi-frontend/` | React | What residents see/do. Use to verify the resident-side UI for any feature claim. |
+| **Staff portal** | `/home/fede/repos/mirigi/src/mirigi-staff/` | React 19 + Vite + TypeScript + Tailwind v4, runs on `:3001`, see `src/pages/` and `src/api/` | What staff and management see/do. Use to verify staff-console claims (operations dashboards, reports, valet queue, package log, role-based access). |
 
 **Grounding rule:** if a claim names a specific capability, such as "residents can ask Miri to book the amenity", "the staff console flags packages for pickup", or "boards run custom reports on demand", open the matching repo and verify the endpoint/page/tool exists before publishing. If it doesn't, soften the claim or remove it. The fact-check agents dispatched from this repo have explicit access to all three paths above.
 
@@ -26,7 +26,9 @@ When fact-checking or extending any feature/FAQ/copy, ground claims against the 
 - Keep feature descriptions brief and easy to scan. Prefer a few short paragraphs over an exhaustive capability list.
 - Describe outcomes without revealing operational recipes, hidden conveniences, configuration rules or step-by-step workflows that others could copy. Ground claims in the implementation, but use that research to ensure accuracy, not to publish every detail.
 - Use a simple example only when it helps tell the story. Save detailed workflows and setup explanations for a private demo or product documentation.
-- Apply this approach to summaries, FAQs and translations as well as feature-page bodies. Stay specific enough to be credible, without turning marketing copy into a manual.
+- Apply this approach to summaries, homepage copy, brochures, proposals and translations as well as feature-page bodies. Stay specific enough to be credible, without turning marketing copy into a manual.
+- FAQs live in the per-language catalog `_data/faq/<lang>.yml`; how it works (tags, files, check script) is in `_data/faq/CLAUDE.md`.
+- Exception, FAQs only: FAQ answers (the per-language catalogs in `_data/faq/<lang>.yml`, kept in sync with `scripts/check-faq.py`) may state **what** Mirigi can do: capabilities, limits, channels, who sees what, and direct yes/no answers such as "Can bookings be limited per apartment? Yes, each building sets its own rules." Every such answer must be verified in the sibling repos. FAQs still never publish **how**: configuration steps, setting names, rule combinations, step-by-step workflows or internal conveniences. Those stay for the demo and the product documentation.
 
 ### Natural writing
 

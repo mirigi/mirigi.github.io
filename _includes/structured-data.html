@@ -235,19 +235,22 @@
   schema reflects real on-page content.
 {%- endcomment -%}
 {% if page.layout == 'index' %}
-{%- assign faq_groups = site.data[page.lang].faq -%}
-{% if faq_groups and faq_groups.size > 0 %}
+{%- assign _faq_lang = page.lang | default: 'en' -%}
+{%- assign _faq = site.data.faq[_faq_lang] -%}
+{%- assign _faq_home = _faq.items | where_exp: 'i', "i.tags contains 'home'" -%}
+{%- if _faq_home.size > 0 %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "inLanguage": "{{ page.lang }}",
+  "inLanguage": "{{ _faq_lang }}",
   "mainEntity": [
-    {% comment %}Flatten grouped FAQ into a single list of Q/A pairs.{% endcomment %}
-    {% assign _first = true %}
-    {% for group in faq_groups %}
-      {% for item in group.items %}
-        {% unless _first %},{% endunless %}{% assign _first = false %}
+    {%- comment %}Questions tagged "home" in _data/faq/<lang>.yml, same order as the visible list.{% endcomment -%}
+    {%- assign _first = true -%}
+    {%- for g in _faq.groups -%}
+      {%- for item in _faq.items -%}
+        {%- if item.group == g.id and item.tags contains 'home' -%}
+        {%- unless _first %},{% endunless %}{% assign _first = false %}
     {
       "@type": "Question",
       "name": {{ item.q | jsonify }},
@@ -256,10 +259,11 @@
         "text": {{ item.a | jsonify }}
       }
     }
-      {% endfor %}
-    {% endfor %}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endfor %}
   ]
 }
 </script>
-{% endif %}
+{%- endif %}
 {% endif %}

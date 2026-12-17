@@ -4,16 +4,16 @@ title: "Limpieza y Programación del Servicio"
 image: "/img_mirigi/housekeeping.png"
 layout: feature
 keywords: "Limpieza y Programación del Servicio, Mirigi, Miri"
-description: "Limpieza que se adapta a la rutina de los residentes, con un equipo coordinado y menos trabajo para recepción."
+description: "Limpieza que se adapta a la rutina de los residentes, con un equipo coordinado y menos trabajo para la portería."
 miri_ai_example:
   - from: user
-    text: "Reserva limpieza todos los viernes."
+    text: "Reservame limpieza todos los viernes."
   - from: miri
-    text: "Claro. ¿Qué franja horaria prefieres y a partir de qué viernes quieres que comience la reserva recurrente?"
+    text: "Perfecto. ¿En qué horario la preferís y desde qué viernes querés que empiece?"
 ---
 
-Un buen servicio de limpieza respeta el tiempo y la privacidad del residente. Mirigi facilita pedir una limpieza o acordar un servicio habitual, con **modalidad tipo hotel o programada** según la propiedad.
+Un buen servicio de limpieza respeta el tiempo y la privacidad del residente. Con Mirigi es fácil pedir una limpieza o coordinar un servicio fijo, con **modalidad tipo hotel o programada** según la propiedad.
 
-La administración organiza el trabajo desde la consola del personal. El equipo se mantiene conectado desde el teléfono y reporta por voz o texto, para que recepción dedique menos tiempo a pedir novedades.
+La administración organiza el trabajo desde la consola del personal. El equipo se mantiene conectado desde el celular e informa por voz o por texto, así la portería pasa menos tiempo pidiendo novedades.
 
-Los residentes también pueden pedirle a Miri: *«Reserva limpieza todos los viernes»*. Una rutina habitual, organizada con una simple conversación.
+Los residentes también pueden pedirle a Miri: *«Reservame limpieza todos los viernes»*. Una rutina fija, resuelta con una conversación.

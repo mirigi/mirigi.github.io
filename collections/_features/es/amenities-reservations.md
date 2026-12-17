@@ -1,25 +1,25 @@
 ---
 order: 2
-title: Reservas de Amenidades
+title: Reservas de Amenities
 image: "/img_mirigi/amenities2.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
-keywords: amenidades, reservas, agendamiento, conveniencia, experiencia del residente
-description: Reservá las amenidades del edificio fácilmente con Mirigi.
+keywords: amenidades, reservas, agendamiento, conveniencia, experiencia del residente, amenities, salón de fiestas, barbacoa
+description: Reservá las amenities del edificio de forma simple con Mirigi.
 miri_ai_example:
   - from: user
-    text: "Quisiera reservar la parrilla para el sábado por la noche, ¿podés revisar qué horarios hay disponibles?"
+    text: "Quiero reservar la barbacoa para el sábado de noche, ¿me fijás qué horarios hay libres?"
   - from: miri
-    text: "El sábado la parrilla está disponible de 18:00 a 23:00 en turnos de 1 hora. Los turnos de 18-19 y 21-22 todavía están libres. ¿Cuál te reservo?"
+    text: "El sábado la barbacoa está disponible de 18:00 a 23:00, en turnos de una hora. Todavía están libres los turnos de 18 a 19 y de 21 a 22. ¿Cuál te reservo?"
   - from: user
-    text: "Tomá el de 21 a 22. Y recordame una hora antes."
+    text: "El de 21 a 22. Y avisame una hora antes."
   - from: miri
-    text: "Reservé la parrilla para el sábado de 21:00 a 22:00 a nombre de tu unidad. Se agregó el cargo de uso de $15 a tu cuenta y te enviaré un recordatorio a las 20:00. También lo vas a ver en el calendario de reservas."
+    text: "Listo, reservé la barbacoa para el sábado de 21:00 a 22:00 a nombre de tu apartamento. Se cargó el costo de uso de $15 a tu cuenta y te mando un recordatorio a las 20:00. La reserva también aparece en el calendario de reservas."
 ---
-La parrilla un sábado de verano, el salón de fiestas para un cumpleaños importante, la cancha de tenis antes del trabajo: Mirigi convierte la **reserva de una amenidad compartida** en algo que los residentes hacen **en segundos, desde cualquier lugar**. Un **calendario en vivo** muestra qué está libre y qué está ocupado, las **reservas se confirman al instante** y los **recordatorios oportunos** aseguran que nadie pierda su turno. Para el edificio, cada reserva queda *registrada, contabilizada y visible de un vistazo*.
+La barbacoa un sábado de verano, el salón de fiestas para un cumpleaños importante, la cancha de tenis antes de ir a trabajar: con Mirigi, los residentes **reservan un espacio común en segundos, desde donde estén**. Un **calendario en vivo** muestra qué está libre y qué está ocupado, las **reservas se confirman en el momento** y los **recordatorios** evitan que alguien pierda su turno. Para el edificio, cada reserva queda *registrada, contabilizada y a la vista*.
 
-Cada amenidad se configura como su propio **grupo reservable** con reglas que reflejan cómo funciona realmente el edificio. Los administradores definen **horarios semanales de apertura** y **excepciones por fecha para feriados**, eligen la **duración de los turnos**, establecen el **tiempo mínimo de anticipación** y con cuánta antelación pueden reservar los residentes, **limitan las reservas por unidad por día** y deciden si se permiten reservas consecutivas o de todo el día. Los salones de fiestas, las canchas y los espacios exclusivos para el personal siguen cada uno su propia lógica, y un **código de colores** los mantiene fáciles de leer en el calendario.
+Cada espacio se configura como un **grupo reservable** propio, con reglas que reflejan cómo funciona de verdad el edificio. La administración define **horarios semanales** y **excepciones por fecha para los feriados**, elige la **duración de los turnos**, fija la **anticipación mínima** y con cuánto tiempo antes pueden reservar los residentes, **limita las reservas por apartamento y por día** y decide si se permiten turnos seguidos o reservas por el día completo. El salón de fiestas, las canchas y los espacios de uso exclusivo del personal tienen cada uno sus reglas, y un **código de colores** los hace fáciles de distinguir en el calendario.
 
-Cuando una amenidad tiene un **cargo de uso**, el importe se **registra automáticamente** en la cuenta de la unidad reservante al confirmar, con opciones de **tarifas para fin de semana, feriados u horas pico** que fluyen directamente al *libro contable* del edificio. El personal puede **cerrar cualquier reservable** por limpieza, reparaciones o eventos privados durante un rango de fechas, adjuntar una nota y confiar en que los residentes afectados serán **notificados automáticamente** y sus reservas canceladas.
+Cuando un espacio tiene un **costo de uso**, el importe se **carga automáticamente** en la cuenta del apartamento al confirmar la reserva, con la opción de **tarifas distintas para fines de semana, feriados u horas pico** que pasan directamente a la *contabilidad* del edificio. El personal puede **cerrar cualquier espacio** por limpieza, reparaciones o eventos privados durante un período, dejar una nota y quedarse tranquilo: los residentes afectados reciben **un aviso automático** y sus reservas quedan canceladas.
 
-Los residentes **consultan la disponibilidad desde el teléfono**, confirman un turno con un toque y reciben **recordatorios antes de que comience su horario**. El personal accede a una **vista unificada de todas las amenidades**, hace seguimiento de recordatorios pendientes y gestiona los cierres **sin planillas ni mensajes de ida y vuelta**. El resultado es *un edificio más tranquilo*: **menos conflictos, menos ausencias** y espacios compartidos que se sienten genuinamente compartidos.
+Los residentes **ven la disponibilidad desde el celular**, confirman un turno con un toque y reciben **un recordatorio antes de que empiece su horario**. El personal tiene una **vista única de todas las amenities**, sigue los recordatorios pendientes y gestiona los cierres **sin planillas ni idas y vueltas de mensajes**. El resultado es *un edificio más tranquilo*: **menos conflictos, menos reservas que quedan sin usar** y espacios comunes que de verdad se comparten.

@@ -5,7 +5,7 @@ ref: why-mirigi
 layout: defaultcontent
 lang: es
 permalink: /es/por-que-mirigi/
-keywords: comparación software de conserjería, alternativas de app para edificios, conserje con IA para condominios, app para residentes de edificios de lujo, software de recepción, app de administración de edificios
+keywords: comparación software de conserjería, alternativas de app para edificios, conserje con IA para condominios, app para residentes de edificios de lujo, software de recepción, app de administración de edificios, app para edificios en Uruguay, reserva de amenities
 description: "Cómo se compara Mirigi con las apps de edificio habituales y los chatbots de IA genéricos: un conserje con IA que completa los pedidos, una consola para todo el personal y una app con la marca de cada edificio."
 ---
 
@@ -21,10 +21,10 @@ Esta página explica en qué se diferencia Mirigi y qué preguntas conviene hace
 |---|---|---|---|
 | Un residente pide algo | Miri lo completa: hace el pedido, llama el auto, reserva el amenity, abre la solicitud | El residente llena un formulario o llama a la recepción | Responde la pregunta y después deriva a una persona o a un formulario |
 | Por dónde lo usan los residentes | App con la marca del edificio, panel táctil en la unidad, web y WhatsApp | Por lo general, solo una app | Una ventana de chat |
-| Lado del personal | Una consola en vivo para recepción, conserjería, valet, seguridad, mantenimiento, restaurante y administración | A menudo un panel administrativo agregado a la app de residentes | Por lo general, ninguno |
+| Para el personal | Una consola en vivo para recepción, conserjería, valet, seguridad, mantenimiento, restaurante y administración | A menudo un panel administrativo agregado a la app de residentes | Por lo general, ninguno |
 | IA para el personal | Miri también ayuda a clasificar, priorizar y asignar órdenes de trabajo | Poco frecuente | Poco frecuente |
 | Idiomas | Cada residente elige su idioma y los mensajes del edificio le llegan traducidos | A menudo un solo idioma por edificio | Depende |
-| Marca | El nombre y la imagen del edificio, publicada como app propia | Por lo general, la marca del proveedor | La marca del proveedor |
+| Marca | El nombre y la imagen del edificio, publicados como app propia | Por lo general, la marca del proveedor | La marca del proveedor |
 | Sistemas del edificio | Hogar inteligente, automatización del edificio, cámaras y la contabilidad del administrador en la misma app | Por lo general, apps separadas | Ninguno |
 {: .table .table-bordered}
 
@@ -36,23 +36,23 @@ Esta página explica en qué se diferencia Mirigi y qué preguntas conviene hace
 
 **Hecho para el edificio, no para el proveedor.** Los residentes ven el nombre y el diseño de su edificio, no el nuestro. Cada propiedad decide qué módulos usa, y se pueden desarrollar módulos nuevos para su forma de trabajar.
 
-**Probado en edificios reales.** Mirigi funciona hoy en residencias de lujo de Miami, Sunny Isles Beach, Punta del Este y Montevideo, entre ellas Jade Beach, Asia, Signature at the Sea, Torre One, Loma Verde y Joy. [Lea lo que dicen](/es/#customers).
+**Probado en edificios reales.** Mirigi funciona hoy en residencias de lujo de Miami, Sunny Isles Beach, Punta del Este y Montevideo, entre ellas Jade Beach, Asia, Signature at the Sea, Torre One, Loma Verde y Joy. [Leé lo que dicen](/es/#customers).
 
 ## Cuándo Mirigi encaja mejor
 
-- Edificios con servicio completo: recepción, valet, amenities y equipo en el lugar.
-- Propiedades donde la experiencia del residente es parte de la marca, y consejos que prefieren un solo sistema en lugar de varias apps.
+- Edificios con servicio completo: recepción, valet, amenities y personal propio en el edificio.
+- Propiedades donde la experiencia del residente es parte de la marca, y comisiones administradoras que prefieren un solo sistema en lugar de varias apps.
 - Edificios con residentes que hablan distintos idiomas.
 
-Si su edificio solo necesita un casillero de paquetes o una cartelera simple, quizá alcance con una herramienta más liviana.
+Si tu edificio solo necesita un casillero de paquetes o una cartelera simple, quizá alcance con una herramienta más liviana.
 
 ## Preguntas para hacerle a cualquier proveedor
 
 1. Cuando un residente le pide algo a la IA, ¿el pedido se concreta o la IA solo responde?
 2. ¿La recepción, el valet y mantenimiento trabajan en el mismo sistema que usan los residentes?
 3. ¿Cada residente puede usar la app en su idioma?
-4. ¿La app llevará el nombre y la marca del edificio?
+4. ¿La app va a llevar el nombre y la marca del edificio?
 5. ¿Se conecta con el hogar inteligente, las cámaras y la contabilidad del edificio?
 6. ¿Qué edificios como el nuestro la usan hoy, y podemos hablar con ellos?
 
-Para ver Mirigi funcionando con funciones reales, [agende una demo privada](/es/?demo=1) o escriba a [info@mirigi.com](mailto:info@mirigi.com).
+Para ver Mirigi en funcionamiento, [agendá una demo privada](/es/?demo=1) o escribinos a [info@mirigi.com](mailto:info@mirigi.com).

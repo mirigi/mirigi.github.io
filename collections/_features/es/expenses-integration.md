@@ -1,21 +1,21 @@
 ---
 order: 12
-title: Integración de Expensas
+title: Integración de Gastos Comunes
 image: "/img/features/expenses.jpg"
 layout: feature
-keywords: expensas, integración, pagos, facturación, contabilidad, automatización
-description: Integra la gestión de expensas y los pagos en línea con Mirigi.
+keywords: expensas, integración, pagos, facturación, contabilidad, automatización, gastos comunes, administradora
+description: Integrá la gestión de gastos comunes y los pagos en línea con Mirigi.
 miri_ai_example:
   - from: user
-    text: "Hola Miri, ¿cuál es mi saldo actual y cuándo vence?"
+    text: "Hola Miri, ¿cuál es mi saldo y cuándo vence?"
   - from: miri
-    text: "Tu unidad debe USD 142,30, con vencimiento el día 10."
+    text: "Tu apartamento debe USD 142,30, con vencimiento el día 10."
 ---
 
-Mirigi convierte la boleta mensual de expensas en una **experiencia viva y transaccional**. Los residentes **consultan su saldo**, revisan cada movimiento y **pagan en línea** desde la misma app que ya usan para reservas, visitas y solicitudes de servicio. Cada cargo generado dentro de Mirigi (tarifas de amenities, servicios pagos, solicitudes a demanda) **se sincroniza automáticamente con la plataforma contable del edificio**, eliminando la doble carga y acelerando el cierre de mes. El resultado es **facturación sin papel**, *cobranza más rápida* y una experiencia premium y unificada para el residente.
+Con Mirigi, el recibo mensual de gastos comunes deja de ser un papel y pasa a ser **algo que el residente consulta y paga desde la app**. Los residentes **ven su saldo**, revisan cada movimiento y **pagan en línea** desde la misma app que ya usan para reservas, visitas y solicitudes de servicio. Cada cargo que se genera en Mirigi (uso de amenities, servicios pagos, pedidos puntuales) **pasa automáticamente a la plataforma contable del edificio**, así nadie tiene que cargar los datos dos veces y el cierre de mes se hace más rápido. El resultado es **facturación sin papel**, *cobranza más ágil* y una experiencia unificada para el residente.
 
-Para cada unidad, los residentes ven el **monto adeudado**, la **próxima fecha de vencimiento** y la moneda del saldo, con soporte nativo para **edificios con doble moneda** donde algunos cargos se facturan en moneda local y otros en dólares estadounidenses. Un **libro de movimientos completo** lista cada débito y crédito con fecha, descripción y monto, y, cuando el administrador lo publica, un enlace directo a la *boleta de expensas en PDF* original. El acceso es **sensible al rol**: una misma unidad puede tener un propietario, un inquilino y otras partes relacionadas, y Mirigi respeta los roles contables definidos por el administrador, mostrando a cada usuario solo lo que le corresponde ver.
+Para cada apartamento, los residentes ven el **monto adeudado**, la **próxima fecha de vencimiento** y la moneda del saldo, con soporte para **edificios que trabajan en dos monedas**, donde algunos cargos se facturan en moneda local y otros en dólares estadounidenses. Un **detalle completo de movimientos** lista cada débito y crédito con fecha, descripción y monto y, cuando la administradora lo publica, un enlace al *recibo de gastos comunes en PDF* original. El acceso **depende del rol**: un mismo apartamento puede tener propietario, inquilino y otras personas vinculadas, y Mirigi respeta los roles contables que define la administradora, para que cada uno vea solo lo que le corresponde.
 
-El pago ocurre en la **misma pantalla**. Los residentes inician una **transacción segura** a través de los métodos habilitados por el administrador (se admiten múltiples bancos), y Mirigi **la sigue de punta a punta**, actualizando al residente en *tiempo real* de pendiente a éxito o fallo mediante notificaciones push en vivo. **Se entrega un comprobante de pago por correo electrónico** a la dirección registrada de la unidad (o al administrador si no hay ninguna), y se muestra un *aviso de comisión* antes del checkout para que los residentes sepan exactamente qué cobrará el proveedor. Las reservas de amenities pagos como la parrilla o el gimnasio imputan su tarifa de uso a la unidad y rol correctos sin intervención del personal; un **proceso programado reenvía cualquier cargo que la plataforma contable haya rechazado**, y los errores recurrentes se escalan al soporte para que ningún consumo quede sin registrar.
+El pago se hace en la **misma pantalla**. Los residentes inician una **transacción segura** con los medios de pago que habilita la administradora (se admiten varios bancos), y Mirigi **la sigue de principio a fin**, avisándole al residente en *tiempo real* si el pago está pendiente, se completó o falló. **El comprobante de pago llega por correo electrónico** a la dirección registrada del apartamento (o a la administradora si no hay ninguna), y antes de pagar se muestra un *aviso de comisión* para que el residente sepa exactamente cuánto cobra el proveedor. Las reservas de amenities pagas, como la barbacoa o el gimnasio, cargan su costo de uso al apartamento y al rol que corresponde sin intervención del personal; un **proceso automático vuelve a enviar los cargos que la plataforma contable haya rechazado**, y si los errores se repiten se derivan a soporte para que ningún consumo quede sin registrar.
 
-Por debajo, la capa contable es una **arquitectura conectable**: las nuevas plataformas de administradores se integran mediante **integraciones firmadas criptográficamente**, y los *conectores personalizados* al sistema existente del edificio están disponibles a pedido.
+Por detrás, la capa contable tiene una **arquitectura modular**: las plataformas de nuevas administradoras se incorporan mediante **integraciones firmadas criptográficamente**, y a pedido se desarrollan *conectores a medida* para el sistema que ya usa el edificio.

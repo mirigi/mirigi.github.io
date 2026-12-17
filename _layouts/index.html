@@ -142,6 +142,17 @@ layout: default
   font-family: Georgia, 'Times New Roman', serif;
 }
 .home-about-body p strong { color: #4a4540; font-weight: 500; }
+/* Side by side (xl): the text column is much taller than the photo, so align
+   the photo with the top of the text instead of letting the row's
+   align-items-center float it mid-column. (No position: sticky: the global
+   html, body { overflow-x: hidden } makes body a scroll container and sticky
+   would never engage.) */
+@media (min-width: 1200px) {
+  .about-section .image-container {
+    align-self: flex-start;
+    height: auto;
+  }
+}
 .home-about-body p em     { color: #3c3c3c; font-style: italic; }
 
 /* Hero feature card: every feature gets editorial prominence.

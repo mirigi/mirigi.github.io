@@ -39,6 +39,16 @@ Apply these rules to all website copy and translations, including feature pages,
 - AI-style phrasing is allowed only when deliberately simulating Miri's dialogue, such as an example conversation. The surrounding marketing copy must still follow these rules.
 - Before finishing, reread the text for natural phrasing, repetition, vague claims and dash-delimited asides. Apply the same review to every translated version.
 
+### Spanish is rioplatense (Uruguayan)
+
+All Spanish copy (`es/`, `collections/_*/es/`, `_data/es.yml`, brochure, proposals) is written in Uruguayan rioplatense Spanish, as a Uruguayan would write it, not neutral or Spain Spanish:
+
+- Voseo for every direct address to the reader and in Miri's dialogues: "agendá una demo", "escribinos", "conocé", "pedile a Miri", "¿Querés que...?". Never "usted"/"ustedes" forms ("Descubra", "Contáctenos", "Únase"), never "tú".
+- Local vocabulary: apartamento (not departamento/piso), auto (not coche/carro), gastos comunes (not expensas/cuotas), portería and portero, administradora or administrador (the property manager), copropietarios, asamblea de copropietarios, comisión administradora (the board), amenities (not amenidades), celular (not móvil), estacionamiento/garaje, barbacoa, reservar el salón.
+- "Ustedes" is the plural (never "vosotros").
+- Keep it professional and sober: voseo does not mean slang or lunfardo.
+- Exception: front matter `keywords` may keep other-market search terms (expensas, amenidades, consorcios, aplicación móvil) so the pages still rank outside Uruguay. Visible copy never uses them.
+
 **Never mention technical internals on feature pages, customer pages, brochures, or proposals.** The audience is luxury condominium boards, property managers and residents, not developers. Describe the *experience* (what the user sees and gets), not the *mechanism* (how the code does it).
 
 When summarizing or fact-checking content, replace technical names with the user-visible behavior they enable:

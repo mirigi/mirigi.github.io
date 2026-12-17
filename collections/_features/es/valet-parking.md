@@ -4,21 +4,21 @@ title: Servicio de Valet
 image: "/img_mirigi/valet.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
-keywords: servicio de valet, solicitud de auto, seguimiento en tiempo real, notificaciones, comodidad, eficiencia, cámara con ia, reconocimiento de patente
-description: Solicita y rastrea tu auto con el servicio de valet de Mirigi. Los vehículos que llegan ahora son detectados automáticamente por una cámara con IA, sin carga manual.
+keywords: servicio de valet, solicitud de auto, seguimiento en tiempo real, notificaciones, comodidad, eficiencia, cámara con ia, reconocimiento de patente, reconocimiento de matrícula, garaje, estacionamiento
+description: Pedí tu auto y seguí el servicio de valet de Mirigi desde el celular. Una cámara con IA detecta los autos que llegan, sin que nadie tenga que cargarlos a mano.
 miri_ai_example:
   - from: user
-    text: "Estoy por salir, ¿puedes traer mi Jaguar?"
+    text: "Estoy por salir, ¿me traés el Jaguar?"
   - from: miri
-    text: "Tu Jaguar ha sido solicitado. Te avisaré apenas esté listo."
+    text: "Ya pedí tu Jaguar. Te aviso apenas esté listo."
   - from: miri
-    text: "Tu auto ya está listo en la entrada."
+    text: "Tu auto ya te está esperando en la entrada."
 ---
 
-El **servicio de valet** de Mirigi convierte uno de los servicios más visibles del edificio en un **momento distintivo**. Los residentes **solicitan su auto desde el teléfono o la tablet** antes de salir del departamento, ven cómo la solicitud **avanza en tiempo real** y reciben una notificación en el instante en que el vehículo está esperando en la entrada. Sin llamadas telefónicas, sin adivinar en la vereda, sin charlas incómodas en la puerta: solo una *llegada al estilo hotelero*, silenciosa y perfecta, cada vez.
+El **servicio de valet** de Mirigi cuida uno de los momentos más visibles del día en el edificio. Los residentes **piden su auto desde el celular o la tablet** antes de salir del apartamento, ven **en tiempo real** cómo avanza el pedido y reciben un aviso en cuanto el auto los está esperando en la entrada. Sin llamadas, sin esperar en la vereda sin saber cuánto falta, sin idas y vueltas en la puerta: *una salida como en un buen hotel*, tranquila y puntual.
 
-Para los residentes, **cada vehículo registrado aparece en pantalla** en el momento en que ha sido estacionado, listo para ser solicitado con un toque. **Los visitantes reciben el mismo trato premium sin ninguna fricción**: sin app, sin cuenta. Apenas su auto es estacionado, Mirigi envía un **SMS con un enlace personal** y muestra un **código QR** en pantalla como respaldo. Cuando el visitante está listo para salir, toca el enlace, escanea el QR, o simplemente muestra el ticket físico, y el **equipo de valet es notificado al instante**. Un segundo SMS se envía automáticamente en el momento en que el auto está posicionado en la rampa.
+Cada **auto registrado del residente aparece en pantalla** apenas lo estacionan, listo para pedirlo con un toque. **Las visitas reciben la misma atención sin ninguna complicación**: no necesitan app ni cuenta. Apenas se estaciona su auto, Mirigi les manda un **SMS con un link personal** y muestra un **código QR** en pantalla como alternativa. Para irse, la visita toca el link, escanea el QR o muestra el ticket en papel, y el **equipo de valet recibe el aviso al instante**. Cuando el auto ya está en la rampa, sale automáticamente un segundo SMS.
 
-Detrás de escena, Mirigi **reemplaza los registros en papel por un flujo de trabajo digital impecable**. Una **cámara con IA** vigila el carril de acceso: en el momento en que un auto se aproxima, **lee la patente** y captura fotos de llegada automáticamente, creando el registro del vehículo antes de que un valet toque un teclado: el personal simplemente **retira el auto de la cola en vivo y lo estaciona**. Cada vehículo recorre un conjunto claro de estados (*a estacionar, estacionado, solicitado, listo y entregado*), todos visibles en una **única cola de órdenes** ordenada por hora de solicitud, con la patente y las fotos ya adjuntas al historial del vehículo, la respuesta definitiva ante cualquier **reclamo posterior por rayones o abolladuras**.
+En el día a día, Mirigi **reemplaza las planillas en papel por un registro digital ordenado**. Una **cámara con IA** controla el carril de entrada: cuando se acerca un auto, **lee la matrícula** y saca fotos de la llegada, y el registro del vehículo queda creado antes de que el valet toque una tecla. El personal **toma el auto de la cola en vivo y lo estaciona**. Cada auto pasa por estados claros (*a estacionar, estacionado, pedido, listo y entregado*), todos visibles en **una sola cola** ordenada por hora de pedido, con la matrícula y las fotos ya guardadas en el historial del vehículo, que es la respuesta definitiva ante **cualquier reclamo posterior por rayones o abolladuras**.
 
-Si un vehículo solicitado no es retirado dentro de una **ventana de tiempo configurable**, Mirigi cambia automáticamente su estado a *esperando reestacionamiento* y **notifica al residente** que el auto ha sido devuelto al garaje. El **área de entrega permanece despejada**, el valet siempre sabe qué hacer, y la administración obtiene un **registro de auditoría completo** de la actividad del garaje para dimensionar correctamente al personal en las horas pico.
+Si un auto pedido no se retira dentro de un **plazo que se puede configurar**, Mirigi lo pasa automáticamente a *esperando volver a estacionarse* y **le avisa al residente** que el auto volvió al garaje. La **zona de entrega queda libre**, el valet siempre sabe qué hacer y la administración tiene un **registro completo** de la actividad del garaje para organizar bien al personal en las horas de más movimiento.

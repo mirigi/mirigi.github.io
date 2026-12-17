@@ -1,25 +1,25 @@
 ---
 order: 4
-title: Revolución de Compras de Última Milla para Restaurantes
+title: Compras de Última Milla para Restaurantes
 image: "/img_mirigi/restaurants2.png"
 layout: feature
-keywords: delivery, compras, restaurantes, gastronomía, servicio de comida, menú, gastronomía en el edificio
-description: "Use Mirigi para conectar a los residentes con restaurantes del edificio y socios, explorando menús completos y recibiendo actualizaciones en tiempo real de sus pedidos desde la preparación hasta la entrega o el retiro."
+keywords: compras de última milla, delivery, compras, restaurantes, gastronomía, servicio de comida, menú, gastronomía en el edificio, pedidos de comida, delivery al apartamento
+description: "Con Mirigi, los residentes ven el menú completo del restaurante del edificio y de restaurantes asociados, hacen su pedido y siguen cada paso, desde la cocina hasta la entrega o el retiro."
 miri_ai_example:
   - from: user
-    text: "Quisiera un sándwich de atún, por favor."
+    text: "Quería un sándwich de atún, por favor."
   - from: miri
-    text: "Entendido, un sándwich de atún. ¿Desea algo para beber?"
+    text: "Perfecto, un sándwich de atún. ¿Querés algo para tomar?"
   - from: user
     text: "Un jugo de naranja."
   - from: miri
-    text: "Perfecto. ¿Lo entregar a su unidad, o pasará a retirarlo?"
+    text: "Anotado. ¿Te lo llevamos al apartamento o pasás a buscarlo?"
 ---
 
-Mirigi convierte al edificio mismo en un **destino gastronómico**. Con la **funcionalidad de Compras de Última Milla para restaurantes**, los residentes exploran menús completos, realizan pedidos y **siguen cada paso desde la cocina hasta la puerta** sin salir de la app. La experiencia es unificada ya sea que estén *cenando* en el restaurante del edificio u *ordenando desde su hogar* en los pisos superiores. Lleva la comodidad del pedido moderno de comida al **entorno privado y de confianza** de la residencia.
+Con Mirigi, el propio edificio se vuelve un **lugar para comer bien**. Con la **función de pedidos a restaurantes**, los residentes recorren el menú completo, hacen su pedido y **siguen cada paso, de la cocina a la puerta**, sin salir de la app. Funciona igual si están *comiendo* en el restaurante del edificio o *pidiendo desde su apartamento* en los pisos de arriba. Es la comodidad de pedir comida por app, dentro del **ambiente privado y de confianza** del edificio.
 
-Para los residentes, la app muestra el **menú completo** con descripciones, precios, variantes de platos y disponibilidad, y luego ofrece **actualizaciones de estado en tiempo real** desde la preparación hasta la entrega. Los pedidos pueden enviarse a **una unidad, un área común, o retirarse de camino a casa**, eliminando la fricción de las llamadas telefónicas y los tiempos estimados imprecisos. La misma interfaz gestiona las **solicitudes de gastronomía dentro del edificio**, así que un *solo toque* cubre ambos escenarios.
+En la app, el residente ve el **menú completo** con descripciones, precios, variantes de cada plato y disponibilidad, y después recibe **avisos en tiempo real** del estado del pedido, desde la preparación hasta la entrega. El pedido puede ir **al apartamento, a un área común o quedar listo para retirar al volver a casa**, sin llamadas telefónicas ni demoras que nadie sabe calcular. La misma pantalla sirve para **pedir al restaurante del edificio**, así que *un solo toque* alcanza en los dos casos.
 
-Para el personal del restaurante, los pedidos entrantes llegan a través de una **vista de gestión optimizada** que mantiene a los clientes **automáticamente informados** en cada etapa. Esto reduce las interrupciones, disminuye los **errores en los pedidos** y permite que el equipo se concentre en la **preparación de alimentos y la calidad del servicio** en lugar de la logística. La plataforma está **lista para integrarse** con servicios de delivery establecidos, así que los flujos de cumplimiento existentes pueden seguir operando mientras la experiencia para el residente se mantiene consistente.
+El personal del restaurante recibe los pedidos en una **vista de gestión simple** que **mantiene informado al cliente** en cada etapa sin que nadie tenga que avisarle. Hay menos interrupciones, menos **errores en los pedidos**, y el equipo puede dedicarse a **la cocina y la calidad del servicio** en lugar de la logística. La plataforma está **preparada para integrarse** con servicios de delivery conocidos, de modo que el restaurante puede seguir trabajando como hasta ahora mientras el residente tiene siempre la misma experiencia.
 
-El resultado es una **operación más ajustada** para el restaurante y una **experiencia diaria más refinada** para los residentes: un servicio gastronómico que se siente *nativo del edificio* en lugar de añadido.
+El restaurante trabaja de forma **más ordenada** y los residentes ganan **comodidad en el día a día**: un servicio gastronómico que se siente *parte del edificio* y no un agregado.

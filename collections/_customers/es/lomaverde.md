@@ -5,9 +5,9 @@ icon: http://www.lomaverdepde.com/images/footer_logo.svg
 link: http://www.lomaverdepde.com/
 maplink: https://maps.app.goo.gl/1Hsgjz7uDtLXAqaU7
 title: Loma Verde
-keywords: Loma Verde, Punta del Este, Uruguay, residencias de lujo, Armani/Casa, vida exclusiva
-description: "Loma Verde, Punta del Este: Donde el lujo es redefinido por Armani/Casa. Vida exclusiva en una maravilla arquitectónica única."
+keywords: Loma Verde, Punta del Este, Uruguay, residencias de lujo, Armani/Casa, vida exclusiva, apartamentos en Punta del Este
+description: "Loma Verde, Punta del Este: residencias exclusivas con el sello de Armani/Casa, en una obra de arquitectura singular."
 location: "Punta del Este, Uruguay"
-pullquote: "Me encanta lo fácil que es pedirle una reserva a Miri."
+pullquote: "Me encanta lo fácil que es hacer una reserva con Miri."
 ---
-Descubra el lujo redefinido en Punta del Este con Loma Verde y Armani/Casa, donde la elegancia y la sofisticación alcanzan su máxima expresión. Experimente la exclusividad en un proyecto único diseñado por Marcelo Daglio, que combina estilo, calidad y prestigio en cada rincón.
+Loma Verde reúne en Punta del Este residencias de lujo con el sello de Armani/Casa, cuidadas hasta el último detalle. Es un proyecto único, diseñado por el arquitecto Marcelo Daglio, con estilo, calidad de construcción y prestigio en cada rincón.

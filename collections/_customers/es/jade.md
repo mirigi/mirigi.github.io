@@ -7,9 +7,9 @@ icon:
 maplink: https://maps.app.goo.gl/EVUXegpLRBz7W2Fb6
 link: https://maps.app.goo.gl/EVUXegpLRBz7W2Fb6
 title: Jade Beach
-keywords: Jade Beach, Sunny Isles Beach, Miami, condominio de lujo, vida frente al océano
-description: "Jade Beach, Sunny Isles Beach: Viva el lujo frente al mar con impresionantes vistas y comodidades de clase mundial."
+keywords: Jade Beach, Sunny Isles Beach, Miami, condominio de lujo, vida frente al océano, apartamentos frente al mar
+description: "Jade Beach, Sunny Isles Beach: apartamentos de lujo frente al mar, con vistas al océano y amenities de primer nivel."
 location: "Sunny Isles Beach, Miami"
-pullquote: "Los paquetes llegan con una notificación instantánea, sin llamar a recepción."
+pullquote: "Cuando llega un paquete me avisan enseguida, sin tener que llamar a la recepción."
 ---
-Jade Beach ofrece una vida de lujo frente al mar con impresionantes vistas al océano y comodidades de última generación en el corazón de Sunny Isles Beach.
+Jade Beach es un edificio de lujo frente al mar, en pleno Sunny Isles Beach, con vistas abiertas al océano y amenities de primer nivel.

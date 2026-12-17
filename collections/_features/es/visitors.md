@@ -4,22 +4,22 @@ title: Autorización de Visitantes
 image: "/img/features/visitors.jpg"
 image_credits: ''
 layout: feature
-keywords: autorización de visitantes, gestión de invitados, control de acceso, seguridad, comodidad, eficiencia
-description: Autoriza visitantes de forma fácil y segura con Mirigi.
+keywords: autorización de visitantes, gestión de invitados, control de acceso, seguridad, comodidad, eficiencia, portería, control de visitas
+description: Autorizá a tus visitas de forma fácil y segura con Mirigi.
 miri_ai_example:
   - from: user
-    text: "Mi hermana Laura Gomez viene mañana por la tarde, ¿puedes avisar a la portería?"
+    text: "Mi hermana Laura Gómez viene mañana de tarde, ¿le podés avisar a la portería?"
   - from: miri
-    text: "Por supuesto. Preautorizaré a Laura Gomez como visitante familiar para mañana. ¿Qué franja horaria debo configurar y tienes su número de documento de identidad registrado?"
+    text: "Claro. Dejo autorizada a Laura Gómez como familiar para mañana. ¿En qué horario la espero y tenés su número de cédula?"
   - from: user
-    text: "Documento 28.554.190, de 14 a 20 horas. También vendrá todos los sábados durante los próximos dos meses."
+    text: "Cédula 2.855.419-0, de 14 a 20 horas. También va a venir todos los sábados durante los próximos dos meses."
   - from: miri
-    text: "Hecho. Laura está autorizada para mañana de 14 a 20 horas, y añadí una recurrencia semanal para los sábados hasta el 18 de julio en el mismo horario. La recepción la verá en la lista de autorizados."
+    text: "Listo. Laura está autorizada para mañana de 14 a 20 horas, y agregué una autorización semanal para los sábados hasta el 18 de julio, en el mismo horario. En portería la van a ver en la lista de autorizados."
 ---
-Toda gran llegada comienza antes de que suene el timbre. La **Autorización de Visitantes** de Mirigi convierte el lobby en una *extensión fluida de cada residencia*, donde **los invitados esperados son recibidos por su nombre** y los inesperados se gestionan con elegancia. Los residentes **preregistran familiares, amigos, proveedores de servicios y clientes** desde la aplicación (o simplemente le piden a Miri en lenguaje natural), y el personal de recepción ve exactamente quién puede entrar, cuándo y en nombre de quién. El resultado es una entrada más tranquila, un personal más sereno y un edificio que se siente *naturalmente privado*.
+La buena recepción empieza antes de que suene el timbre. Con la **Autorización de Visitantes** de Mirigi, el lobby se vuelve *una extensión de cada apartamento*, donde **a las visitas esperadas se las recibe por su nombre** y las inesperadas se atienden con cuidado. Los residentes **registran de antemano a familiares, amigos, proveedores de servicios y clientes** desde la app (o simplemente se lo piden a Miri con sus palabras), y la portería ve exactamente quién puede entrar, cuándo y en nombre de quién. La entrada es más tranquila, el personal trabaja con menos presión y el edificio se siente *naturalmente reservado*.
 
-Las autorizaciones se adaptan a la vida real. Un invitado puede ser autorizado **siempre**, **nunca**, o dentro de una **franja horaria precisa**, con **recurrencias únicas, semanales o mensuales** delimitadas por fechas de inicio y fin. Los residentes registran el nombre, documento de identidad, teléfono y correo electrónico del visitante, con **detección de documentos duplicados por unidad** para evitar entradas dobles. Los invitados recurrentes (un hermano de fin de semana, una empleada doméstica de los martes, un cliente habitual) se *configuran una vez y se recuerdan*. Con Miri, una frase como "mi primo viene a cenar el viernes" es suficiente; el **conserje IA** captura los detalles, la franja horaria y la recurrencia, y registra la autorización automáticamente.
+Las autorizaciones se adaptan a la vida real. Una visita puede quedar autorizada **siempre**, **nunca** o en un **horario concreto**, con **autorizaciones únicas, semanales o mensuales** entre una fecha de inicio y una de fin. Los residentes cargan el nombre, la cédula, el teléfono y el correo de la visita, y el sistema **detecta documentos repetidos en la misma unidad** para evitar registros duplicados. Las visitas de siempre (el hermano que viene los fines de semana, la empleada doméstica de los martes, un cliente habitual) *se cargan una vez y quedan guardadas*. Con Miri alcanza con una frase como "mi primo viene a cenar el viernes": el **conserje con IA** toma los datos, el horario y la repetición, y deja la autorización registrada.
 
-Para las llegadas en automóvil, el **valet de visitantes** registra el vehículo del invitado bajo un **número de ticket** y envía un **SMS**, u ofrece un **código QR**, con un enlace para solicitar el coche de vuelta. *Sin aplicación, sin cuenta, sin contraseña*: el valet es notificado en el instante en que el visitante está listo para irse.
+Si la visita llega en auto, el **valet para visitas** registra el vehículo con un **número de ticket** y le manda un **SMS**, o le muestra un **código QR**, con un link para pedir el auto cuando se vaya. *Sin app, sin cuenta, sin contraseña*: el valet recibe el aviso en cuanto la visita está lista para irse.
 
-El personal obtiene un conjunto de herramientas igualmente refinado. La **lista de autorizados** se puede buscar por **nombre, documento de identidad o unidad**, y los **visitantes espontáneos pueden registrarse en el momento**. Cada **entrada y salida queda registrada** junto con el invitado y el miembro del personal que lo autorizó, generando un *historial de llegadas auditable* que residentes y administradores pueden consultar en cualquier momento. Las reglas se evalúan en **tiempo real** según la zona horaria local del edificio, de modo que el lobby siempre sabe con precisión quién pertenece adentro.
+El personal también tiene buenas herramientas. En la **lista de autorizados** se puede buscar por **nombre, cédula o unidad**, y las **visitas que llegan sin aviso se pueden registrar en el momento**. Cada **entrada y salida queda registrada** con la visita y la persona del personal que la autorizó, y así queda un *historial de ingresos* que residentes y administración pueden consultar cuando quieran. Las reglas se aplican **en el momento**, con la hora local del edificio, así la portería siempre sabe con precisión quién puede pasar.

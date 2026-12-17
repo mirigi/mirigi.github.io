@@ -42,6 +42,7 @@ languages:
   - es
   - fr
   - pt
+  - it
 
 # Demo-request modal → Google Sheet (Apps Script Web App URL).
 # Paste the /exec URL from docs/demo-form-setup.md here. Leave empty to disable submit.
@@ -92,6 +93,12 @@ defaults:
     values:
       permalink: 'pt/recursos/:title'
       lang: "pt"
+  - scope:
+      path: 'collections/_features/it'
+      type: 'features'
+    values:
+      permalink: 'it/funzionalita/:title'
+      lang: "it"
   # Features and customers are web pages, not blog posts: jekyll-seo-tag would
   # otherwise type any dated page as "BlogPosting".
   - scope:
@@ -131,6 +138,12 @@ defaults:
     values:
       permalink: 'pt/clientes/:title'
       lang: "pt"
+  - scope:
+      path: 'collections/_customers/it'
+      type: 'customers'
+    values:
+      permalink: 'it/clienti/:title'
+      lang: "it"
   # Translations
   - scope:
       path: "en/"
@@ -148,6 +161,10 @@ defaults:
       path: "pt/"
     values:
       lang: "pt"
+  - scope:
+      path: "it/"
+    values:
+      lang: "it"
   # Exclude proposal pages from sitemap (internal sales tools)
   - scope:
       path: "proposal*.html"

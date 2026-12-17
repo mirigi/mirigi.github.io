@@ -106,17 +106,18 @@ gulp vendor         # Copy node_modules dependencies to /vendor/
 ## Architecture & Structure
 
 ### Multilingual Setup
-- **Languages**: English (en), Spanish (es), French (fr), Brazilian Portuguese (pt)
+- **Languages**: English (en), Spanish (es), French (fr), Brazilian Portuguese (pt), Italian (it)
 - **Collections**: Features (`_features`) and Customers (`_customers`)
 - **URL structure**: 
   - English: `/en/features/`, `/en/customers/`
   - Spanish: `/es/funcionalidades/`, `/es/clientes/`  
   - French: `/fr/caracteristiques/`, `/fr/clients/`
   - Brazilian Portuguese: `/pt/recursos/`, `/pt/clientes/`
+  - Italian: `/it/funzionalita/`, `/it/clienti/`
 
 ### Key Directories
-- `collections/_features/[lang]/` - Feature descriptions (en, es, fr, pt subdirectories)
-- `collections/_customers/[lang]/` - Customer testimonials (en, es, fr, pt subdirectories)
+- `collections/_features/[lang]/` - Feature descriptions (en, es, fr, pt, it subdirectories)
+- `collections/_customers/[lang]/` - Customer testimonials (en, es, fr, pt, it subdirectories)
 - `_layouts/` - Jekyll layout templates (feature.html, customer.html, index.html)
 - `_includes/` - Reusable components (header.html, footer.html, feature_div.html)
 - `_data/[lang].yml` - UI labels and translations, accessed via `site.data[page.lang]`
@@ -157,11 +158,12 @@ The `lang` and `permalink` are auto-set by `_config.yml` defaults based on file 
 - No test suite exists; the codebase relies on browser API stability
 
 ### Multilingual Content Pattern
-When adding content, create the same file (same filename) in all four language directories:
+When adding content, create the same file (same filename) in all five language directories:
 - `collections/_features/en/my-feature.md`
 - `collections/_features/es/my-feature.md`
 - `collections/_features/fr/my-feature.md`
 - `collections/_features/pt/my-feature.md`
+- `collections/_features/it/my-feature.md`
 
 ## Brochure System
 
@@ -185,7 +187,7 @@ Key CSS classes:
 The same CSS framework and components (`_includes/brochure_feature.html`, `_includes/brochure_customer.html`) are reused in `proposal.html` for dynamic proposals.
 
 ### Server-rendered brochure PDF (GitHub Actions)
-The brochure is published as a downloadable, multi-page PDF, **not** browser print-to-PDF (which clipped to one page). `.github/workflows/pages.yml` builds Jekyll, then `scripts/render-brochure-pdf.js` renders `/brochure.html`, `/es/brochure.html`, `/fr/brochure.html`, `/pt/brochure.html` in headless Chromium (print emulation, `preferCSSPageSize`, Letter) to `_site/downloads/brochure-{en,es,fr,pt}.pdf`, ghostscript-compressed (~1.5 MB). The footer + brochure "Download Brochure" links point at those files. Pages **Source is "GitHub Actions"** (`build_type: workflow`), the legacy branch build is retired; the workflow writes `_site/CNAME` (`mirigi.com`) to keep the custom domain. Rollback: Settings → Pages → Source → "Deploy from a branch".
+The brochure is published as a downloadable, multi-page PDF, **not** browser print-to-PDF (which clipped to one page). `.github/workflows/pages.yml` builds Jekyll, then `scripts/render-brochure-pdf.js` renders `/brochure.html`, `/es/brochure.html`, `/fr/brochure.html`, `/pt/brochure.html`, `/it/brochure.html` in headless Chromium (print emulation, `preferCSSPageSize`, Letter) to `_site/downloads/brochure-{en,es,fr,pt,it}.pdf`, ghostscript-compressed (~1.5 MB). The footer + brochure "Download Brochure" links point at those files. Pages **Source is "GitHub Actions"** (`build_type: workflow`), the legacy branch build is retired; the workflow writes `_site/CNAME` (`mirigi.com`) to keep the custom domain. Rollback: Settings → Pages → Source → "Deploy from a branch".
 
 The brochure's last page carries a build stamp (`date · 4-char git sha`) from `_data/build.yml`, which the workflow regenerates each run (`_data/build.yml` is gitignored, never commit it).
 
@@ -263,11 +265,12 @@ console.log('ACCESS_HMAC:', ACCESS_HMAC);
 ```
 
 ### Proposal Builder Pages
-All four language versions use the shared layout with just frontmatter:
+All five language versions use the shared layout with just frontmatter:
 - `proposal-builder.html` (en)
 - `es/proposal-builder.html` (es)
 - `fr/proposal-builder.html` (fr)
 - `pt/proposal-builder.html` (pt)
+- `it/proposal-builder.html` (it)
 
 ### Login Translations
 Login UI strings are in `_data/[lang].yml`:

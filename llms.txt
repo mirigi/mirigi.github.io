@@ -17,11 +17,12 @@ Contact: info@mirigi.com · +1 305 692 0362 · +598 2 600 8887
 - [Home (Spanish)](https://mirigi.com/es/): Versión en español.
 - [Home (French)](https://mirigi.com/fr/): Version française.
 - [Home (Portuguese)](https://mirigi.com/pt/): Versão em português.
+- [Home (Italian)](https://mirigi.com/it/): Versione italiana.
 {%- assign _why = site.pages | where: "ref", "why-mirigi" | where: "lang", "en" | first %}
 {%- if _why %}
 - [{{ _why.nav_title }}]({{ _why.url | absolute_url }}): {{ _why.description }}
 {%- endif %}
-- [Brochure (PDF)](https://mirigi.com/downloads/brochure-en.pdf): Marketing brochure, also in [Spanish](https://mirigi.com/downloads/brochure-es.pdf), [French](https://mirigi.com/downloads/brochure-fr.pdf) and [Portuguese](https://mirigi.com/downloads/brochure-pt.pdf).
+- [Brochure (PDF)](https://mirigi.com/downloads/brochure-en.pdf): Marketing brochure, also in [Spanish](https://mirigi.com/downloads/brochure-es.pdf), [French](https://mirigi.com/downloads/brochure-fr.pdf), [Portuguese](https://mirigi.com/downloads/brochure-pt.pdf) and [Italian](https://mirigi.com/downloads/brochure-it.pdf).
 - [Privacy policy](https://mirigi.com/en/policy.html): How Mirigi handles resident data.
 
 ## Features

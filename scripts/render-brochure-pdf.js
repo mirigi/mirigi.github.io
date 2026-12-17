@@ -9,6 +9,8 @@
     _site/downloads/brochure-en.pdf
     _site/downloads/brochure-es.pdf
     _site/downloads/brochure-fr.pdf
+    _site/downloads/brochure-pt.pdf
+    _site/downloads/brochure-it.pdf
 
   Run after `jekyll build -d _site`:
 
@@ -46,6 +48,7 @@ const TARGETS = [
   { lang: 'es', urlPath: '/es/brochure.html' },
   { lang: 'fr', urlPath: '/fr/brochure.html' },
   { lang: 'pt', urlPath: '/pt/brochure.html' },
+  { lang: 'it', urlPath: '/it/brochure.html' },
 ];
 
 const MIME = {

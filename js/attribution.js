@@ -75,8 +75,8 @@
   var TRAIL_KEY = 'mirigi_trail';
   var TRAIL_MAX = 15;
   var trailMemory = [];
-  // /en/features/<slug>/, /es/funcionalidades/<slug>/, /fr/caracteristiques/<slug>/, /pt/recursos/<slug>/
-  var FEATURE_RE = /^\/[a-z]{2}\/(?:features|funcionalidades|caracteristiques|recursos)\/([^/]+)\/?$/;
+  // /en/features/<slug>/, /es/funcionalidades/<slug>/, /fr/caracteristiques/<slug>/, /pt/recursos/<slug>/, /it/funzionalita/<slug>/
+  var FEATURE_RE = /^\/[a-z]{2}\/(?:features|funcionalidades|caracteristiques|recursos|funzionalita)\/([^/]+)\/?$/;
 
   function loadTrail() {
     try {

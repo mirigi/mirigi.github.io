@@ -1,10 +1,12 @@
 ---
 order: 20
 title: "Mirigi para Hotéis"
+title_suffix: "concierge com IA para hotéis de luxo"
 image: "/img_mirigi/ai-concierge.jpg"
 layout: feature
 keywords: concierge hoteleiro, hotelaria, concierge ai, experiência do hóspede, recepção, whatsapp, tecnologia hoteleira
-description: "A mesma plataforma de concierge com IA, pensada para a hotelaria: os hóspedes falam com a Miri pelo aplicativo ou pelo WhatsApp, a recepção tem um único console, e cada estadia é delimitada automaticamente do check-in ao check-out."
+summary: "A mesma plataforma de concierge com IA, pensada para a hotelaria: os hóspedes falam com a Miri pelo aplicativo ou pelo WhatsApp, a recepção tem um único console, e cada estadia é delimitada automaticamente do check-in ao check-out."
+description: "Mirigi para hotéis: os hóspedes falam com a Miri pelo app ou pelo WhatsApp, a recepção atende num só console e o acesso dura só a estadia."
 miri_ai_example:
   - from: miri
     text: "Bem-vindo à sua estadia no quarto 412! Eu sou a Miri, sua concierge digital. Como posso ajudar?"

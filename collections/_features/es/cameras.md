@@ -5,7 +5,8 @@ image: "/img/features/camera-1.jpg"
 image_credits: ''
 layout: feature
 keywords: cámaras, cámaras de seguridad, vigilancia, transmisión en vivo, monitoreo remoto, seguridad
-description: Mirá las áreas comunes del edificio en tiempo real con las cámaras de Mirigi.
+summary: Mirá las áreas comunes del edificio en tiempo real con las cámaras de Mirigi.
+description: "Cámaras en Mirigi: los residentes miran la piscina, el lobby o la playa en tiempo real desde la app del edificio, con las cámaras IP ya instaladas."
 ---
 Mirar el **borde de la piscina** antes de bajar, el **lobby** cuando suena el timbre o la **playa** antes de salir. Las cámaras de Mirigi llevan los **espacios comunes a la misma app** que los residentes ya usan para mensajes, entregas y reservas de amenities: *no hace falta otra herramienta de vigilancia ni otro usuario, y no hay nada nuevo que aprender*. Cada cámara tiene su **propia página** dentro del conserje digital del edificio, **a un toque** del resto de los servicios.
 

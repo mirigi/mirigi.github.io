@@ -4,7 +4,8 @@ title: Delivery Tracking
 image: "/img_mirigi/delivery2.jpg"
 layout: feature
 keywords: delivery tracking, package management, notifications, real-time updates, security, convenience
-description: Track deliveries in real-time and receive notifications with Mirigi.
+summary: Track deliveries in real-time and receive notifications with Mirigi.
+description: "Package delivery tracking for condominiums: residents get a notification when a parcel arrives, staff log each step, and handover ends with a signature."
 miri_ai_example:
   - from: user
     text: "Hey Miri, did my Amazon package arrive yet?"

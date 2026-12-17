@@ -5,7 +5,8 @@ image: "/img_mirigi/ai-concierge.jpg"
 miniapp: features/ai-concierge
 layout: feature
 keywords: conserjería con ia, miri, chat, inteligencia artificial, experiencia del residente, automatización, conserje virtual, portería
-description: "Miri atiende a residentes y personal como agente de conserjería y operaciones con IA: hace pedidos, reserva amenities, clasifica las órdenes de trabajo y las asigna al equipo."
+summary: "Miri atiende a residentes y personal como agente de conserjería y operaciones con IA: hace pedidos, reserva amenities, clasifica las órdenes de trabajo y las asigna al equipo."
+description: "Miri, conserjería con IA que actúa: hace pedidos, reserva amenities y pide el auto por los residentes, y ayuda al personal con las órdenes de trabajo."
 ---
 
 Miri es el **primer agente de conserjería con IA creado para actuar**, además de responder. Los residentes piden lo que necesitan, por ejemplo *"Spaghetti Carbonara a mi apartamento"* o *"subime el auto en diez minutos"*, y Miri **se encarga de la solicitud hasta el final**. No hay menús ni formularios, y nadie queda esperando en el teléfono. **La conversación es la interfaz**: en la app con la marca del edificio, o directamente por **WhatsApp**, sin instalar nada.

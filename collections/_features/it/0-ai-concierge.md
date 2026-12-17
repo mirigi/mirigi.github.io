@@ -5,7 +5,8 @@ image: "/img_mirigi/ai-concierge.jpg"
 miniapp: features/ai-concierge
 layout: feature
 keywords: concierge con ia, miri, chat, intelligenza artificiale, esperienza del residente, automazione
-description: "Miri assiste residenti e personale come concierge e agente operativo con IA: fa ordinazioni, prenota gli spazi comuni e smista gli ordini di lavoro all'interno del team dell'edificio."
+summary: "Miri assiste residenti e personale come concierge e agente operativo con IA: fa ordinazioni, prenota gli spazi comuni e smista gli ordini di lavoro all'interno del team dell'edificio."
+description: "Miri, il concierge con IA di Mirigi: i residenti ordinano e prenotano con una frase, in app o su WhatsApp, e Miri smista gli ordini di lavoro del personale."
 ---
 
 Miri è il **primo concierge con IA pensato per agire**, non solo per rispondere. Basta chiedere: *"Spaghetti alla carbonara, da portare nel mio appartamento"* oppure *"fammi trovare l'auto pronta tra dieci minuti"*, e Miri **porta la richiesta fino in fondo**. Niente menu, niente moduli, nessuna attesa al telefono. **La conversazione è l'interfaccia**: nell'app con il marchio dell'edificio oppure direttamente su **WhatsApp**, senza installare nulla.

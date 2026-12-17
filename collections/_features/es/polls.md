@@ -5,7 +5,8 @@ image: "/img/features/polls.webp"
 image_credits: ''
 layout: feature
 keywords: encuestas, votación, sondeos, opinión de residentes, toma de decisiones, participación comunitaria, votaciones de copropietarios, comisión administradora, asamblea de copropietarios
-description: Hacé encuestas y votaciones entre los copropietarios y conocé la opinión de los residentes con Mirigi.
+summary: Hacé encuestas y votaciones entre los copropietarios y conocé la opinión de los residentes con Mirigi.
+description: "Encuestas digitales para la comisión administradora y la asamblea de copropietarios: votación por unidad desde la app o con Miri, con resultados en vivo."
 miri_ai_example:
   - from: miri
     text: "Hay una encuesta abierta en tu edificio: \"Cambio del piso del lobby. Opción A: parquet de roble. Opción B: porcelanato. Opción C: dejar el actual.\" La votación cierra el viernes. ¿Querés votar por tu unidad?"

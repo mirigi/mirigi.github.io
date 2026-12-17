@@ -4,7 +4,8 @@ title: "Last Mile Shopping per i ristoranti"
 image: "/img_mirigi/restaurants2.png"
 layout: feature
 keywords: consegna a domicilio, ordini, ristoranti, ristorazione, menù, ristorante interno all'edificio
-description: "Con Mirigi i residenti consultano i menù completi dei ristoranti dell'edificio e di quelli convenzionati e seguono in tempo reale ogni ordine, dalla preparazione alla consegna o al ritiro."
+summary: "Con Mirigi i residenti consultano i menù completi dei ristoranti dell'edificio e di quelli convenzionati e seguono in tempo reale ogni ordine, dalla preparazione alla consegna o al ritiro."
+description: "Ordini ai ristoranti con Mirigi: i residenti consultano il menù, ordinano dall'app e seguono la consegna in tempo reale, dalla cucina alla porta di casa."
 miri_ai_example:
   - from: user
     text: "Vorrei un panino al tonno, per favore."

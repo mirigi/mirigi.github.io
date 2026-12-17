@@ -1,10 +1,11 @@
 ---
 order: 4
-title: Revolução do Last Mile Shopping para Restaurantes
+title: Last Mile Shopping para Restaurantes
 image: "/img_mirigi/restaurants2.png"
 layout: feature
 keywords: entrega, comprar, restaurantes, gastronomia, serviço de alimentação, cardápio, gastronomia no edifício
-description: "Use o Mirigi para conectar os moradores aos restaurantes do edifício e parceiros, navegando por cardápios completos e recebendo atualizações em tempo real de seus pedidos, do preparo à entrega ou retirada."
+summary: "Use o Mirigi para conectar os moradores aos restaurantes do edifício e parceiros, navegando por cardápios completos e recebendo atualizações em tempo real de seus pedidos, do preparo à entrega ou retirada."
+description: "Pedidos ao restaurante do edifício pelo Mirigi: os moradores veem o cardápio completo, pedem para a unidade ou para retirar e acompanham cada etapa."
 miri_ai_example:
   - from: user
     text: "Gostaria de um sanduíche de atum, por favor."

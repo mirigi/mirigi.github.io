@@ -5,7 +5,8 @@ image: "/img/features/visitors.jpg"
 image_credits: ''
 layout: feature
 keywords: visitor authorization, guest management, access control, security, convenience, efficiency
-description: Authorize visitors easily and securely with Mirigi.
+summary: Authorize visitors easily and securely with Mirigi.
+description: "Visitor authorization: residents pre-register guests in the app or by asking Miri, once or on a recurring schedule, and the front desk sees who is expected."
 miri_ai_example:
   - from: user
     text: "My sister Laura Gomez is coming over tomorrow afternoon, can you let the lobby know?"

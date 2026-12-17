@@ -5,7 +5,8 @@ image: "/img/features/camera-1.jpg"
 image_credits: ''
 layout: feature
 keywords: câmeras, câmeras de segurança, monitoramento, transmissão ao vivo, monitoramento remoto, segurança
-description: Monitore as áreas do edifício em tempo real com o recurso de câmeras do Mirigi.
+summary: Monitore as áreas do edifício em tempo real com o recurso de câmeras do Mirigi.
+description: "Câmeras do edifício no app do Mirigi: os moradores veem a piscina, o lobby ou a entrada em transmissão ao vivo, no mesmo aplicativo e sem login extra."
 ---
 Uma olhada rápida no **deck da piscina** antes de descer. Uma conferida no **lobby** quando a campainha toca. Uma espiada na **orla** antes de sair. O recurso de Câmeras do Mirigi traz os **espaços compartilhados para o mesmo aplicativo** que os moradores já usam para mensagens, entregas e reservas de áreas comuns (*sem ferramenta de monitoramento separada, sem login extra, sem curva de aprendizado*). Cada câmera vive como sua **própria página** dentro do concierge do edifício, **a um toque de distância** de tudo o mais que importa.
 

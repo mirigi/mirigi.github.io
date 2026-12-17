@@ -1,10 +1,11 @@
 ---
 order: 4
-title: Révolution des Achats du Dernier Kilomètre pour les Restaurants
+title: Achats du Dernier Kilomètre pour les Restaurants
 image: "/img_mirigi/restaurants2.png"
 layout: feature
 keywords: livraison, achat, restaurants, restauration, service de restauration, menu, restauration dans l'immeuble
-description: "Utilisez Mirigi pour connecter les résidents aux restaurants de l'immeuble et partenaires, en parcourant les menus complets et en recevant des mises à jour en temps réel sur leurs commandes, de la préparation à la livraison ou au retrait."
+summary: "Utilisez Mirigi pour connecter les résidents aux restaurants de l'immeuble et partenaires, en parcourant les menus complets et en recevant des mises à jour en temps réel sur leurs commandes, de la préparation à la livraison ou au retrait."
+description: "Commandes au restaurant avec Mirigi : les résidents parcourent la carte, commandent et suivent leur commande jusqu'à la livraison ou au retrait."
 miri_ai_example:
   - from: user
     text: "Je voudrais un sandwich au thon, s'il vous plaît."

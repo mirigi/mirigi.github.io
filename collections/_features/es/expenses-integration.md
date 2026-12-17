@@ -4,7 +4,8 @@ title: Integración de Gastos Comunes
 image: "/img/features/expenses.jpg"
 layout: feature
 keywords: expensas, integración, pagos, facturación, contabilidad, automatización, gastos comunes, administradora
-description: Integrá la gestión de gastos comunes y los pagos en línea con Mirigi.
+summary: Integrá la gestión de gastos comunes y los pagos en línea con Mirigi.
+description: "Gastos comunes en Mirigi: los residentes ven su saldo y pagan en línea desde la app, y los cargos pasan solos a la plataforma contable del edificio."
 miri_ai_example:
   - from: user
     text: "Hola Miri, ¿cuál es mi saldo y cuándo vence?"

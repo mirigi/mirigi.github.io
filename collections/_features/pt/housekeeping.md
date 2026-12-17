@@ -4,7 +4,8 @@ title: "Limpeza e Agendamento"
 image: "/img_mirigi/housekeeping.png"
 layout: feature
 keywords: "Limpeza e Agendamento, Mirigi, Miri"
-description: "Limpeza que acompanha a rotina dos moradores, com uma equipe coordenada e menos trabalho para a recepção."
+summary: "Limpeza que acompanha a rotina dos moradores, com uma equipe coordenada e menos trabalho para a recepção."
+description: "Limpeza e agendamento com o Mirigi: os moradores pedem uma limpeza ou um serviço regular, também à Miri, e a administração organiza a equipe."
 miri_ai_example:
   - from: user
     text: "Agende a limpeza toda sexta-feira."

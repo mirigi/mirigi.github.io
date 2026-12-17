@@ -4,7 +4,8 @@ title: "Inventory & Supplies"
 image: "/img_mirigi/inventory.png"
 layout: feature
 keywords: "Inventory & Supplies, Mirigi, Miri"
-description: "Keep building supplies organized and connected to daily services, giving staff and management better control."
+summary: "Keep building supplies organized and connected to daily services, giving staff and management better control."
+description: "Inventory and supplies for buildings: a shared view of stock for staff, linked to maintenance and daily services, so management can see how supplies are used."
 ---
 
 A well-run building needs more than good service. It needs the supplies and equipment to deliver it. Mirigi gives the team **a shared view of the building’s inventory**, so staff know what is available.

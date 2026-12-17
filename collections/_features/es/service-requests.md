@@ -5,7 +5,8 @@ image: "/img_mirigi/blueliving.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: solicitudes de servicio, mantenimiento, comunicación, comentarios, eficiencia, satisfacción del residente, reclamos, órdenes de trabajo
-description: "Los residentes envían sus solicitudes y siguen su avance; el personal le pide a Miri que clasifique las órdenes de trabajo, fije prioridades y reparta las tareas en el equipo."
+summary: "Los residentes envían sus solicitudes y siguen su avance; el personal le pide a Miri que clasifique las órdenes de trabajo, fije prioridades y reparta las tareas en el equipo."
+description: "Mantenimiento y solicitudes de servicio: los residentes piden desde la app o a Miri y siguen el avance, y Miri ayuda al personal a priorizarlos y asignarlos."
 miri_ai_example:
   - from: user
     text: "Hola Miri, el ascensor de mi torre hace un ruido raro, como que roza, cuando llega a mi piso. Empezó hoy de mañana."

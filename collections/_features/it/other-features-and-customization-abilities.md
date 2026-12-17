@@ -4,7 +4,8 @@ title: "Soluzioni su misura"
 image: "/img/features/bespoke.jpg"
 layout: feature
 keywords: soluzioni su misura, personalizzazione, moduli, sviluppo di app, flessibilità, innovazione
-description: "I moduli su misura di Mirigi e lo sviluppo di app personalizzate per ogni edificio."
+summary: "I moduli su misura di Mirigi e lo sviluppo di app personalizzate per ogni edificio."
+description: "Soluzioni su misura di Mirigi: moduli complementari da attivare e moduli personalizzati sviluppati su richiesta, nell'app con il marchio dell'edificio."
 ---
 
 Mirigi **nasce per essere adattato**. Oltre ai moduli principali, la piattaforma offre un **ampio catalogo di funzioni complementari** che si possono attivare, combinare e vestire graficamente per rispecchiare la **personalità di ogni edificio**. Quando le funzionalità standard non bastano, **i moduli su misura vengono preventivati e sviluppati su richiesta**, e arrivano dentro la stessa app con il marchio dell'edificio che i residenti usano ogni giorno. Il risultato è un servizio di concierge che sembra *pensato per quel palazzo, non preso da uno scaffale*.

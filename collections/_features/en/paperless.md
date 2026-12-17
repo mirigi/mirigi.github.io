@@ -5,7 +5,8 @@ image: "/img_mirigi/table.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: paperless, communication, eco-friendly, AI, efficiency, resident engagement
-description: Communicate efficiently and eco-friendly with Mirigi's paperless feature.
+summary: Communicate efficiently and eco-friendly with Mirigi's paperless feature.
+description: "Paperless communication: staff send notices to every home, a floor or chosen units, translated to each resident's language and cleared when they expire."
 miri_ai_example:
   - from: user
     text: "Any announcements from the building today?"

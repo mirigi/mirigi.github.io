@@ -4,7 +4,8 @@ title: Maison Intelligente
 image: "/img_mirigi/kitchen.jpg"
 layout: "feature"
 keywords: maison intelligente, domotique, BeoLiving Intelligence, Khimo, Bang & Olufsen, contrôle, confort
-description: Contrôlez votre maison intelligente en toute fluidité grâce à Mirigi.
+summary: Contrôlez votre maison intelligente en toute fluidité grâce à Mirigi.
+description: "Maison intelligente avec Mirigi et BeoLiving Intelligence : les résidents pilotent la domotique du logement depuis l'app, partout dans le monde."
 miri_ai_example:
   - from: user
     text: "Allume la climatisation, s'il te plaît."

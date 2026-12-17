@@ -4,7 +4,8 @@ title: "Entretien Ménager et Planification"
 image: "/img_mirigi/housekeeping.png"
 layout: feature
 keywords: "Entretien Ménager et Planification, Mirigi, Miri"
-description: "Un ménage adapté aux habitudes des résidents, avec une équipe coordonnée et moins de travail pour la réception."
+summary: "Un ménage adapté aux habitudes des résidents, avec une équipe coordonnée et moins de travail pour la réception."
+description: "Entretien ménager avec Mirigi : ménage ponctuel ou régulier selon les habitudes des résidents, une équipe coordonnée, moins de travail à la réception."
 miri_ai_example:
   - from: user
     text: "Réserve le ménage tous les vendredis."

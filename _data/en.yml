@@ -313,3 +313,6 @@ faq:
       - q: "How do we schedule a demo?"
         a: "Use the Schedule a demo button anywhere on this site, or email info@mirigi.com. We will book a private 30-minute walkthrough tailored to your property: real working features, no slides, no commitment."
 
+# <title> suffix for feature and customer pages (Bing: titles too short; keep total <= 65 chars)
+title_suffix_feature: "Mirigi, AI for luxury buildings"
+title_suffix_customer: "Luxury building with Mirigi"

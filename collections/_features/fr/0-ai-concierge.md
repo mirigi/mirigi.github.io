@@ -5,7 +5,8 @@ image: "/img_mirigi/ai-concierge.jpg"
 miniapp: features/ai-concierge
 layout: feature
 keywords: conciergerie ia, miri, chat, intelligence artificielle, expérience résident, automatisation
-description: "Miri accompagne les résidents et le personnel comme agent IA de conciergerie et d’opérations : commandes, réservations et tri des ordres de travail au sein de l’équipe."
+summary: "Miri accompagne les résidents et le personnel comme agent IA de conciergerie et d’opérations : commandes, réservations et tri des ordres de travail au sein de l’équipe."
+description: "Miri, l'agent IA de conciergerie qui agit : restaurant, voiturier et réservations pour les résidents, tri des ordres de travail pour le personnel."
 ---
 
 Miri est le **premier agent de conciergerie IA conçu pour agir**, pas seulement pour répondre. Les résidents demandent simplement : *« Spaghetti Carbonara à mon appartement »* ou *« montez ma voiture dans dix minutes »*, et Miri **mène la demande jusqu'à son aboutissement**. Pas de menus, pas de formulaires, pas d'attente au téléphone. **La conversation est l'interface**, dans l'application de marque, ou directement sur **WhatsApp**, sans rien installer.

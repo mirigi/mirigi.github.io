@@ -4,7 +4,8 @@ title: Suivi des Livraisons
 image: "/img_mirigi/delivery2.jpg"
 layout: feature
 keywords: suivi des livraisons, gestion des colis, notifications, mises à jour en temps réel, sécurité, commodité
-description: Suivez les livraisons en temps réel et recevez des notifications avec Mirigi.
+summary: Suivez les livraisons en temps réel et recevez des notifications avec Mirigi.
+description: "Suivi des livraisons avec Mirigi : le résident est notifié dès l'arrivée du colis, et chaque remise est confirmée par signature et photo."
 miri_ai_example:
   - from: user
     text: "Salut Miri, mon colis Amazon est-il déjà arrivé ?"

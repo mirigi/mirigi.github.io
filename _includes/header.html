@@ -23,7 +23,21 @@
   {% seo title=false %}
   
   <!-- Custom title and meta tags for better control -->
-  <title>{{ page.title | default: page.name | default: site.title }}</title>
+  {%- comment -%}
+    Feature and customer pages get a descriptive suffix: Bing Webmaster Tools flagged
+    37 of their titles as too short. Bing's guidance is about 65 characters and unique
+    per page, so fall back to "| Mirigi" when the suffix would exceed that.
+  {%- endcomment -%}
+  {%- assign _t = page.title | default: page.name | default: site.title -%}
+  {%- assign _title = _t -%}
+  {%- if page.collection == 'features' or page.collection == 'customers' -%}
+    {%- if page.collection == 'features' -%}{%- assign _sfx = site.data[page.lang].title_suffix_feature -%}{%- else -%}{%- assign _sfx = site.data[page.lang].title_suffix_customer -%}{%- endif -%}
+    {%- assign _title = _t | append: ' | ' | append: _sfx -%}
+    {%- assign _len = _title | replace: '&amp;', '&' | size -%}
+    {%- if _len > 65 or _sfx == nil -%}{%- assign _title = _t | append: ' | Mirigi' -%}{%- endif -%}
+    {%- if _t contains 'Mirigi' -%}{%- assign _title = _t -%}{%- if page.title_suffix -%}{%- assign _title = _t | append: ' | ' | append: page.title_suffix -%}{%- endif -%}{%- endif -%}
+  {%- endif %}
+  <title>{{ _title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
   <meta name="keywords" content="{{ page.keywords | default: 'condo management software, building concierge software, digital concierge software, resident experience platform, amenity booking software, HOA management software, condo software, luxury condominium management, valet management, delivery and package tracking, smart building technology, MDU, mirigi' }}">
   <meta name="robots" content="{{ page.robots | default: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' }}">

@@ -5,7 +5,8 @@ image: "/img_mirigi/amenities2.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: áreas comuns, reservas, agendamento, conveniência, experiência do morador
-description: Reserve as áreas comuns do edifício com facilidade usando o Mirigi.
+summary: Reserve as áreas comuns do edifício com facilidade usando o Mirigi.
+description: "Reserva de áreas comuns pelo celular com o Mirigi: calendário ao vivo, confirmação na hora e lembretes para os moradores, com menos conflitos."
 miri_ai_example:
   - from: user
     text: "Gostaria de reservar a churrasqueira para sábado à noite, você pode verificar quais horários estão disponíveis?"

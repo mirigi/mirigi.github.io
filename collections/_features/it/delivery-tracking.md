@@ -4,7 +4,8 @@ title: Tracciamento delle consegne
 image: "/img_mirigi/delivery2.jpg"
 layout: feature
 keywords: tracciamento delle consegne, gestione dei pacchi, notifiche, aggiornamenti in tempo reale, sicurezza, comodità
-description: Seguire le consegne in tempo reale e ricevere notifiche con Mirigi.
+summary: Seguire le consegne in tempo reale e ricevere notifiche con Mirigi.
+description: "Tracciamento delle consegne con Mirigi: notifica in tempo reale al residente quando arriva un pacco, e firma e foto registrate dal personale alla consegna."
 miri_ai_example:
   - from: user
     text: "Ciao Miri, è arrivato il mio pacco di Amazon?"

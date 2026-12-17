@@ -5,7 +5,8 @@ image: "/img_mirigi/valet.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: servicio de valet, solicitud de auto, seguimiento en tiempo real, notificaciones, comodidad, eficiencia, cámara con ia, reconocimiento de patente, reconocimiento de matrícula, garaje, estacionamiento
-description: Pedí tu auto y seguí el servicio de valet de Mirigi desde el celular. Una cámara con IA detecta los autos que llegan, sin que nadie tenga que cargarlos a mano.
+summary: Pedí tu auto y seguí el servicio de valet de Mirigi desde el celular. Una cámara con IA detecta los autos que llegan, sin que nadie tenga que cargarlos a mano.
+description: "Servicio de valet: pedí tu auto desde el celular y seguí el pedido en tiempo real. Una cámara con IA lee la matrícula de cada auto que llega al edificio."
 miri_ai_example:
   - from: user
     text: "Estoy por salir, ¿me traés el Jaguar?"

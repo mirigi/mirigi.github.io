@@ -7,7 +7,7 @@ link: https://www.brickellkeymiami.com/asia-condo.htm
 maplink: https://maps.app.goo.gl/R6Dn5ANfy5e1P3Kz9 
 title: Asia Condo
 keywords: Asia Condo, Brickell Key, Miami, condominio de lujo, vida frente al mar, edificio de apartamentos
-description: "Asia Condo en Brickell Key, Miami: vida frente al mar, con todo el confort de un edificio de lujo."
+description: "Asia Condo, edificio de apartamentos de lujo en Brickell Key, Miami (Florida), es uno de los edificios que confían en Mirigi."
 location: "Brickell Key, Miami"
 pullquote: "Cuando bajo al lobby, mi auto ya me está esperando en la entrada."
 ---

@@ -5,7 +5,8 @@ image: "/img/features/polls.webp"
 image_credits: ''
 layout: feature
 keywords: sondages, vote, enquêtes, retour des résidents, prise de décision, engagement communautaire
-description: Réalisez des sondages et recueillez l'avis des résidents facilement avec Mirigi.
+summary: Réalisez des sondages et recueillez l'avis des résidents facilement avec Mirigi.
+description: "Sondages numériques Mirigi : vote par logement depuis l'application ou avec Miri, résultats en direct et trace de chaque réponse."
 miri_ai_example:
   - from: miri
     text: "Un sondage est ouvert pour votre immeuble : \"Remplacer le revêtement du hall. Option A : parquet en chêne, Option B : carrelage en porcelaine, Option C : conserver l'actuel.\" Le vote se clôture vendredi. Souhaitez-vous exprimer le vote de votre logement ?"

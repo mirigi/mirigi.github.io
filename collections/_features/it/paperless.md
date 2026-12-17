@@ -5,7 +5,8 @@ image: "/img_mirigi/table.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: senza carta, comunicazioni, sostenibilità, IA, efficienza, coinvolgimento dei residenti
-description: "Comunicazioni condominiali efficienti e sostenibili, senza carta, con Mirigi."
+summary: "Comunicazioni condominiali efficienti e sostenibili, senza carta, con Mirigi."
+description: "Comunicazioni senza carta con Mirigi: gli avvisi dell'edificio arrivano sul telefono di ogni residente, nella sua lingua, e il personale vede chi li ha letti."
 miri_ai_example:
   - from: user
     text: "Ci sono avvisi dell'edificio per oggi?"

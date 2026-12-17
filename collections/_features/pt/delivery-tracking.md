@@ -4,7 +4,8 @@ title: Rastreamento de Entregas
 image: "/img_mirigi/delivery2.jpg"
 layout: feature
 keywords: rastreamento de entregas, gestão de encomendas, notificações, atualizações em tempo real, segurança, conveniência
-description: Rastreie entregas em tempo real e receba notificações com o Mirigi.
+summary: Rastreie entregas em tempo real e receba notificações com o Mirigi.
+description: "Rastreamento de entregas com o Mirigi: o morador é avisado quando a encomenda chega, e a equipe registra cada pacote até a entrega assinada."
 miri_ai_example:
   - from: user
     text: "Oi Miri, minha encomenda da Amazon já chegou?"

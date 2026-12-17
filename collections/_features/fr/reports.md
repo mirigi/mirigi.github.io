@@ -6,7 +6,8 @@ image_credits: ''
 layout: feature
 miniapp: features/reports
 keywords: rapports, analytique, intelligence de l'immeuble, tableaux de bord, occupation, opérations, KPI, rapports personnalisés
-description: "Rapports personnalisés par immeuble : toute question à laquelle vos données peuvent répondre, présentée sous forme de graphique clair ou de tableau téléchargeable."
+summary: "Rapports personnalisés par immeuble : toute question à laquelle vos données peuvent répondre, présentée sous forme de graphique clair ou de tableau téléchargeable."
+description: "Rapports personnalisés par immeuble : réservations, livraisons ou visiteurs en graphique ou en tableau CSV, prêts pour le conseil syndical."
 ---
 
 Chaque immeuble fonctionne différemment, et **chaque rapport que Mirigi produit est adapté à la propriété**. Le catalogue est **entièrement personnalisable par immeuble**, de sorte que l'équipe de gestion peut poser toute question qui lui importe (*notifications par mois*, *réservations par mois*, *colis par jour*, *visiteurs par étage*, *arrivées tardives le week-end*) et obtenir la réponse dans un format clair, prêt pour le conseil syndical. Ce qui n'était auparavant qu'un jeu de devinettes lors de l'assemblée annuelle devient une conversation sereine appuyée par des chiffres, *ajustée à la manière dont cet immeuble fonctionne réellement*.

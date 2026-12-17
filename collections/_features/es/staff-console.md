@@ -4,7 +4,8 @@ title: Consola de Personal y Recepción
 image: "/img_mirigi/staff-frontdesk.webp"
 layout: feature
 keywords: consola de personal, recepción, operaciones del edificio, cola del valet, entregas, acceso por roles, software de portería, gestión inmobiliaria, app para personal, software para administradoras, portería digital
-description: "Una consola para el personal de uno o varios edificios, con Miri como agente de IA que ayuda a organizar el día, priorizar las órdenes de trabajo y coordinar a los equipos."
+summary: "Una consola para el personal de uno o varios edificios, con Miri como agente de IA que ayuda a organizar el día, priorizar las órdenes de trabajo y coordinar a los equipos."
+description: "Consola de personal y recepción: portería, valet, mantenimiento y administración trabajan en tiempo real, cada rol con su vista y con Miri como agente de IA."
 ---
 
 En cada edificio con Mirigi, el equipo maneja la jornada desde una sola **consola en tiempo real**. Cada integrante (*recepción, conserjería, administración, seguridad, valet, mantenimiento, restaurante*) entra a un espacio de trabajo hecho para su rol y ve justo lo que le toca hacer. Son nueve roles distintos, cada uno con sus permisos, sus pantallas y su propio registro de acciones. Nadie pierde tiempo en pantallas que no le corresponden.

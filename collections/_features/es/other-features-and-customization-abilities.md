@@ -4,7 +4,8 @@ title: Soluciones a Medida
 image: "/img/features/bespoke.jpg"
 layout: feature
 keywords: soluciones a medida, personalización, módulos, desarrollo de aplicaciones, flexibilidad, innovación, app con marca propia
-description: Conocé los módulos a medida y el desarrollo de aplicaciones personalizadas de Mirigi.
+summary: Conocé los módulos a medida y el desarrollo de aplicaciones personalizadas de Mirigi.
+description: "Soluciones a medida: módulos desarrollados a pedido, app con la marca del edificio, temas visuales propios y funciones complementarias para cada edificio."
 ---
 
 Mirigi está **diseñado para adaptarse**. Además de sus módulos principales, la plataforma tiene un **amplio catálogo de funciones complementarias** que se pueden activar, combinar y ajustar visualmente para que reflejen la **personalidad de cada edificio**. Cuando las funciones estándar no alcanzan, **los módulos a medida se cotizan y se desarrollan a pedido**, y se entregan dentro de la misma app con la marca del edificio que los residentes ya usan todos los días. Así, el servicio de conserjería se siente *pensado para ese edificio, no genérico*.

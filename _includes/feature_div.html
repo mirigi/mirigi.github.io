@@ -25,7 +25,7 @@
   <div class="content">
     <div>
       <h3>{{ feature.title }}</h3>
-      <p>{{ feature.description | markdownify }}</p>
+      <p>{{ feature.summary | default: feature.description | markdownify }}</p>
       <hr/>
       {% if feature.content.size > 1 %}
       <div>

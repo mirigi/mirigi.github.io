@@ -7,7 +7,7 @@ link: https://www.brickellkeymiami.com/asia-condo.htm
 maplink: https://maps.app.goo.gl/R6Dn5ANfy5e1P3Kz9 
 title: Asia Condo
 keywords: Asia Condo, Brickell Key, Miami, copropriété de luxe, vie au bord de l'eau
-description: "Asia Condo à Brickell Key, Miami: Vivez le luxe au bord de l'eau dans toute sa splendeur."
+description: "Asia Condo, résidence de copropriété de luxe à Brickell Key, Miami, en Floride, fait partie des immeubles clients de Mirigi, la conciergerie digitale."
 location: "Brickell Key, Miami"
 pullquote: "Ma voiture m'attend à l'entrée avant que j'atteigne le hall."
 ---

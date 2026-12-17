@@ -1,10 +1,11 @@
 ---
 order: 4
-title: Last Mile Shopping Revolution for Restaurants
+title: Last Mile Shopping for Restaurants
 image: "/img_mirigi/restaurants2.png"
 layout: feature
 keywords: delivery, shop, restaurants, dining, food service, menu, in-building dining
-description: "Use Mirigi to connect residents with in-building and partner restaurants, browsing full menus and receiving real-time updates on their orders from preparation to delivery or pickup."
+summary: "Use Mirigi to connect residents with in-building and partner restaurants, browsing full menus and receiving real-time updates on their orders from preparation to delivery or pickup."
+description: "Restaurant ordering for residents: browse the in-building restaurant's menu, order to the unit, a common area or for pickup, and follow each step live."
 miri_ai_example:
   - from: user
     text: "I'd like a tuna sandwich, please."

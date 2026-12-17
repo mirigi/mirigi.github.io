@@ -4,7 +4,8 @@ title: Integração de Despesas
 image: "/img/features/expenses.jpg"
 layout: feature
 keywords: despesas, integração, pagamentos, faturamento, contabilidade, automação
-description: Integre a gestão de despesas e os pagamentos online com o Mirigi.
+summary: Integre a gestão de despesas e os pagamentos online com o Mirigi.
+description: "Integração de despesas no Mirigi: os moradores consultam o saldo, veem cada movimentação e pagam online, e as cobranças vão para a contabilidade."
 miri_ai_example:
   - from: user
     text: "Oi Miri, qual é o meu saldo atual e quando vence?"

@@ -4,7 +4,8 @@ title: "Housekeeping & Cleaning Scheduling"
 image: "/img_mirigi/housekeeping.png"
 layout: feature
 keywords: "Housekeeping & Cleaning Scheduling, Mirigi, Miri"
-description: "Housekeeping that fits residents’ routines, with a coordinated team and less work for the front desk."
+summary: "Housekeeping that fits residents’ routines, with a coordinated team and less work for the front desk."
+description: "Housekeeping and cleaning scheduling: residents request a cleaning or a regular service, managers plan the team's work and housekeepers report by phone."
 miri_ai_example:
   - from: user
     text: "Book housekeeping every Friday."

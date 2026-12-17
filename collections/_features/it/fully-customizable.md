@@ -5,7 +5,8 @@ image: "/img/features/fully-customizable.jpg"
 layout: feature
 miniapp: features/fully-customizable
 keywords: personalizzazione, marchio, app mobile, app store, esperienza utente, flessibilità
-description: "Un'app mobile con il marchio dell'edificio, cucita su misura: il nome della struttura sull'icona e la sua identità in ogni schermata, su App Store e Google Play."
+summary: "Un'app mobile con il marchio dell'edificio, cucita su misura: il nome della struttura sull'icona e la sua identità in ogni schermata, su App Store e Google Play."
+description: "Un'app con il marchio dell'edificio su App Store e Google Play: il nome della struttura sull'icona, il suo stile in ogni schermata e i moduli che servono."
 ---
 
 Mirigi **non è un'app uguale per tutti**: è una piattaforma che **veste l'identità dell'edificio**. Ogni installazione ha un **tema proprio per la struttura**, dalla palette di colori alla tipografia, fino a icone, texture e loghi, applicato in modo coerente alle interfacce per residenti e personale su **computer, tablet, telefono e schermi touch negli appartamenti**. Esistono già temi su misura per edifici come *Asia, Jade Beach, Joy, Loma Verde, Signature at the Sea e Torre One*, e **se ne possono commissionare di nuovi** in linea con lo stile di qualsiasi costruttore. Quando si desidera una presenza su **Apple App Store e Google Play**, Mirigi può pubblicare un'**app con il marchio dell'edificio** che porta il nome e l'identità grafica della struttura: un'icona riconoscibile sui telefoni dei residenti e uno **strumento di marketing** che presenta a futuri inquilini e acquirenti un edificio moderno e comodo.

@@ -5,7 +5,8 @@ image: "/img/features/camera-1.jpg"
 image_credits: ''
 layout: feature
 keywords: telecamere, telecamere di sicurezza, videosorveglianza, video in diretta, monitoraggio da remoto, sicurezza
-description: Tenere d'occhio le aree dell'edificio in tempo reale con le telecamere di Mirigi.
+summary: Tenere d'occhio le aree dell'edificio in tempo reale con le telecamere di Mirigi.
+description: "Telecamere di sicurezza nell'app di Mirigi: i residenti vedono in diretta piscina, hall e spiaggia dalle telecamere IP dell'edificio, senza un'altra app."
 ---
 Uno sguardo al **bordo piscina** prima di scendere. Un'occhiata alla **hall** quando suona il campanello. Un colpo d'occhio sulla **spiaggia** prima di uscire. Con la funzionalità Telecamere, Mirigi porta gli **spazi comuni nella stessa app** che i residenti già usano per messaggi, consegne e prenotazioni. *Nessuno strumento di videosorveglianza a parte, nessun accesso in più, niente da imparare.* Ogni telecamera ha la **sua pagina** all'interno del concierge dell'edificio, **a un tocco** da tutto il resto.
 

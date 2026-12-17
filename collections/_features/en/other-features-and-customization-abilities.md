@@ -4,7 +4,8 @@ title: Bespoke Solutions
 image: "/img/features/bespoke.jpg"
 layout: feature
 keywords: bespoke solutions, customization, modules, app development, flexibility, innovation
-description: Explore Mirigi's bespoke modules and custom app development.
+summary: Explore Mirigi's bespoke modules and custom app development.
+description: "Bespoke solutions: Mirigi tailors each building's app with custom modules built on demand, its own branding and themes, multilingual content and lobby kiosks."
 ---
 
 Mirigi is **built to be tailored**. Beyond its headline modules, the platform brings together a **deep catalog of supporting capabilities** that can be activated, combined and skinned to match the **personality of each building**. Where the standard feature set falls short, **bespoke modules are quoted and developed on demand**, then delivered inside the same branded experience residents already use every day. The result is a concierge service that feels *purpose-built, not off-the-shelf*.

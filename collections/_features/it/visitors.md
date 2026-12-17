@@ -5,7 +5,8 @@ image: "/img/features/visitors.jpg"
 image_credits: ''
 layout: feature
 keywords: autorizzazione visitatori, gestione ospiti, controllo accessi, sicurezza, comodità, efficienza
-description: "Autorizzare i visitatori in modo semplice e sicuro con Mirigi."
+summary: "Autorizzare i visitatori in modo semplice e sicuro con Mirigi."
+description: "Autorizzazione dei visitatori con Mirigi: i residenti registrano gli ospiti in anticipo dall'app o con Miri, e la reception sa chi può entrare e quando."
 miri_ai_example:
   - from: user
     text: "Mia sorella Laura Gomez viene domani pomeriggio, puoi avvisare la reception?"

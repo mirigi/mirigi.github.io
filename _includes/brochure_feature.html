@@ -24,7 +24,7 @@ index: feature number for anchor linking
   <div class="brochure-feature-image" style="background-image: url('{{ image }}')"></div>
   <div class="brochure-feature-content">
     <h3>{{ include.feature.title }}</h3>
-    <p>{{ include.feature.description }}</p>
+    <p>{{ include.feature.summary | default: include.feature.description }}</p>
   </div>
 </div>
 {% else %}
@@ -32,7 +32,7 @@ index: feature number for anchor linking
   <div class="brochure-feature-image" style="background-image: url('{{ image }}')"></div>
   <div class="brochure-feature-content">
     <h3>{{ include.feature.title }}</h3>
-    <p>{{ include.feature.description }}</p>
+    <p>{{ include.feature.summary | default: include.feature.description }}</p>
   </div>
 </div>
 {% endif %}

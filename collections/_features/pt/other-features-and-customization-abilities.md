@@ -4,7 +4,8 @@ title: Soluções Sob Medida
 image: "/img/features/bespoke.jpg"
 layout: feature
 keywords: soluções sob medida, personalização, módulos, desenvolvimento de aplicativos, flexibilidade, inovação
-description: Conheça os módulos sob medida do Mirigi e o desenvolvimento de aplicativos personalizados.
+summary: Conheça os módulos sob medida do Mirigi e o desenvolvimento de aplicativos personalizados.
+description: "Soluções sob medida do Mirigi: módulos desenvolvidos sob demanda, app com a marca do edifício, tema próprio e conteúdos em vários idiomas."
 ---
 
 O Mirigi é **feito para ser personalizado**. Além de seus módulos principais, a plataforma reúne um **amplo catálogo de recursos de apoio** que podem ser ativados, combinados e estilizados para combinar com a **personalidade de cada edifício**. Onde o conjunto padrão de recursos não basta, **módulos sob medida são orçados e desenvolvidos sob demanda** e, então, entregues dentro da mesma experiência personalizada que os moradores já usam todos os dias. O resultado é um serviço de concierge que parece *feito sob medida, e não pronto de prateleira*.

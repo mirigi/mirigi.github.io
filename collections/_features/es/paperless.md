@@ -5,7 +5,8 @@ image: "/img_mirigi/table.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: sin papel, comunicación, ecológico, IA, eficiencia, participación de residentes, cartelera digital, comunicados a copropietarios
-description: Comunicate con los residentes de forma ágil y sin papel con Mirigi.
+summary: Comunicate con los residentes de forma ágil y sin papel con Mirigi.
+description: "Comunicación sin papel: Mirigi cambia la cartelera del lobby por avisos que llegan al celular de cada residente, en su idioma, y se retiran solos al vencer."
 miri_ai_example:
   - from: user
     text: "¿Hay algún aviso del edificio hoy?"

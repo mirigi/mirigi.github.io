@@ -3,7 +3,7 @@ title: Mirigi Privacy Policy
 layout: defaultcontent
 lang: en
 keywords: privacy policy, data protection, data privacy best practices, user data, security
-description: "Mirigi's Privacy Policy outlines how we collect, use, and protect user data, ensuring privacy and security."
+description: "Mirigi's privacy policy explains what personal data the service and this website collect, how it is used and stored, and how to access, update or erase it."
 ---
 
 # Mirigi Privacy Policy

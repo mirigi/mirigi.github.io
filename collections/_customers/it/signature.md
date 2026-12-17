@@ -8,7 +8,7 @@ maplink: https://goo.gl/maps/f2HEHtJ96PaT8cd6A
 link:
 title: Signature at the Sea, Punta del Este
 keywords: Signature at the Sea, Punta del Este, Uruguay, residenze di lusso, Marcio Kogan, fronte mare
-description: "Signature at the Sea: 18 residenze esclusive e attici progettati da Marcio Kogan sulla Playa Brava, a Punta del Este."
+description: "Signature at the Sea, Punta del Este: 18 residenze, 4 case e 3 attici di lusso firmati da Marcio Kogan sulla Playa Brava, con piscina coperta riscaldata."
 location: "Playa Brava, Punta del Este"
 pullquote: "Apro il cancello e abbasso le luci nella stessa conversazione."
 ---

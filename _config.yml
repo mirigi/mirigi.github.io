@@ -172,6 +172,13 @@ defaults:
     values:
       canonical_url: "https://mirigi.com/"
       sitemap: false
+  # policy.md at the root is an identical copy of en/policy.md (the site links
+  # /<lang>/policy.html). Kept so old links work; declared a copy of the English one.
+  - scope:
+      path: "policy.md"
+    values:
+      canonical_url: "https://mirigi.com/en/policy.html"
+      sitemap: false
   # Exclude proposal pages from sitemap (internal sales tools)
   - scope:
       path: "proposal*.html"

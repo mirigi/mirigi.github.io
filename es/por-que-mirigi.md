@@ -6,7 +6,7 @@ layout: defaultcontent
 lang: es
 permalink: /es/por-que-mirigi/
 keywords: comparación software de conserjería, alternativas de app para edificios, conserje con IA para condominios, app para residentes de edificios de lujo, software de recepción, app de administración de edificios, app para edificios en Uruguay, reserva de amenities
-description: "Cómo se compara Mirigi con las apps de edificio habituales y los chatbots de IA genéricos: un conserje con IA que completa los pedidos, una consola para todo el personal y una app con la marca de cada edificio."
+description: "Cómo se compara Mirigi con las apps de edificio y los chatbots de IA genéricos: un conserje con IA que completa los pedidos y una consola para el personal."
 ---
 
 # Por qué Mirigi

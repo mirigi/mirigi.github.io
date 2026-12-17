@@ -11,9 +11,9 @@ phoneLabel: Telefone
 customersTitle: Nossos clientes de luxo incluem
 customersText: Contemple as maravilhas arquitetônicas que confiam no Mirigi por sua excelência operacional. Esses edifícios icônicos fazem parte da nossa estimada clientela, demonstrando a integração perfeita e a eficiência superior que o Mirigi proporciona.
 contactText: Junte-se às fileiras dessas estruturas distintas e eleve o potencial do seu edifício com o Mirigi. Entre em contato por qualquer um dos nossos canais para agendar uma demonstração e descobrir como os serviços de concierge digital do Mirigi podem impulsionar o seu empreendimento. Experimente a transformação e a inovação que só o Mirigi pode oferecer!
-title: "Software de Administração de Edifícios e Concierge Digital | Mirigi"
+title: "Software de Gestão de Edifícios com IA | Mirigi"
 keywords: software de administração de edifícios, software de administração de condomínios, software para condomínios, software de concierge, concierge digital, experiência do morador, gestão de edifícios, reserva de áreas comuns, administração de condomínios, edifício inteligente, Mirigi
-description: "O Mirigi é um software de administração de edifícios e concierge digital para condomínios de luxo, uma IA que age pelo morador: aciona o valet, faz o pedido, abre a porta, de ponta a ponta em uma única conversa. Construído sobre vinte anos de experiência em concierge e automação predial. Escritórios em Montevidéu e Miami."
+description: "Mirigi, solução de inteligência artificial para edifícios residenciais e hotéis de luxo: concierge digital para moradores e agentes de IA para a equipe."
 ---
 O Mirigi é uma solução de **inteligência artificial** para edifícios residenciais e hotéis de luxo. Reúne em um único sistema os serviços do edifício, a comunicação com os moradores e o trabalho diário da equipe, com a identidade de cada propriedade.
 

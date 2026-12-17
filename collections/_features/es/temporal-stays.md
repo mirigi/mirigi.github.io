@@ -4,7 +4,8 @@ title: "Estadías Temporales"
 image: "/img/features/visitors.jpg"
 layout: feature
 keywords: estadías temporales, alquiler temporario, airbnb, booking.com, acceso de invitados, unidad en alquiler, whatsapp, conserje ai, alquiler de apartamento por temporada, Punta del Este
-description: "¿Alquilás tu apartamento? Registrá la estadía y dales a tus inquilinos acceso a los servicios del edificio, desde la app o con Miri en WhatsApp, solo por los días que dure su estadía."
+summary: "¿Alquilás tu apartamento? Registrá la estadía y dales a tus inquilinos acceso a los servicios del edificio, desde la app o con Miri en WhatsApp, solo por los días que dure su estadía."
+description: "Estadías temporales: si alquilás tu apartamento por Airbnb o Booking.com, tus inquilinos usan los servicios del edificio y Miri solo durante la estadía."
 miri_ai_example:
   - from: user
     text: "Hola, somos los inquilinos del 12B esta semana. ¿Podemos reservar la piscina para esta tarde?"

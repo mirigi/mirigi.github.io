@@ -5,7 +5,8 @@ image: "/img_mirigi/valet.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: service voiturier, demande de voiture, suivi en temps réel, notifications, commodité, efficacité, caméra ia, reconnaissance de plaque
-description: "Demandez et suivez votre voiture avec le service voiturier de Mirigi : les véhicules qui arrivent sont désormais détectés automatiquement par une caméra IA, sans saisie manuelle."
+summary: "Demandez et suivez votre voiture avec le service voiturier de Mirigi : les véhicules qui arrivent sont désormais détectés automatiquement par une caméra IA, sans saisie manuelle."
+description: "Service voiturier Mirigi : les résidents demandent leur voiture depuis leur téléphone, suivent la demande en temps réel, et une caméra IA lit la plaque."
 miri_ai_example:
   - from: user
     text: "Je suis sur le point de partir, peux-tu aller chercher ma Jaguar ?"

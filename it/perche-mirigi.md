@@ -6,7 +6,7 @@ layout: defaultcontent
 lang: it
 permalink: /it/perche-mirigi/
 keywords: confronto software di concierge per condomini, alternative alle app per condomini, concierge con IA per condomini, app per residenti di edifici di lusso, software per la reception, app di gestione immobiliare
-description: "Come si confronta Mirigi con le classiche app per condomini e con i chatbot di IA generici: un concierge con IA che porta a termine le richieste dei residenti, un'unica console per tutto il personale e un'app con il marchio di ogni edificio."
+description: "Perché Mirigi: il confronto con le classiche app per condomini e i chatbot di IA generici. Un concierge con IA che porta a termine le richieste dei residenti."
 ---
 
 # Perché Mirigi

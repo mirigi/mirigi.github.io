@@ -4,7 +4,8 @@ title: "Estadias Temporárias"
 image: "/img/features/visitors.jpg"
 layout: feature
 keywords: estadias temporárias, aluguel de curta duração, airbnb, booking.com, acesso de convidados, unidade alugada, whatsapp, concierge ai
-description: "Está alugando sua unidade? Cadastre uma estadia temporária e dê aos seus inquilinos acesso aos serviços do prédio, pelo aplicativo ou pela Miri no WhatsApp, durante exatamente o tempo da estadia."
+summary: "Está alugando sua unidade? Cadastre uma estadia temporária e dê aos seus inquilinos acesso aos serviços do prédio, pelo aplicativo ou pela Miri no WhatsApp, durante exatamente o tempo da estadia."
+description: "Estadias temporárias no Mirigi: quem aluga a unidade no Airbnb ou Booking.com dá ao hóspede acesso aos serviços do prédio só durante a estadia."
 miri_ai_example:
   - from: user
     text: "Oi, somos os hóspedes da unidade 12B esta semana. Podemos reservar a piscina hoje à tarde?"

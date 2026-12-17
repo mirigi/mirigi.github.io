@@ -4,7 +4,8 @@ title: "Séjours Temporaires"
 image: "/img/features/visitors.jpg"
 layout: feature
 keywords: séjours temporaires, location courte durée, airbnb, booking.com, accès invité, unité en location, whatsapp, conciergerie ai
-description: "Vous louez votre unité ? Enregistrez un séjour temporaire et donnez à vos locataires l'accès aux services de l'immeuble, depuis l'application ou depuis Miri sur WhatsApp, pour toute la durée de leur séjour."
+summary: "Vous louez votre unité ? Enregistrez un séjour temporaire et donnez à vos locataires l'accès aux services de l'immeuble, depuis l'application ou depuis Miri sur WhatsApp, pour toute la durée de leur séjour."
+description: "Séjours temporaires : vous louez votre unité sur Airbnb ou Booking.com ? Vos locataires accèdent aux services de l'immeuble le temps du séjour."
 miri_ai_example:
   - from: user
     text: "Bonjour, nous sommes les invités de l'unité 12B cette semaine. Pouvons-nous réserver la piscine cet après-midi ?"

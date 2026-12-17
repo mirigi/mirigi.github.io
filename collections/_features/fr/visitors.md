@@ -5,7 +5,8 @@ image: "/img/features/visitors.jpg"
 image_credits: ''
 layout: feature
 keywords: autorisation des visiteurs, gestion des invités, contrôle d'accès, sécurité, commodité, efficacité
-description: Autorisez les visiteurs facilement et en toute sécurité avec Mirigi.
+summary: Autorisez les visiteurs facilement et en toute sécurité avec Mirigi.
+description: "Autorisation des visiteurs avec Mirigi : les résidents préautorisent leurs invités dans l'app ou avec Miri, et la réception les accueille par leur nom."
 miri_ai_example:
   - from: user
     text: "Ma sœur Laura Gomez vient demain après-midi, peux-tu prévenir l'accueil ?"

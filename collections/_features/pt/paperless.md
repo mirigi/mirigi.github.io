@@ -5,7 +5,8 @@ image: "/img_mirigi/table.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: sem papel, comunicação, sustentável, IA, eficiência, engajamento do morador
-description: Comunique-se de forma eficiente e sustentável com o recurso sem papel do Mirigi.
+summary: Comunique-se de forma eficiente e sustentável com o recurso sem papel do Mirigi.
+description: "Comunicação sem papel com o Mirigi: avisos no celular de cada morador, no seu idioma, com envio por andar ou por unidade e expiração automática."
 miri_ai_example:
   - from: user
     text: "Tem algum comunicado do edifício hoje?"

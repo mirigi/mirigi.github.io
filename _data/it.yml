@@ -312,3 +312,6 @@ faq:
         a: "Sì. Oltre ai moduli standard, Mirigi preventiva e sviluppa moduli su misura per ogni proprietà, che vengono pubblicati nella stessa app con il marchio dell'edificio che i residenti usano ogni giorno. Pagine informative, moduli di richiesta personalizzati, procedure specifiche dell'edificio e integrazioni fanno tutti parte dell'offerta."
       - q: "Come si prenota una demo?"
         a: "Usi il pulsante Prenota una demo che trova in tutto il sito, oppure scriva a info@mirigi.com. Organizzeremo una presentazione privata di 30 minuti su misura per la sua proprietà: funzionalità reali, niente slide, nessun impegno."
+# <title> suffix for feature and customer pages (Bing: titles too short; keep total <= 65 chars)
+title_suffix_feature: "Mirigi, IA per edifici di lusso"
+title_suffix_customer: "Edificio di lusso con Mirigi"

@@ -4,7 +4,8 @@ title: Compras de Última Milla para Restaurantes
 image: "/img_mirigi/restaurants2.png"
 layout: feature
 keywords: compras de última milla, delivery, compras, restaurantes, gastronomía, servicio de comida, menú, gastronomía en el edificio, pedidos de comida, delivery al apartamento
-description: "Con Mirigi, los residentes ven el menú completo del restaurante del edificio y de restaurantes asociados, hacen su pedido y siguen cada paso, desde la cocina hasta la entrega o el retiro."
+summary: "Con Mirigi, los residentes ven el menú completo del restaurante del edificio y de restaurantes asociados, hacen su pedido y siguen cada paso, desde la cocina hasta la entrega o el retiro."
+description: "Pedidos de comida al restaurante del edificio: los residentes ven el menú en la app, hacen su pedido y lo siguen en tiempo real, de la cocina al apartamento."
 miri_ai_example:
   - from: user
     text: "Quería un sándwich de atún, por favor."

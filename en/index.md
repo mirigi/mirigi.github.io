@@ -13,7 +13,7 @@ customersText: Behold the architectural marvels that trust Mirigi for their oper
 contactText: Join the ranks of these distinguished structures and elevate your building's potential with Mirigi. Contact us through any of our channels to schedule a demonstration and discover how Mirigi's digital counseling can boost your development! Experience the transformation and innovation that only Mirigi can offer.
 title: "Building Concierge & Condo Management Software | Mirigi"
 keywords: condo management software, building concierge software, digital concierge software for condos, resident experience platform, amenity booking software, HOA management software, luxury condominium management, condo software, building management software, package tracking, valet management, smart building technology, Mirigi
-description: "Mirigi is building concierge and condo management software for luxury condominiums: an AI concierge that acts for residents, booking the valet, placing the order, opening the door, end to end in one conversation. Built on twenty years of concierge and building-automation experience. Offices in Montevideo and Miami."
+description: "Mirigi is an artificial intelligence solution for luxury residential buildings and hotels: a branded resident app, an AI concierge and a console for staff."
 ---
 Mirigi is an **artificial intelligence** solution for luxury residential buildings and hotels. It brings the building's services, communication with residents and the staff's daily work together in one system, under each property's own identity.
 

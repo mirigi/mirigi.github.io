@@ -6,7 +6,7 @@ link: https://www.joymvd.com.uy/
 image_credits: ''
 title: Joy Montevideo
 keywords: Joy Montevideo, Uruguay, apartamentos de lujo, vida moderna, vistas únicas, edificio en Montevideo
-description: "Joy Montevideo: una nueva forma de vivir en Uruguay, con vistas únicas y diseño moderno."
+description: "Joy Montevideo, uno de los edificios que confían en Mirigi: una nueva forma de vivir en Uruguay, con vistas únicas y apartamentos de distintas tipologías."
 location: "Montevideo, Uruguay"
 pullquote: "Dejo a mis invitados autorizados en segundos y en portería ya los reciben por su nombre."
 ---

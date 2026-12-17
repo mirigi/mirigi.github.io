@@ -312,3 +312,6 @@ faq:
         a: "Sim. Além dos módulos padrão, o Mirigi orça e desenvolve módulos sob medida por propriedade, e eles são entregues dentro do mesmo app de marca que os moradores já usam todos os dias. Páginas de informações personalizadas, formulários de solicitação sob medida, fluxos específicos do edifício e integrações fazem parte da oferta."
       - q: "Como agendamos uma demonstração?"
         a: "Use o botão Agendar demonstração em qualquer parte deste site ou escreva para info@mirigi.com. Reservaremos uma visita privada de 30 minutos sob medida para sua propriedade: funcionalidades reais em funcionamento, sem slides, sem compromisso."
+# <title> suffix for feature and customer pages (Bing: titles too short; keep total <= 65 chars)
+title_suffix_feature: "Mirigi, IA para edifícios de luxo"
+title_suffix_customer: "Edifício de luxo com Mirigi"

@@ -5,7 +5,8 @@ image: "/img_mirigi/amenities2.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: amenities, reservations, booking, scheduling, convenience, resident experience
-description: Reserve building amenities easily with Mirigi.
+summary: Reserve building amenities easily with Mirigi.
+description: "Amenities reservations: residents book the barbecue, party room or tennis court on a live calendar or by asking Miri, with instant confirmation and reminders."
 miri_ai_example:
   - from: user
     text: "I'd like to book the BBQ for Saturday evening, can you check what's open?"

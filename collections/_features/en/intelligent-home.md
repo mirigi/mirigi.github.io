@@ -4,7 +4,8 @@ title: Intelligent Home
 image: "/img_mirigi/kitchen.jpg"
 layout: "feature"
 keywords: intelligent home, smart home, home automation, BeoLiving Intelligence, Khimo, Bang & Olufsen, control, convenience
-description: Control your smart home seamlessly through Mirigi.
+summary: Control your smart home seamlessly through Mirigi.
+description: "Intelligent home control: Mirigi brings in-unit automation from BeoLiving Intelligence, by Khimo and Bang & Olufsen, into the resident app, from anywhere."
 miri_ai_example:
   - from: user
     text: "Turn on the air conditioner, please."

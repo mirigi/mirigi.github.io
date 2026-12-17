@@ -4,7 +4,8 @@ title: Integrazione delle spese condominiali
 image: "/img/features/expenses.jpg"
 layout: feature
 keywords: spese condominiali, integrazione, pagamenti, addebiti, contabilità, automazione
-description: Gestione delle spese condominiali e pagamenti online integrati in Mirigi.
+summary: Gestione delle spese condominiali e pagamenti online integrati in Mirigi.
+description: "Spese condominiali nell'app di Mirigi: i residenti controllano il saldo e pagano online, e gli addebiti arrivano da soli nella contabilità dell'edificio."
 miri_ai_example:
   - from: user
     text: "Ciao Miri, qual è il mio saldo attuale e quando scade?"

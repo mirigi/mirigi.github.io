@@ -6,7 +6,8 @@ image_credits: ''
 layout: feature
 miniapp: features/reports
 keywords: reports, analytics, building intelligence, dashboards, occupancy, operations, KPI, custom reports
-description: "Custom reports per building: any question your data can answer, presented as a clean chart or downloadable table."
+summary: "Custom reports per building: any question your data can answer, presented as a clean chart or downloadable table."
+description: "Custom reports for each building: staff run them on demand from the console and see the answer as a chart or a table, ready to download as CSV."
 ---
 
 Every building runs differently, and **every report Mirigi produces is tailored to the property**. The catalog is **fully customizable per building**, so the management team can ask any question that matters to them (*notifications per month*, *reservations per month*, *packages per day*, *visitors by floor*, *late check-ins on weekends*), and get the answer in a clean, board-ready format. What used to be a guessing game at the annual meeting becomes a calm conversation backed by numbers, *tuned to how this building actually operates*.

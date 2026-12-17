@@ -4,7 +4,8 @@ title: "Soggiorni temporanei"
 image: "/img/features/visitors.jpg"
 layout: feature
 keywords: soggiorni temporanei, affitti brevi, airbnb, booking.com, accesso ospiti, appartamento in affitto, whatsapp, concierge IA, accesso inquilini
-description: "Affitta il suo appartamento? Registri un soggiorno temporaneo e dia ai suoi ospiti accesso ai servizi dell'edificio, dall'app o tramite Miri su WhatsApp, esattamente per la durata del soggiorno."
+summary: "Affitta il suo appartamento? Registri un soggiorno temporaneo e dia ai suoi ospiti accesso ai servizi dell'edificio, dall'app o tramite Miri su WhatsApp, esattamente per la durata del soggiorno."
+description: "Soggiorni temporanei con Mirigi: chi affitta su Airbnb o Booking.com dà agli ospiti accesso ai servizi dell'edificio, in app o su WhatsApp, per il soggiorno."
 miri_ai_example:
   - from: user
     text: "Ciao, siamo gli ospiti dell'appartamento 12B per questa settimana. Possiamo prenotare la piscina per oggi pomeriggio?"

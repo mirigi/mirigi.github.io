@@ -4,7 +4,8 @@ title: Expenses Integration
 image: "/img/features/expenses.jpg"
 layout: feature
 keywords: expenses, integration, payments, billing, accounting, automation
-description: Integrate expense management and online payments with Mirigi.
+summary: Integrate expense management and online payments with Mirigi.
+description: "Expenses integration: residents check their unit's balance, review every movement and pay online in the app, with charges synced to the building's accounting."
 miri_ai_example:
   - from: user
     text: "Hi Miri, what's my current balance and when is it due?"

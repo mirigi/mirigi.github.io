@@ -5,7 +5,8 @@ image: "/img/features/polls.webp"
 image_credits: ''
 layout: feature
 keywords: sondaggi, votazioni, questionari, opinione dei residenti, decisioni condominiali, partecipazione
-description: "Sondaggi semplici e opinioni dei residenti raccolte in pochi secondi con Mirigi."
+summary: "Sondaggi semplici e opinioni dei residenti raccolte in pochi secondi con Mirigi."
+description: "Sondaggi digitali per condomini con Mirigi: ogni appartamento vota in pochi secondi dall'app o con Miri, con un voto definitivo e risultati in tempo reale."
 miri_ai_example:
   - from: miri
     text: "C'è un sondaggio aperto per il suo edificio: \"Rifacimento del pavimento della hall. Opzione A: parquet di rovere, Opzione B: gres porcellanato, Opzione C: lasciare quello attuale.\" Si vota fino a venerdì. Vuole esprimere il voto del suo appartamento?"

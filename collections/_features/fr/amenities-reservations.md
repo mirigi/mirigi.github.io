@@ -5,7 +5,8 @@ image: "/img_mirigi/amenities2.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: espaces communs, réservations, planification, commodité, expérience résident
-description: Réservez facilement les espaces communs de l'immeuble avec Mirigi.
+summary: Réservez facilement les espaces communs de l'immeuble avec Mirigi.
+description: "Réservation des espaces communs avec Mirigi : disponibilité en direct, réservation en quelques secondes et rappel avant le créneau."
 miri_ai_example:
   - from: user
     text: "J'aimerais réserver le barbecue pour samedi soir, pouvez-vous vérifier les disponibilités ?"

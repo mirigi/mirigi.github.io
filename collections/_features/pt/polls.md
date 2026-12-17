@@ -5,7 +5,8 @@ image: "/img/features/polls.webp"
 image_credits: ''
 layout: feature
 keywords: enquetes, votação, pesquisas, opinião dos moradores, tomada de decisão, engajamento da comunidade
-description: Realize enquetes e colete a opinião dos moradores com facilidade usando o Mirigi.
+summary: Realize enquetes e colete a opinião dos moradores com facilidade usando o Mirigi.
+description: "Enquetes digitais do Mirigi: os moradores votam pelo app ou com a Miri, um voto por unidade, e a administração acompanha os resultados ao vivo."
 miri_ai_example:
   - from: miri
     text: "Há uma enquete aberta para o seu edifício: \"Substituir o piso do lobby: Opção A, parquet de carvalho; Opção B, porcelanato; Opção C, manter o atual.\" A votação encerra na sexta-feira. Gostaria de registrar o voto da sua unidade?"

@@ -8,7 +8,7 @@ maplink: https://www.google.com/maps/search/?api=1&query=Torre+One+Av+Roosevelt+
 link:
 title: Torre One Punta del Este
 keywords: Torre One, Punta del Este, Uruguay, luxury tower, condominium, beachside living
-description: "Torre One, an iconic luxury tower in Punta del Este, Uruguay: where Atlantic views meet world-class condominium living."
+description: "Torre One, an iconic residential tower in Punta del Este, Uruguay, with panoramic ocean and city views. One of the buildings that trust Mirigi."
 location: "Punta del Este, Uruguay"
 pullquote: "The board sees real numbers now, not guesses at the annual meeting."
 ---

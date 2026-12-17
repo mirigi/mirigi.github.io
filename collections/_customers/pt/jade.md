@@ -8,7 +8,7 @@ maplink: https://maps.app.goo.gl/EVUXegpLRBz7W2Fb6
 link: https://maps.app.goo.gl/EVUXegpLRBz7W2Fb6
 title: Jade Beach
 keywords: Jade Beach, Sunny Isles Beach, Miami, condomínio de luxo, vida à beira-mar
-description: "Jade Beach, Sunny Isles Beach: viva o luxo à beira-mar com vistas deslumbrantes e comodidades de classe mundial."
+description: "Jade Beach, condomínio de luxo à beira-mar em Sunny Isles Beach, Miami, com vistas para o oceano, é um dos edifícios que confiam no Mirigi."
 location: "Sunny Isles Beach, Miami"
 pullquote: "As encomendas chegam com uma notificação instantânea, sem precisar ligar para a recepção."
 ---

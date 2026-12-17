@@ -4,7 +4,8 @@ title: "Limpieza y Programación del Servicio"
 image: "/img_mirigi/housekeeping.png"
 layout: feature
 keywords: "Limpieza y Programación del Servicio, Mirigi, Miri"
-description: "Limpieza que se adapta a la rutina de los residentes, con un equipo coordinado y menos trabajo para la portería."
+summary: "Limpieza que se adapta a la rutina de los residentes, con un equipo coordinado y menos trabajo para la portería."
+description: "Servicio de limpieza tipo hotel o programado, adaptado a la rutina de los residentes, con un equipo coordinado y menos trabajo para la portería."
 miri_ai_example:
   - from: user
     text: "Reservame limpieza todos los viernes."

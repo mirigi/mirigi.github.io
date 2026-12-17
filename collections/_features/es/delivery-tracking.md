@@ -4,7 +4,8 @@ title: Seguimiento de Entregas
 image: "/img_mirigi/delivery2.jpg"
 layout: feature
 keywords: seguimiento de entregas, gestión de paquetes, notificaciones, actualizaciones en tiempo real, seguridad, comodidad, paquetes, portería
-description: Seguí tus entregas en tiempo real y recibí avisos con Mirigi.
+summary: Seguí tus entregas en tiempo real y recibí avisos con Mirigi.
+description: "Seguimiento de entregas: los residentes reciben un aviso en tiempo real cuando llega un paquete a portería, y cada entrega queda registrada con firma y foto."
 miri_ai_example:
   - from: user
     text: "Hola Miri, ¿ya llegó mi paquete de Amazon?"

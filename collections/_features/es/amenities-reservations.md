@@ -5,7 +5,8 @@ image: "/img_mirigi/amenities2.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: amenidades, reservas, agendamiento, conveniencia, experiencia del residente, amenities, salón de fiestas, barbacoa
-description: Reservá las amenities del edificio de forma simple con Mirigi.
+summary: Reservá las amenities del edificio de forma simple con Mirigi.
+description: "Reservas de amenities: con Mirigi, los residentes ven qué está libre en un calendario en vivo, reservan en segundos y reciben un recordatorio antes del turno."
 miri_ai_example:
   - from: user
     text: "Quiero reservar la barbacoa para el sábado de noche, ¿me fijás qué horarios hay libres?"

@@ -5,7 +5,8 @@ image: "/img_mirigi/touchpanelJadesignature.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: building automation, smart building, integration, sensors, controls, gateway
-description: Connect the building's sensors and controls into Mirigi, so residents and staff act from one app.
+summary: Connect the building's sensors and controls into Mirigi, so residents and staff act from one app.
+description: "Building automation in Mirigi: residents and staff check the pool temperature, switch the lobby lights or open the front gate from the same app."
 miri_ai_example:
   - from: user
     text: "What's the pool temperature right now?"

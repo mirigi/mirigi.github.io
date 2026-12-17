@@ -11,9 +11,9 @@ phoneLabel: Teléfono
 customersTitle: Algunos edificios de lujo que confían en Mirigi
 customersText: Estos son algunos de los edificios que eligieron Mirigi para su operación diaria. Cada uno lo usa para coordinar el trabajo de su equipo y atender mejor a sus residentes.
 contactText: ¿Querés sumar Mirigi a tu edificio? Escribinos por cualquiera de nuestros canales para agendar una demo y te mostramos cómo funciona la conserjería digital de Mirigi en un edificio como el tuyo.
-title: "Software de administración de edificios y conserjería digital | Mirigi"
+title: "Software de administración de edificios con IA | Mirigi"
 keywords: software para administración de edificios, software para administración de consorcios, software para condominios, software de conserjería, conserjería digital, experiencia del residente, gestión de edificios, reserva de amenidades, administración de consorcios, edificio inteligente, reserva de amenities, app para edificios, software para edificios en Uruguay, portería digital, Mirigi
-description: "Mirigi es un software de administración de edificios y conserjería digital para edificios y condominios de lujo. Su IA actúa por el residente: llama al valet, hace el pedido y abre la puerta, todo en una sola conversación. Detrás hay veinte años de experiencia en conserjería y automatización de edificios. Oficinas en Montevideo y Miami."
+description: "Mirigi es una solución de inteligencia artificial para edificios residenciales y hoteles de lujo, con conserjería digital y agentes de IA para el personal."
 ---
 Mirigi es una solución de **inteligencia artificial** para edificios residenciales y hoteles de lujo. Reúne en un solo sistema los servicios del edificio, la comunicación con los residentes y el trabajo diario del personal, con la identidad de cada propiedad.
 

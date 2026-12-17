@@ -4,7 +4,8 @@ title: Console du Personnel et Réception
 image: "/img_mirigi/staff-frontdesk.webp"
 layout: feature
 keywords: console du personnel, réception, opérations de l'immeuble, file du voiturier, livraisons, accès par rôle, logiciel de gardiennage, gestion immobilière, application pour personnel
-description: "Une console du personnel pour un ou plusieurs immeubles, avec Miri comme agent IA pour gérer les opérations, prioriser les ordres de travail et coordonner les équipes."
+summary: "Une console du personnel pour un ou plusieurs immeubles, avec Miri comme agent IA pour gérer les opérations, prioriser les ordres de travail et coordonner les équipes."
+description: "Console du personnel Mirigi pour un ou plusieurs immeubles, avec Miri comme agent IA pour prioriser les ordres de travail et coordonner l'équipe."
 ---
 
 Derrière chaque immeuble équipé de Mirigi, l'équipe fait tourner la journée depuis une seule **console d'opérations en temps réel**. Chaque membre de l'équipe, *réception, conciergerie, direction, sécurité, voiturier, maintenance, restauration*, se connecte à un espace de travail défini par son rôle et voit exactement la tâche qui lui revient. Neuf rôles distincts du personnel, chacun avec ses permissions, ses écrans et sa propre piste d'audit. Personne ne perd un clic sur un écran qui ne lui appartient pas.

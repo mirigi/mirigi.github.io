@@ -8,7 +8,7 @@ maplink: https://goo.gl/maps/f2HEHtJ96PaT8cd6A
 link:
 title: Signature at the Sea, Punta del Este
 keywords: Signature at the Sea, Punta del Este, Uruguay, luxury residences, Marcio Kogan, beachfront
-description: "Signature at the Sea: 18 exclusive residences and penthouses designed by Marcio Kogan on Playa Brava, Punta del Este."
+description: "Signature at the Sea: 18 residences, 4 houses and 3 penthouses by Marcio Kogan on Playa Brava, Punta del Este. One of the buildings that trust Mirigi."
 location: "Playa Brava, Punta del Este"
 pullquote: "I open the gate and dim the lights from the same conversation."
 ---

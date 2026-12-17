@@ -4,7 +4,8 @@ title: "Inventário e Suprimentos"
 image: "/img_mirigi/inventory.png"
 layout: feature
 keywords: "Inventário e Suprimentos, Mirigi, Miri"
-description: "Suprimentos organizados e conectados aos serviços diários, com mais controle para a equipe e a administração."
+summary: "Suprimentos organizados e conectados aos serviços diários, com mais controle para a equipe e a administração."
+description: "Inventário e suprimentos no Mirigi: a equipe tem uma visão compartilhada do estoque, e a administração acompanha o uso dos suprimentos."
 ---
 
 Um edifício bem atendido também precisa dos suprimentos e equipamentos para prestar seus serviços. O Mirigi oferece à equipe **uma visão compartilhada do inventário**, para saber o que está disponível.

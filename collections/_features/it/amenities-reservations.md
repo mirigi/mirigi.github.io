@@ -5,7 +5,8 @@ image: "/img_mirigi/amenities2.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: spazi comuni, prenotazioni, calendario, organizzazione, comodità, esperienza del residente
-description: Prenotare gli spazi comuni dell'edificio è semplice con Mirigi.
+summary: Prenotare gli spazi comuni dell'edificio è semplice con Mirigi.
+description: "Prenotazione degli spazi comuni con Mirigi: i residenti vedono la disponibilità in tempo reale e prenotano in pochi secondi, con le regole di ogni edificio."
 miri_ai_example:
   - from: user
     text: "Vorrei prenotare il barbecue per sabato sera, puoi vedere cosa c'è libero?"

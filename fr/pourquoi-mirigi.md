@@ -1,12 +1,12 @@
 ---
-title: "Pourquoi Mirigi : comment il se compare aux autres applications d'immeuble"
+title: "Pourquoi Mirigi : comparaison avec les applications d'immeuble"
 nav_title: "Pourquoi Mirigi"
 ref: why-mirigi
 layout: defaultcontent
 lang: fr
 permalink: /fr/pourquoi-mirigi/
 keywords: comparatif logiciel de conciergerie, alternatives application d'immeuble, concierge IA pour copropriétés, application résidents immeuble de luxe, logiciel de réception, application de gestion d'immeuble
-description: "Comment Mirigi se compare aux applications d'immeuble classiques et aux chatbots IA génériques : un concierge IA qui mène les demandes à bien, une console pour tout le personnel et une application aux couleurs de chaque immeuble."
+description: "Pourquoi Mirigi : face aux applications d'immeuble et aux chatbots IA, un concierge IA qui agit, une console du personnel et une app à votre marque."
 ---
 
 # Pourquoi Mirigi

@@ -12,7 +12,7 @@ customersText: Contemplez les merveilles architecturales qui font confiance à M
 contactText: Rejoignez les rangs de ces structures distinguées et levez le potentiel de votre immeuble avec Mirigi. Contactez-nous via l'un de nos canaux pour planifier une démonstration et découvrir comment les services de conciergerie numérique de Mirigi peuvent dynamiser votre développement. Vivez la transformation et l'innovation que seul Mirigi peut offrir !
 title: "Logiciel de Gestion de Copropriété et Conciergerie | Mirigi"
 keywords: logiciel de gestion de copropriété, logiciel de syndic, logiciel de conciergerie, conciergerie digitale, gestion immobilière, expérience résident, réservation d'installations, gestion d'immeuble, immeuble de luxe, immeuble intelligent, Mirigi
-description: "Mirigi est un logiciel de gestion de copropriété et de conciergerie digitale pour les immeubles de luxe, une IA qui agit pour le résident : appelle le voiturier, passe la commande, ouvre la porte, de bout en bout en une seule conversation. Construit sur vingt ans d'expérience en conciergerie et en domotique. Bureaux à Montevideo et Miami."
+description: "Mirigi, solution d'intelligence artificielle pour les résidences et hôtels de luxe : services aux résidents et travail du personnel dans un seul système."
 ---
 Mirigi est une solution d'**intelligence artificielle** pour les résidences et les hôtels de luxe. Elle réunit dans un seul système les services de l'immeuble, la communication avec les résidents et le travail quotidien du personnel, aux couleurs de chaque propriété.
 

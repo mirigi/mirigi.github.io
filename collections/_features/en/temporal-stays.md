@@ -4,7 +4,8 @@ title: "Temporary Stays"
 image: "/img/features/visitors.jpg"
 layout: feature
 keywords: temporary stays, short-term rental, airbnb, booking.com, guest access, rental unit, whatsapp, ai concierge, tenant access
-description: "Renting out your unit? Register a temporary stay and give your guests access to building services, from the app or from Miri on WhatsApp, for exactly as long as they're staying."
+summary: "Renting out your unit? Register a temporary stay and give your guests access to building services, from the app or from Miri on WhatsApp, for exactly as long as they're staying."
+description: "Temporary stays for short-term rentals: owners register Airbnb or Booking.com guests, who use building services from the app or WhatsApp during their stay."
 miri_ai_example:
   - from: user
     text: "Hi, we're the guests staying at unit 12B this week. Can we book the pool for this afternoon?"

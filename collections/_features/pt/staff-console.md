@@ -4,7 +4,8 @@ title: Console da Equipe &amp; Operações de Recepção
 image: "/img_mirigi/staff-frontdesk.webp"
 layout: feature
 keywords: console da equipe, recepção, operações do edifício, fila do valet, entregas, acesso por papéis, software de portaria, gestão imobiliária, aplicativo para a equipe do edifício
-description: "Um console da equipe para um ou vários edifícios, com a Miri como agente de operações com IA para gerenciar o dia, priorizar ordens de serviço e coordenar equipes."
+summary: "Um console da equipe para um ou vários edifícios, com a Miri como agente de operações com IA para gerenciar o dia, priorizar ordens de serviço e coordenar equipes."
+description: "Console da equipe do Mirigi para um ou vários edifícios: cada função vê o seu trabalho, e a Miri ajuda a priorizar e atribuir ordens de serviço."
 ---
 
 Por trás de cada edifício equipado com o Mirigi, a equipe conduz o dia a partir de um único **console operacional em tempo real**. Cada membro do time (*recepção, concierge, administração, segurança, valet, manutenção, restaurante*) entra em um espaço de trabalho moldado ao seu papel e vê exatamente o trabalho que lhe pertence. Nove papéis distintos de equipe, cada um com suas próprias permissões, suas próprias telas e sua própria trilha de auditoria. Ninguém desperdiça um clique em uma tela que não é sua.

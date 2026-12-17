@@ -5,7 +5,8 @@ image: "/img_mirigi/table.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: sans papier, communication, écologique, IA, efficacité, engagement des résidents
-description: Communiquez de manière efficace et écologique grâce à la fonctionnalité sans papier de Mirigi.
+summary: Communiquez de manière efficace et écologique grâce à la fonctionnalité sans papier de Mirigi.
+description: "Communication sans papier avec Mirigi : annonces ciblées par étage ou par logement, traduites dans la langue de chaque résident."
 miri_ai_example:
   - from: user
     text: "Y a-t-il des annonces de l'immeuble aujourd'hui ?"

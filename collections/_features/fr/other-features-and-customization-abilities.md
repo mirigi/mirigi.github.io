@@ -4,7 +4,8 @@ title: Solutions Sur Mesure
 image: "/img/features/bespoke.jpg"
 layout: feature
 keywords: solutions sur mesure, personnalisation, modules, développement d'applications, flexibilité, innovation
-description: Découvrez les modules sur mesure et le développement d'applications personnalisées de Mirigi.
+summary: Découvrez les modules sur mesure et le développement d'applications personnalisées de Mirigi.
+description: "Solutions sur mesure Mirigi : modules complémentaires, modules développés à la demande, application à la marque de l'immeuble et contenus multilingues."
 ---
 
 Mirigi est **conçu pour être adapté**. Au-delà de ses modules phares, la plateforme rassemble un **vaste catalogue de capacités complémentaires** qui peuvent être activées, combinées et habillées pour refléter la **personnalité de chaque immeuble**. Lorsque l'ensemble des fonctionnalités standard ne suffit pas, **des modules sur mesure sont chiffrés et développés à la demande**, puis livrés au sein de la même expérience personnalisée que les résidents utilisent déjà au quotidien. Le résultat est un service de conciergerie qui semble *taillé sur mesure, et non générique*.

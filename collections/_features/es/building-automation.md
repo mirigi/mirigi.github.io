@@ -5,7 +5,8 @@ image: "/img_mirigi/touchpanelJadesignature.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: automatización del edificio, edificio inteligente, integración, sensores, controles, puerta de enlace
-description: Conectá los sensores y controles del edificio a Mirigi, para que residentes y personal los manejen desde una sola app.
+summary: Conectá los sensores y controles del edificio a Mirigi, para que residentes y personal los manejen desde una sola app.
+description: "Automatización del edificio: conectá sensores y controles a Mirigi para que residentes y personal los consulten y manejen desde una sola app."
 miri_ai_example:
   - from: user
     text: "¿Qué temperatura tiene la piscina ahora?"

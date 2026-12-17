@@ -4,7 +4,8 @@ title: Intégration des Charges
 image: "/img/features/expenses.jpg"
 layout: feature
 keywords: charges, intégration, paiements, facturation, comptabilité, automatisation
-description: Intégrez la gestion des charges et les paiements en ligne avec Mirigi.
+summary: Intégrez la gestion des charges et les paiements en ligne avec Mirigi.
+description: "Intégration des charges avec Mirigi : les résidents consultent leur solde et paient en ligne, et les frais se synchronisent avec la comptabilité."
 miri_ai_example:
   - from: user
     text: "Bonjour Miri, quel est mon solde actuel et quand est-il dû ?"

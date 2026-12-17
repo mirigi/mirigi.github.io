@@ -4,7 +4,8 @@ title: "Miri sur WhatsApp"
 image: "/img_mirigi/ai-concierge_fr.jpg"
 layout: feature
 keywords: whatsapp, miri, conciergerie ai, sans application, messagerie, expérience résident
-description: "Discutez avec Miri directement sur WhatsApp, sans installer d'application. Demandez, commandez et sollicitez les services de l'immeuble depuis une conversation déjà ouverte."
+summary: "Discutez avec Miri directement sur WhatsApp, sans installer d'application. Demandez, commandez et sollicitez les services de l'immeuble depuis une conversation déjà ouverte."
+description: "Miri sur WhatsApp : commandez au restaurant, appelez le voiturier ou réservez un équipement de l'immeuble, sans installer d'application."
 miri_ai_example:
   - from: user
     text: "Bonjour Miri, peux-tu réserver la salle de sport pour moi demain à 8h ?"

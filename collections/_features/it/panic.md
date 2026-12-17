@@ -5,7 +5,8 @@ image: "/img/features/panic_button.webp"
 image_credits: ''
 layout: feature
 keywords: pulsante antipanico, allarme di emergenza, emergenza medica, allarme sicurezza, allarme incendio, sicurezza dei residenti, domotica
-description: "Con il pulsante antipanico i residenti lanciano un allarme in un istante e il personale interviene subito."
+summary: "Con il pulsante antipanico i residenti lanciano un allarme in un istante e il personale interviene subito."
+description: "Pulsante antipanico di Mirigi: con un tocco il residente segnala un'emergenza medica, di sicurezza o un incendio e il personale riceve subito l'allarme."
 ---
 
 Il **pulsante antipanico** di Mirigi offre a ogni residente un **modo discreto e affidabile per chiedere aiuto** nel momento in cui qualcosa va storto. Con un **solo tocco** si segnala un'emergenza medica, di sicurezza o un incendio dalla stessa app che i residenti usano già per messaggi, prenotazioni e consegne: *nessun dispositivo in più, niente da imparare*. Dietro quel tocco si attiva subito un **piano di intervento che coinvolge tutto l'edificio**, e chi è in casa sa che i soccorsi sono già in arrivo prima ancora di aver finito di spiegare cosa è successo. È quella **tranquillità** che distingue una residenza di alto livello.

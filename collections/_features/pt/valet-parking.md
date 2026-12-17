@@ -5,7 +5,8 @@ image: "/img_mirigi/valet.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature
 keywords: valet parking, solicitação de carro, rastreamento em tempo real, notificações, conveniência, eficiência, câmera com ia, reconhecimento de placa
-description: "Solicite e acompanhe o seu carro com o valet parking do Mirigi: os veículos que chegam agora são detectados automaticamente por uma câmera com IA, sem digitação manual."
+summary: "Solicite e acompanhe o seu carro com o valet parking do Mirigi: os veículos que chegam agora são detectados automaticamente por uma câmera com IA, sem digitação manual."
+description: "Valet parking do Mirigi: os moradores chamam o carro pelo celular e acompanham o pedido em tempo real, e uma câmera com IA lê a placa na chegada."
 miri_ai_example:
   - from: user
     text: "Estou prestes a sair, você pode trazer minha Jaguar?"

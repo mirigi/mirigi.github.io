@@ -5,7 +5,8 @@ image: "/img/features/polls.webp"
 image_credits: ''
 layout: feature
 keywords: polls, voting, surveys, resident feedback, decision-making, community engagement
-description: Conduct polls and gather resident feedback easily with Mirigi.
+summary: Conduct polls and gather resident feedback easily with Mirigi.
+description: "Digital polls for condominiums: residents vote by unit from the app or by asking Miri, staff choose the audience, and results show as clear charts."
 miri_ai_example:
   - from: miri
     text: "There's an open poll for your building: \"Replace the lobby flooring. Option A: oak parquet, Option B: porcelain tile, Option C: keep current.\" Voting closes Friday. Would you like to cast your unit's vote?"

@@ -335,3 +335,6 @@ faq:
       - q: "¿Cómo agendamos una demo?"
         a: "Usá el botón Agendar demo en cualquier parte del sitio o escribinos a info@mirigi.com. Coordinamos una demo privada de 30 minutos pensada para tu propiedad: funciones reales en uso, sin diapositivas y sin compromiso."
 
+# <title> suffix for feature and customer pages (Bing: titles too short; keep total <= 65 chars)
+title_suffix_feature: "Mirigi, IA para edificios de lujo"
+title_suffix_customer: "Edificio de lujo con Mirigi"

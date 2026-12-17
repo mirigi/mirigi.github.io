@@ -6,7 +6,7 @@ layout: defaultcontent
 lang: en
 permalink: /en/why-mirigi/
 keywords: condo concierge software comparison, building app alternatives, AI concierge for condominiums, resident app for luxury buildings, front desk software, property management app
-description: "How Mirigi compares to typical building apps and generic AI chatbots: an AI concierge that completes resident requests, one console for the whole staff, and a branded app for each property."
+description: "Why Mirigi: how it compares to typical building apps and AI chatbots, with an AI concierge that completes resident requests and one console for all staff."
 ---
 
 # Why Mirigi

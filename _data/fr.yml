@@ -314,3 +314,6 @@ faq:
       - q: "Comment réserver une démo ?"
         a: "Utilisez le bouton Réserver une démo n'importe où sur le site, ou écrivez à info@mirigi.com. Nous organiserons une démonstration privée de 30 minutes adaptée à votre propriété : fonctionnalités réelles en marche, sans diapositives, sans engagement."
 
+# <title> suffix for feature and customer pages (Bing: titles too short; keep total <= 65 chars)
+title_suffix_feature: "Mirigi, IA pour immeubles de luxe"
+title_suffix_customer: "Immeuble de luxe avec Mirigi"

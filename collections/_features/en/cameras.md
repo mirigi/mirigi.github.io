@@ -5,7 +5,8 @@ image: "/img/features/camera-1.jpg"
 image_credits: ''
 layout: feature
 keywords: cameras, security cameras, surveillance, live streaming, remote monitoring, safety
-description: Monitor building areas in real-time with Mirigi's camera feature.
+summary: Monitor building areas in real-time with Mirigi's camera feature.
+description: "Building cameras in the Mirigi app: residents check the pool deck, lobby or beachfront from their phone, using the IP cameras already installed."
 ---
 A quick glance at the **pool deck** before heading down. A look at the **lobby** when the doorbell rings. A peek at the **beachfront** before stepping out. Mirigi's Cameras feature brings **shared spaces into the same app** residents already use for messages, deliveries and amenity bookings. *No separate surveillance tool, no extra login, no learning curve.* Each camera lives as its **own page** inside the building's concierge, **one tap away** from everything else that matters.
 

@@ -5,7 +5,7 @@ eyebrow: "Twenty years in luxury concierge"
 header: "The concierge that acts."
 subheader: "Booking the valet, placing the order, opening the door: end to end, in any language, at any hour, for the world's most considered residences."
 aboutEyebrow: Meet Mirigi
-aboutTitle: AI Concierge
+aboutTitle: Artificial intelligence for buildings
 emailLabel: Email
 phoneLabel: Phone
 customersTitle: Our luxury customers include
@@ -15,12 +15,12 @@ title: "Building Concierge & Condo Management Software | Mirigi"
 keywords: condo management software, building concierge software, digital concierge software for condos, resident experience platform, amenity booking software, HOA management software, luxury condominium management, condo software, building management software, package tracking, valet management, smart building technology, Mirigi
 description: "Mirigi is building concierge and condo management software for luxury condominiums: an AI concierge that acts for residents, booking the valet, placing the order, opening the door, end to end in one conversation. Built on twenty years of concierge and building-automation experience. Offices in Montevideo and Miami."
 ---
-Mirigi is the **first concierge platform whose AI agent, Miri, doesn't just answer residents but acts for them**. She orchestrates **valet, deliveries, reservations, access and the home itself** across every service the building offers, in every resident's language, end to end in a single conversation. Other systems answer questions. Miri *places the order, requests the car, books the amenity*. No forms, no new app to learn: just ask, and Miri will get it done.
+Mirigi is an **artificial intelligence** solution for luxury residential buildings and hotels. It brings the building's services, communication with residents and the staff's daily work together in one system, under each property's own identity.
 
-For **residents**, Mirigi turns every building service into something they reach with a tap or a sentence (*reservations, valet, deliveries, messages, payments*) through a **branded app** that matches the property's identity on phone, tablet, or in-unit touch panel. The same app drives the **smart home**, opens the gate, plays the music, and pages the concierge.
+Residents book amenities, request their car from the valet, authorize visitors, track their packages, order from the restaurant, submit service requests and check their condo fees. They can do it with a couple of taps or by asking in a chat, in their own words.
 
-For **staff and management**, Mirigi is an **artificial intelligence agent** built into an **operations console**. The console brings arrivals, deliveries, requests and reservations together as they happen, with **dedicated views for every staff role**: *front desk, concierge, management, security, valet, maintenance, restaurant*. Each person sees exactly the work that belongs to them, in the moment it lands. When something needs doing, staff just ask Miri, from sorting incoming requests to managing and planning the team's work. Twenty years of front-desk refinement, in one screen, and *residents feel the difference* without ever opening a dashboard.
+It runs on an **app branded for the building**, on phones, tablets or the in-unit touch panel, and on WhatsApp too, with nothing to install. The same app controls the automation of the residence and the building: lights, climate, the gate or the pool temperature.
 
-Mirigi's **building automation gateway** brings the property's existing sensors and controls into the same experience: residents check the pool temperature, open the front gate, or trigger a scene the same way they ask for their car.
+For staff, Mirigi is an operations console with a view for each role, from the front desk to maintenance, and with **AI agents** that work alongside the team: they sort and prioritize work orders and assign them to the right person. Management gets reports, polls and resident communication on the same platform.
 
-Discover the prestigious luxury buildings that have embraced Mirigi <a href='#customers' class='js-scroll-trigger'>by clicking here</a>. Common questions are <a href='#faq' class='js-scroll-trigger'>answered below</a>.
+Want to see how it would work in your building? <a href='#contacts' data-demo-open>Schedule a demo</a>, or first take a look at <a href='#customers' class='js-scroll-trigger'>the buildings already using it</a> and <a href='#faq' class='js-scroll-trigger'>the frequently asked questions</a>.

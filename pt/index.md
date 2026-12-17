@@ -5,7 +5,7 @@ eyebrow: "Vinte anos em concierge de luxo"
 header: "O concierge que age."
 subheader: "Aciona o valet, faz o pedido, abre a porta: de ponta a ponta, em qualquer idioma, a qualquer hora, para as residências mais cuidadas do mundo."
 aboutEyebrow: Conheça o Mirigi
-aboutTitle: Concierge com IA
+aboutTitle: Inteligência artificial para edifícios
 emailLabel: E-mail
 phoneLabel: Telefone
 customersTitle: Nossos clientes de luxo incluem
@@ -15,12 +15,12 @@ title: "Software de Administração de Edifícios e Concierge Digital | Mirigi"
 keywords: software de administração de edifícios, software de administração de condomínios, software para condomínios, software de concierge, concierge digital, experiência do morador, gestão de edifícios, reserva de áreas comuns, administração de condomínios, edifício inteligente, Mirigi
 description: "O Mirigi é um software de administração de edifícios e concierge digital para condomínios de luxo, uma IA que age pelo morador: aciona o valet, faz o pedido, abre a porta, de ponta a ponta em uma única conversa. Construído sobre vinte anos de experiência em concierge e automação predial. Escritórios em Montevidéu e Miami."
 ---
-O Mirigi é a **primeira plataforma de concierge cuja agente de IA, a Miri, não apenas responde, mas age pelo morador**. Ela coordena **valet, entregas, reservas, acessos e a própria casa** em cada serviço do edifício, no idioma de cada morador, de ponta a ponta em uma única conversa. Os demais sistemas respondem perguntas. A Miri *faz o pedido, aciona o valet, reserva a área comum*. Sem formulários nem apps novos para aprender: basta pedir, e a Miri resolve.
+O Mirigi é uma solução de **inteligência artificial** para edifícios residenciais e hotéis de luxo. Reúne em um único sistema os serviços do edifício, a comunicação com os moradores e o trabalho diário da equipe, com a identidade de cada propriedade.
 
-Para os **moradores**, o Mirigi transforma cada serviço do edifício em algo que se resolve com um toque ou uma frase (*reservas, valet, entregas, mensagens, pagamentos*) por meio de um **app com a marca do edifício** que tem a mesma aparência no celular, no tablet ou no painel touch da unidade. O mesmo app comanda a **casa inteligente**, abre o portão, toca a música e chama o concierge.
+Os moradores reservam áreas comuns, chamam o carro com o valet, autorizam visitas, acompanham suas encomendas, fazem pedidos ao restaurante, abrem solicitações de serviço e consultam a taxa de condomínio. Podem fazer isso com dois toques ou pedindo pelo chat, com suas próprias palavras.
 
-Para a **equipe e a administração**, o Mirigi é um **agente de inteligência artificial** integrado a um **console operacional**. O console reúne chegadas, entregas, solicitações e reservas em tempo real, com **visões dedicadas para cada função da equipe**: *recepção, concierge, administração, segurança, valet, manutenção, restaurante*. Cada pessoa vê exatamente o trabalho que lhe cabe, no instante em que ele acontece. Quando algo precisa ser feito, basta pedir ao Miri, desde classificar pedidos até gerenciar e planejar o trabalho da equipe. Vinte anos de refinamento de recepção, em uma única tela, e *os moradores sentem a diferença* sem nunca abrir um painel.
+O acesso é por um **app com a marca do edifício**, no celular, no tablet ou no painel touch do apartamento, e também pelo WhatsApp, sem instalar nada. Pelo mesmo app se controla a automação do apartamento e do edifício: luzes, climatização, o portão ou a temperatura da piscina.
 
-O **gateway de automação predial** integra os sensores e controles já existentes na propriedade à mesma experiência: os moradores consultam a temperatura da piscina, abrem o portão principal ou acionam uma cena com a mesma naturalidade com que pedem o seu carro.
+Para a equipe, o Mirigi é um console de operações com uma visão para cada função, da portaria à manutenção, e com **agentes de IA** que trabalham lado a lado com as pessoas: organizam e priorizam as ordens de serviço e as atribuem a quem deve resolvê-las. A administração tem na mesma plataforma relatórios, enquetes e a comunicação com os condôminos.
 
-Descubra os prestigiados edifícios de luxo que adotaram o Mirigi <a href='#customers' class='js-scroll-trigger'>clicando aqui</a>. As perguntas frequentes estão <a href='#faq' class='js-scroll-trigger'>respondidas mais abaixo</a>.
+Quer ver como funcionaria no seu edifício? <a href='#contacts' data-demo-open>Agende uma demonstração</a>, ou veja antes <a href='#customers' class='js-scroll-trigger'>os edifícios que já usam o Mirigi</a> e <a href='#faq' class='js-scroll-trigger'>as perguntas frequentes</a>.

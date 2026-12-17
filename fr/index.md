@@ -4,7 +4,7 @@ lang: fr
 eyebrow: "Vingt ans en conciergerie de luxe"
 header: "Le concierge qui agit."
 subheader: "Appelle le voiturier, passe la commande, ouvre la porte : de bout en bout, dans sa langue, à toute heure, pour les résidences les plus soignées au monde."
-aboutTitle: Conciergerie IA
+aboutTitle: Intelligence artificielle pour les immeubles
 emailLabel: Email
 phoneLabel: Téléphone
 customersTitle: Nos clients de luxe incluent
@@ -14,12 +14,12 @@ title: "Logiciel de Gestion de Copropriété et Conciergerie | Mirigi"
 keywords: logiciel de gestion de copropriété, logiciel de syndic, logiciel de conciergerie, conciergerie digitale, gestion immobilière, expérience résident, réservation d'installations, gestion d'immeuble, immeuble de luxe, immeuble intelligent, Mirigi
 description: "Mirigi est un logiciel de gestion de copropriété et de conciergerie digitale pour les immeubles de luxe, une IA qui agit pour le résident : appelle le voiturier, passe la commande, ouvre la porte, de bout en bout en une seule conversation. Construit sur vingt ans d'expérience en conciergerie et en domotique. Bureaux à Montevideo et Miami."
 ---
-Mirigi est la **première plateforme de conciergerie dont l'agent IA, Miri, ne se contente pas de répondre mais agit pour le résident**. Elle orchestre **voiturier, livraisons, réservations, accès et la maison elle-même** sur chacun des services de l'immeuble, dans la langue de chaque résident, de bout en bout en une seule conversation. Les autres systèmes répondent à des questions. Miri *passe la commande, appelle le voiturier, réserve l'installation*. Pas de formulaires ni de nouvelle application à apprendre : il suffit de demander, et Miri s'en occupe.
+Mirigi est une solution d'**intelligence artificielle** pour les résidences et les hôtels de luxe. Elle réunit dans un seul système les services de l'immeuble, la communication avec les résidents et le travail quotidien du personnel, aux couleurs de chaque propriété.
 
-Pour les **résidents**, Mirigi transforme chaque service de l'immeuble en quelque chose que l'on obtient d'un geste ou d'une phrase (*réservations, voiturier, livraisons, messages, paiements*) à travers une **application aux couleurs de l'immeuble** identique sur téléphone, tablette ou écran tactile du logement. La même application pilote la **maison intelligente**, ouvre le portail, règle le climat et appelle la conciergerie.
+Les résidents réservent les espaces communs, demandent leur voiture au voiturier, autorisent leurs visiteurs, suivent leurs colis, commandent au restaurant, envoient leurs demandes de service et consultent leurs charges de copropriété. Ils le font en quelques touches ou en le demandant par chat, avec leurs propres mots.
 
-Pour le **personnel et la direction**, Mirigi est un **agent d'intelligence artificielle** intégré à une **console d'opérations**. La console réunit les arrivées, livraisons, demandes et réservations en temps réel, avec des **vues dédiées pour chaque rôle de l'équipe** : *réception, conciergerie, direction, sécurité, voiturier, maintenance, restauration*. Chacun voit exactement le travail qui lui revient, à l'instant où il survient. Quand il y a quelque chose à faire, il suffit de le demander à Miri, du tri des demandes à la gestion et à la planification du travail de l'équipe. Vingt ans d'affinage de la réception, en un seul écran, et *les résidents perçoivent la différence* sans jamais ouvrir un tableau de bord.
+On l'utilise depuis une **application aux couleurs de l'immeuble**, sur smartphone, sur tablette ou sur l'écran tactile de l'appartement, et aussi par WhatsApp, sans rien installer. La même application pilote la domotique de l'appartement et de l'immeuble : éclairage, climatisation, portail ou température de la piscine.
 
-La **passerelle d'automatisation de l'immeuble** intègre les capteurs et commandes déjà en place à la même expérience : les résidents consultent la température de la piscine, ouvrent le portail d'entrée ou déclenchent une scène avec la même simplicité qu'ils demandent leur voiture.
+Pour le personnel, Mirigi est une console d'opérations avec une vue pour chaque rôle, de la réception à la maintenance, et des **agents IA** qui travaillent aux côtés de l'équipe : ils trient et hiérarchisent les ordres de travail et les attribuent à la bonne personne. La direction dispose, sur la même plateforme, de rapports, de sondages et de la communication avec les copropriétaires.
 
-Découvrez les prestigieux immeubles de luxe qui ont adopté Mirigi <a href='#customers' class='js-scroll-trigger'>en cliquant ici</a>. Les questions fréquentes sont <a href='#faq' class='js-scroll-trigger'>répondues plus bas</a>.
+Vous voulez voir comment cela fonctionnerait dans votre immeuble ? <a href='#contacts' data-demo-open>Demandez une démo</a>, ou découvrez d'abord <a href='#customers' class='js-scroll-trigger'>les immeubles qui l'utilisent déjà</a> et <a href='#faq' class='js-scroll-trigger'>les questions fréquentes</a>.

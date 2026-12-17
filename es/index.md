@@ -17,10 +17,10 @@ description: "Mirigi es un software de administración de edificios y conserjer�
 ---
 Mirigi es una solución de **inteligencia artificial** para edificios residenciales y hoteles de lujo. Reúne en un solo sistema los servicios del edificio, la comunicación con los residentes y el trabajo diario del personal, con la identidad de cada propiedad.
 
-Los residentes reservan amenities, piden el auto al valet, autorizan visitas, siguen sus paquetes, piden comida al restaurante, hacen solicitudes de servicio y consultan sus gastos comunes. Lo pueden hacer con un par de toques o simplemente pidiéndolo en una conversación, y el sistema se encarga de que se cumpla.
+Los residentes reservan amenities, piden el auto al valet, autorizan visitas, siguen sus paquetes, encargan comida al restaurante, hacen solicitudes de servicio y consultan sus gastos comunes. Lo pueden hacer con un par de toques o pidiéndolo por chat, con sus palabras.
 
-Todo funciona desde una **app con la marca del edificio**, en el celular, la tablet o el panel táctil del apartamento, y también por WhatsApp, sin instalar nada. Desde la misma app se maneja la domótica del apartamento y del edificio: luces, climatización, el portón o la temperatura de la piscina.
+Se usa desde una **app con la marca del edificio**, en el celular, la tablet o el panel táctil del apartamento, y también por WhatsApp, sin instalar nada. Desde la misma app se maneja la domótica del apartamento y del edificio: luces, climatización, el portón o la temperatura de la piscina.
 
-Para el personal y la administración, Mirigi es una consola de operaciones con una vista para cada rol, de la portería al mantenimiento, y con **agentes de IA** que trabajan junto al equipo: ordenan y priorizan las órdenes de trabajo y las asignan a quien corresponde. La administración tiene en la misma plataforma reportes, encuestas y la comunicación con los copropietarios.
+Para el personal, Mirigi es una consola de operaciones con una vista para cada rol, de la portería al mantenimiento, y con **agentes de IA** que trabajan junto al equipo: ordenan y priorizan las órdenes de trabajo y las asignan a quien corresponde. La administración tiene en la misma plataforma reportes, encuestas y la comunicación con los copropietarios.
 
-¿Querés verlo funcionando en tu edificio? <a href='#contacts' data-demo-open>Agendá una demo</a>, o mirá primero <a href='#customers' class='js-scroll-trigger'>los edificios que ya lo usan</a> y <a href='#faq' class='js-scroll-trigger'>las preguntas frecuentes</a>.
+¿Querés ver cómo funcionaría en tu edificio? <a href='#contacts' data-demo-open>Agendá una demo</a>, o mirá primero <a href='#customers' class='js-scroll-trigger'>los edificios que ya lo usan</a> y <a href='#faq' class='js-scroll-trigger'>las preguntas frecuentes</a>.

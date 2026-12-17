@@ -1,6 +1,7 @@
 ---
 order: 2
 title: Reservas de Áreas Comuns
+seo_title: "App de reserva de áreas comuns para condomínios | Mirigi"
 image: "/img_mirigi/amenities2.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature

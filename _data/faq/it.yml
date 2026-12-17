@@ -230,3 +230,46 @@ items:
   - home
   q: Come si prenota una demo?
   a: 'Usi il pulsante Prenota una demo che trova in tutto il sito, oppure scriva a info@mirigi.com. Organizzeremo una presentazione privata di 30 minuti su misura per la sua proprietà: funzionalità reali, niente slide, nessun impegno.'
+- id: amenities-booking-rules
+  group: management
+  tags:
+  - amenities-reservations
+  q: 'Ogni spazio comune può avere le proprie regole di prenotazione?'
+  a: 'Le prenotazioni degli spazi comuni in Mirigi sono il calendario condiviso in cui i residenti prenotano gli spazi comuni dell''edificio e il personale vede tutte le prenotazioni in un unico posto. Sì, ogni spazio segue le proprie regole: orari di apertura con eccezioni per i festivi, con quanto anticipo si può prenotare e quante prenotazioni può fare ogni unità al giorno o all''anno. Uno spazio può anche essere riservato alle sole prenotazioni fatte dal personale.'
+- id: amenities-waitlist
+  group: residents
+  tags:
+  - amenities-reservations
+  q: 'Che cosa succede se l''orario che si desidera è già prenotato?'
+  a: 'Ci si può iscrivere alla lista d''attesa per quell''orario. Se la prenotazione viene annullata o rifiutata, Mirigi avvisa la prima unità in lista che lo spazio si è liberato, così può prenotarlo se è ancora interessata.'
+- id: amenities-approval
+  group: management
+  tags:
+  - amenities-reservations
+  q: 'L''amministrazione può approvare alcune prenotazioni prima che siano confermate?'
+  a: 'Sì. Le richieste più impegnative, come più posti o una fascia oraria più lunga di quanto un residente possa confermare da solo, arrivano all''amministrazione che le approva o le rifiuta, e il residente viene informato della decisione (con il motivo, in caso di rifiuto). Una richiesta che nessuno esamina prima dell''orario di inizio viene annullata automaticamente.'
+- id: amenities-cancel
+  group: residents
+  tags:
+  - amenities-reservations
+  q: 'I residenti possono annullare una prenotazione? Viene comunque addebitata?'
+  a: 'Sì. I residenti annullano dall''app entro il termine di cancellazione previsto per ogni spazio comune, e il personale dell''edificio riceve l''avviso. Se la prenotazione prevedeva una quota d''uso, annullando in tempo si annulla anche l''addebito, e una richiesta rifiutata dall''amministrazione non viene mai addebitata.'
+- id: staff-console-live-alerts
+  group: management
+  tags:
+  - staff-console
+  q: 'La portineria viene a saperlo subito quando arriva qualcosa di nuovo?'
+  a: 'La console del personale è lo spazio di lavoro di Mirigi per il team dell''edificio, dove si gestiscono ogni giorno consegne, valet, ospiti, richieste di servizio e prenotazioni. Sì: le schermate si aggiornano da sole man mano che le cose accadono, il menu mostra quanti elementi sono in attesa in ogni area, e le nuove richieste di valet, le nuove richieste di servizio e gli allarmi di emergenza possono anche essere segnalati con un suono.'
+- id: staff-console-on-behalf
+  group: management
+  tags:
+  - staff-console
+  q: 'Il personale può occuparsi delle pratiche di un residente che telefona o passa in portineria?'
+  a: 'Sì. Dalla console, il personale può prenotare uno spazio comune, aprire una richiesta di servizio, aggiungere un ospite autorizzato o richiedere un''auto per conto di un''unità, per i residenti che preferiscono telefonare o scendere. Le prenotazioni fatte dal personale seguono le regole dell''edificio, e l''amministrazione e il personale responsabile degli spazi comuni possono derogarvi quando serve.'
+- id: staff-console-request-replies
+  group: management
+  tags:
+  - staff-console
+  - service-requests
+  q: 'Il personale può rispondere a un residente su una richiesta, o lasciare note visibili solo al team?'
+  a: 'Sì. Ogni richiesta conserva tutta la sua cronologia, e il personale sceglie se un commento è una risposta che arriva al residente o una nota interna che solo il team può leggere. Il residente può rispondere nella stessa richiesta, così la conversazione resta in un unico posto invece di essere sparsa tra telefonate e messaggi.'

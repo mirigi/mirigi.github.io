@@ -37,6 +37,8 @@
     {%- if _len > 65 or _sfx == nil -%}{%- assign _title = _t | append: ' | Mirigi' -%}{%- endif -%}
     {%- if _t contains 'Mirigi' -%}{%- assign _title = _t -%}{%- if page.title_suffix -%}{%- assign _title = _t | append: ' | ' | append: page.title_suffix -%}{%- endif -%}{%- endif -%}
   {%- endif %}
+  {%- comment -%} seo_title (front matter) replaces the whole <title>, keeping the visible page title. {%- endcomment -%}
+  {%- if page.seo_title -%}{%- assign _title = page.seo_title -%}{%- endif %}
   <title>{{ _title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
   <meta name="keywords" content="{{ page.keywords | default: 'condo management software, building concierge software, digital concierge software, resident experience platform, amenity booking software, HOA management software, condo software, luxury condominium management, valet management, delivery and package tracking, smart building technology, MDU, mirigi' }}">

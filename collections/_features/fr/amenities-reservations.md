@@ -1,6 +1,7 @@
 ---
 order: 2
 title: Réservation des Espaces Communs
+seo_title: "Application de réservation des espaces communs | Mirigi"
 image: "/img_mirigi/amenities2.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature

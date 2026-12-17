@@ -1,6 +1,7 @@
 ---
 order: 2
 title: Prenotazione degli spazi comuni
+seo_title: "App di prenotazione spazi comuni per condomini | Mirigi"
 image: "/img_mirigi/amenities2.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature

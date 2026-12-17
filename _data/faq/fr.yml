@@ -230,3 +230,46 @@ items:
   - home
   q: Comment réserver une démo ?
   a: 'Utilisez le bouton Réserver une démo n''importe où sur le site, ou écrivez à info@mirigi.com. Nous organiserons une démonstration privée de 30 minutes adaptée à votre propriété : fonctionnalités réelles en marche, sans diapositives, sans engagement.'
+- id: amenities-booking-rules
+  group: management
+  tags:
+  - amenities-reservations
+  q: 'Chaque installation peut-elle avoir ses propres règles de réservation ?'
+  a: 'Les réservations d''installations dans Mirigi sont le calendrier partagé où les résidents réservent les espaces communs de l''immeuble et où le personnel voit toutes les réservations au même endroit. Oui, chaque espace suit ses propres règles : horaires d''ouverture avec des exceptions pour les jours fériés, délai maximum pour réserver à l''avance et nombre de réservations qu''un logement peut faire par jour ou par an. Un espace peut aussi être réservé uniquement par le personnel.'
+- id: amenities-waitlist
+  group: residents
+  tags:
+  - amenities-reservations
+  q: 'Que se passe-t-il si le créneau que je veux est déjà réservé ?'
+  a: 'Vous pouvez vous inscrire sur la liste d''attente de ce créneau. Si la réservation est annulée ou refusée, Mirigi prévient le premier logement de la liste que l''espace est libre, pour qu''il puisse le réserver s''il le souhaite toujours.'
+- id: amenities-approval
+  group: management
+  tags:
+  - amenities-reservations
+  q: 'La gestion de l''immeuble peut-elle approuver certaines réservations avant qu''elles soient confirmées ?'
+  a: 'Oui. Les demandes plus importantes, par exemple plus de places ou un créneau plus long que ce qu''un résident peut confirmer seul, sont transmises à la gestion pour approbation ou refus, et le résident est informé de la décision (avec le motif en cas de refus). Une demande que personne n''a examinée avant son heure de début est annulée automatiquement.'
+- id: amenities-cancel
+  group: residents
+  tags:
+  - amenities-reservations
+  q: 'Les résidents peuvent-ils annuler une réservation, et sont-ils quand même facturés ?'
+  a: 'Oui. Les résidents annulent depuis l''application jusqu''au délai d''annulation propre à chaque installation, et le personnel de l''immeuble en est averti. Si la réservation comportait des frais d''utilisation, annuler à temps annule aussi les frais, et une demande refusée par la gestion n''est jamais facturée.'
+- id: staff-console-live-alerts
+  group: management
+  tags:
+  - staff-console
+  q: 'L''accueil est-il prévenu tout de suite quand quelque chose de nouveau arrive ?'
+  a: 'La console du personnel est l''espace de travail de Mirigi pour l''équipe de l''immeuble, où l''on gère au quotidien les livraisons, le voiturier, les invités, les demandes de service et les réservations. Oui : les écrans se mettent à jour d''eux-mêmes au fil des événements, le menu indique combien d''éléments attendent dans chaque section, et les nouvelles demandes de voiturier, les nouvelles demandes de service et les alertes d''urgence peuvent aussi émettre un son.'
+- id: staff-console-on-behalf
+  group: management
+  tags:
+  - staff-console
+  q: 'Le personnel peut-il s''occuper des démarches d''un résident qui appelle ou passe à l''accueil ?'
+  a: 'Oui. Depuis la console, le personnel peut réserver une installation, ouvrir une demande de service, ajouter un invité autorisé ou demander une voiture au nom d''un logement, pour les résidents qui préfèrent appeler ou descendre. Les réservations faites par le personnel suivent les règles de l''immeuble, et les gestionnaires et le personnel chargé des installations peuvent y déroger si nécessaire.'
+- id: staff-console-request-replies
+  group: management
+  tags:
+  - staff-console
+  - service-requests
+  q: 'Le personnel peut-il répondre à un résident au sujet d''une demande, ou laisser des notes visibles uniquement par l''équipe ?'
+  a: 'Oui. Chaque demande conserve tout son historique, et le personnel choisit si un commentaire est une réponse que le résident reçoit ou une note interne que seule l''équipe peut lire. Le résident peut répondre dans la même demande, ainsi la conversation reste au même endroit au lieu d''être dispersée entre appels et messages.'

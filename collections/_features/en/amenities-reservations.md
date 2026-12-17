@@ -1,6 +1,7 @@
 ---
 order: 2
 title: Amenities Reservations
+seo_title: "Amenity Reservation App for Condos and Luxury Buildings | Mirigi"
 image: "/img_mirigi/amenities2.jpg"
 image_credits: '@<a href="https://www.flickr.com/photos/jikatu/">jikatu</a>'
 layout: feature

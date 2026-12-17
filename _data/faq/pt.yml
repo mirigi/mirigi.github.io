@@ -230,3 +230,46 @@ items:
   - home
   q: Como agendamos uma demonstração?
   a: 'Use o botão Agendar demonstração em qualquer parte deste site ou escreva para info@mirigi.com. Reservaremos uma visita privada de 30 minutos sob medida para sua propriedade: funcionalidades reais em funcionamento, sem slides, sem compromisso.'
+- id: amenities-booking-rules
+  group: management
+  tags:
+  - amenities-reservations
+  q: 'Cada área comum pode ter suas próprias regras de reserva?'
+  a: 'As reservas de áreas comuns no Mirigi são o calendário compartilhado em que os moradores reservam os espaços comuns do edifício e a equipe vê todas as reservas em um só lugar. Sim, cada espaço segue suas próprias regras: horário de funcionamento com exceções para feriados, com quanta antecedência é possível reservar e quantas reservas cada unidade pode fazer por dia ou por ano. Um espaço também pode ficar restrito a reservas feitas apenas pela equipe.'
+- id: amenities-waitlist
+  group: residents
+  tags:
+  - amenities-reservations
+  q: 'E se o horário que eu quero já estiver reservado?'
+  a: 'Você pode entrar na lista de espera desse horário. Se a reserva for cancelada ou recusada, o Mirigi avisa a primeira unidade da lista que o espaço ficou livre, para que ela possa reservá-lo se ainda tiver interesse.'
+- id: amenities-approval
+  group: management
+  tags:
+  - amenities-reservations
+  q: 'A administração pode aprovar algumas reservas antes de serem confirmadas?'
+  a: 'Sim. Pedidos maiores, como mais vagas ou um período mais longo do que o morador pode confirmar sozinho, chegam à administração para aprovação ou recusa, e o morador é informado da decisão (com o motivo, quando o pedido é recusado). Um pedido que ninguém analisa antes do horário de início é cancelado automaticamente.'
+- id: amenities-cancel
+  group: residents
+  tags:
+  - amenities-reservations
+  q: 'Os moradores podem cancelar uma reserva? Ainda são cobrados?'
+  a: 'Sim. Os moradores cancelam pelo app até o prazo de cancelamento de cada área comum, e a equipe do edifício é avisada. Se a reserva tinha taxa de uso, cancelar dentro do prazo também cancela a cobrança, e um pedido recusado pela administração nunca é cobrado.'
+- id: staff-console-live-alerts
+  group: management
+  tags:
+  - staff-console
+  q: 'A portaria fica sabendo na hora quando chega algo novo?'
+  a: 'O console da equipe é o espaço de trabalho do Mirigi para a equipe do edifício, onde entregas, valet, convidados, solicitações de serviço e reservas são tratados no dia a dia. Sim: as telas se atualizam sozinhas conforme as coisas acontecem, o menu mostra quantos itens estão aguardando em cada área, e novos pedidos de valet, novas solicitações de serviço e alertas de emergência também podem tocar um som.'
+- id: staff-console-on-behalf
+  group: management
+  tags:
+  - staff-console
+  q: 'A equipe pode resolver as coisas para um morador que liga ou passa na portaria?'
+  a: 'Sim. Pelo console, a equipe pode reservar uma área comum, abrir uma solicitação de serviço, adicionar um convidado autorizado ou pedir um carro em nome de uma unidade, para os moradores que preferem ligar ou descer. As reservas feitas pela equipe seguem as regras do edifício, e a administração e os responsáveis pelas áreas comuns podem passar por cima delas quando necessário.'
+- id: staff-console-request-replies
+  group: management
+  tags:
+  - staff-console
+  - service-requests
+  q: 'A equipe pode responder a um morador sobre uma solicitação ou deixar notas que só a equipe vê?'
+  a: 'Sim. Cada solicitação guarda todo o seu histórico, e a equipe escolhe se um comentário é uma resposta que o morador recebe ou uma nota interna que só a equipe pode ler. O morador pode responder na mesma solicitação, então a conversa fica em um só lugar em vez de espalhada entre ligações e mensagens.'

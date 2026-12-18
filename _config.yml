@@ -21,9 +21,9 @@ twitter:
 # Official profiles of the Mirigi organization, emitted as "sameAs" in the
 # Organization JSON-LD (_includes/structured-data.html) so AI engines link them
 # to the same entity. Only add URLs verified to be Mirigi's own.
-# FIXME: add the G2 profile URL once G2 emails it.
 same_as:
   - https://www.linkedin.com/company/mirigi
+  - https://www.g2.com/products/mirigi/reviews
   - https://www.crunchbase.com/organization/mirigi
   - https://apps.apple.com/us/app/mirigi/id1076011022
   - https://play.google.com/store/apps/details?id=com.ikatu.mirigi&hl=en
